@@ -1,6 +1,295 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "items": [
+    {
+      "date": "2026-11-29",
+      "type": "video",
+      "id": "2026-11-29-evani-fata-lui-tata",
+      "kind": "Teledysk",
+      "title": "evani – „Fata Lui Tata”",
+      "by": "reż. Mihai Feflea",
+      "text": "Rumuńska gwiazda hyperpopu przenosi się między zalanym deszczem stadionem, sypialnią i klubem, a wyostrzone, błyszczące zdjęcia zamieniają występ w baśniową fantazję. Mihai Feflea składa z tych światów jeden pewny siebie, efektowny klip.",
+      "embed": {
+        "p": "yt",
+        "id": "IP57pAlgf-c"
+      },
+      "img": "https://admin.promonews.tv/sites/default/files/styles/bmvd_list/public/EVANI_FLT_PRORES_422.00_00_04_20.Still001%20Large.jpeg?itok=VxeOFuo8",
+      "src": "https://www.promonews.tv/videos/2026/11/27/evani-fata-lui-tata-mihai-feflea/97160",
+      "srcName": "Promonews"
+    },
+    {
+      "date": "2026-11-29",
+      "type": "news",
+      "id": "2026-11-29-rzad-chce-obalic-weto-podatkowe",
+      "lang": "pl",
+      "title": "Rząd chce obalenia weta ws. podatków, czas ucieka",
+      "text": "Rzecznik rządu Adam Szłapka zapowiedział próbę odrzucenia w Sejmie prezydenckiego weta wobec zmian w PIT i CIT, przekonując, że decyzja Nawrockiego kosztuje część podatników do 3,5 tys. zł. Termin głosowania zależy od marszałka Czarzastego, a niekorzystne zmiany podatkowe muszą zostać ogłoszone do końca listopada, by weszły w życie od 2027 roku.",
+      "src": "https://www.rmf24.pl/fakty/polska/news-prezydent-zabiera-polakom-nawet-35-tys-zl-sejm-sprobuje-odrz,nIdn,1028101",
+      "srcName": "RMF24"
+    },
+    {
+      "date": "2026-11-29",
+      "type": "photo",
+      "id": "2026-11-29-wm-01",
+      "title": "Nowy Jork, wiosenna ulewa i zamiatacz ulic",
+      "by": "Alfred Stieglitz, 1900",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Alfred_Stieglitz,_Spring_Showers,_New_York,_Museo_Reina_Sof%C3%ADa.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Alfred_Stieglitz,_Spring_Showers,_New_York,_Museo_Reina_Sof%C3%ADa.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "date": "2026-11-29",
+      "type": "article",
+      "id": "2026-11-29-rankin-contact-sheets",
+      "lang": "en",
+      "title": "Rankin goes back to his 90s contact sheets",
+      "by": "Solomon PM",
+      "text": "After wrestling with what generative AI means for photography, the Dazed co-founder has gathered never-before-seen contact sheets from his best-known shoots into a new book called Contact. He treats the sheets as proof of a real meeting between photographer and sitter, and as a record of a lost golden age of magazine photography.",
+      "img": "https://images-prod.dazeddigital.com/911/53-44-911-607/azure/dazed-prod/1460/0/1460366.jpg",
+      "src": "https://www.dazeddigital.com/art-photography/article/71418/1/rankin-contact-90s-photography-exhibition-photo-book-thom-yorke-bjork-jagger",
+      "srcName": "Dazed"
+    },
+    {
+      "date": "2026-11-29",
+      "type": "news",
+      "id": "2026-11-29-marsz-kobiet-ustawy-aborcyjne",
+      "lang": "pl",
+      "title": "Marsz Kobiet pod Pałacem, prezydent musi zdecydować ws. aborcji",
+      "text": "W sobotę ulicami Warszawy przeszedł marsz domagający się od Karola Nawrockiego podpisania dwóch ustaw: przywracającej aborcję przy ciężkiej wadzie płodu i dekryminalizującej pomoc w przerwaniu ciąży. Na decyzję – podpis, weto lub skierowanie do Trybunału – prezydent miał czas do 28 listopada.",
+      "src": "https://www.polsatnews.pl/wiadomosc/2026-11-28/zadaja-podpisu-od-nawrockiego-ruszyli-pod-palac-prezydencki/",
+      "srcName": "Polsat News"
+    },
+    {
+      "date": "2026-11-29",
+      "type": "article",
+      "id": "2026-11-29-sam-rock-waiting-room",
+      "lang": "en",
+      "title": "Sam Rock asks why he keeps taking pictures",
+      "by": "Madeleine Rothery",
+      "text": "The Waiting Room collects 228 photographs from fifteen years of Sam Rock's daily practice, edited alone in just ten days and threaded with notes from his notebooks. For a companion film, he showed the work to strangers on park benches who had no idea he was the photographer.",
+      "img": "https://images-prod.anothermag.com/1200/0-0-1612-1074/azure/another-prod/480/0/480588.jpg",
+      "src": "https://www.anothermag.com/art-photography/17660/sam-rock-paragraph-the-waiting-room-photo-book-feature",
+      "srcName": "AnOther"
+    },
+    {
+      "date": "2026-11-29",
+      "type": "video",
+      "id": "2026-11-29-maison-margiela-anonymity",
+      "kind": "Film modowy",
+      "title": "Maison Margiela – „Anonymity” z Rebeccą Hall",
+      "by": "reż. Thibaut Grevet",
+      "text": "Kampania jesień–zima 2026 udaje zwiastun nieistniejącego thrillera psychologicznego: Rebecca Hall staje twarzą w twarz z zamaskowaną sobowtórką. Ręcznie robione w paryskim atelier maski i pytanie „kim jesteś?” wracają do najstarszej obsesji domu – anonimowości.",
+      "embed": {
+        "p": "vimeo",
+        "id": "1228694119"
+      },
+      "dur": 141,
+      "img": "https://www.collater.al/wp-content/uploads/2026/09/MM_HPRefresh_090926_Campaign_Hero-scaled.jpg",
+      "src": "https://www.collater.al/en/anonymity-thriller-maison-margiela-fw26-collection-rebecca-hall-thibaut-grevet/",
+      "srcName": "Collater.al"
+    },
+    {
+      "date": "2026-11-29",
+      "type": "photo",
+      "id": "2026-11-29-wm-02",
+      "title": "Paryż, cyrk zwierząt na Fête des Invalides",
+      "by": "Eugène Atget, 1898",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Eug%C3%A8ne_Atget,_Animal_Circus,_F%C3%AAte_des_Invalides_-_Getty_Museum.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Eug%C3%A8ne_Atget,_Animal_Circus,_F%C3%AAte_des_Invalides_-_Getty_Museum.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "date": "2026-11-29",
+      "type": "news",
+      "id": "2026-11-29-iiss-sabotaz-polska",
+      "lang": "pl",
+      "title": "IISS: Polska i Niemcy głównym celem rosyjskiego sabotażu",
+      "text": "Brytyjski think tank IISS ostrzega, że liczba rosyjskich aktów sabotażu w Europie wzrosła w ciągu roku o 16 proc., a podpaleń i ataków z użyciem materiałów wybuchowych jest dwa razy więcej, co grozi incydentem z wieloma ofiarami. W Polsce odnotowano 29 takich zdarzeń od października 2025 do września 2026 roku.",
+      "src": "https://www.polsatnews.pl/wiadomosc/2026-11-28/rosyjski-sabotaz-w-europie-dwa-najbardziej-narazone-kraje-wsrod-nich-polska/",
+      "srcName": "Polsat News"
+    },
+    {
+      "date": "2026-11-29",
+      "type": "article",
+      "id": "2026-11-29-egyptian-curse-papyri",
+      "lang": "en",
+      "title": "Egyptian curse spells against the serpent Apophis found in a temple rubbish heap",
+      "by": "Jake Currie",
+      "text": "Forty tiny papyrus scraps from a garbage heap in Thebes turn out to be mass-produced copies of a ritual in which priests stabbed, spat on and burned images of the chaos serpent Apophis. At about 3,400 years old, they push the earliest evidence for the ritual back by a thousand years, and they survived only because the ritual demanded that such papyri be destroyed.",
+      "img": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/11/MMA-28.3.113-recto-cropped.jpg",
+      "src": "https://nautil.us/this-ancient-egyptian-curse-ritual-ended-up-in-a-garbage-heap-1287114/",
+      "srcName": "Nautilus"
+    },
+    {
+      "date": "2026-11-29",
+      "type": "article",
+      "id": "2026-11-29-whiteread-brit-trophy",
+      "lang": "en",
+      "title": "Rachel Whiteread pierces the Brit Award statuette with holes",
+      "by": "Jane Englefield",
+      "text": "The sculptor's take on Britannia for the February 2027 Brit Awards is a minimalist resin figure with nickel plating, covered in holes that reveal its hollow interior. She compares this to the way musicians open up their inner lives in their work.",
+      "img": "https://static-2026.dezeen.com/uploads/2026/11/brit-award-2026-rachel-whiteread-news-sq.jpg",
+      "src": "https://www.dezeen.com/2026/11/27/rachel-whiteread-2027-brit-award-trophy/",
+      "srcName": "Dezeen"
+    },
+    {
+      "date": "2026-11-29",
+      "type": "news",
+      "id": "2026-11-29-strefa-buforowa-przedluzona",
+      "lang": "pl",
+      "title": "Strefa buforowa przy granicy z Białorusią na kolejne 90 dni",
+      "text": "Zakaz przebywania przy granicy z Białorusią przedłużono po raz dziesiąty, tym razem na grudzień, styczeń i luty, bez zmian w zasięgu strefy. Od początku roku do 8 listopada Straż Graniczna odnotowała tam 482 próby nielegalnego przekroczenia granicy.",
+      "src": "https://www.polsatnews.pl/wiadomosc/2026-11-28/strefa-buforowa-przy-granicy-z-bialorusia-jest-nowa-decyzja/",
+      "srcName": "Polsat News"
+    },
+    {
+      "date": "2026-11-29",
+      "type": "photo",
+      "id": "2026-11-29-wm-03",
+      "title": "Memphis, Hotel Clark przy Beale Street",
+      "by": "Marion Post Wolcott, 1939",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/2/23/Hotel_Clark,_Beale_Street,_Memphis_TN.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Hotel_Clark,_Beale_Street,_Memphis_TN.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "date": "2026-11-29",
+      "type": "video",
+      "id": "2026-11-29-lady-gaga-paparazzi",
+      "kind": "Teledysk · klasyka",
+      "title": "Lady Gaga – „Paparazzi”",
+      "by": "reż. Jonas Åkerlund (Oil Factory)",
+      "text": "Siedmiominutowy mini-film noir o gwieździe zrzuconej z balkonu przez kochanka (Alexander Skarsgård), która wraca na wózku, by go otruć i pozować do zdjęć policyjnych. Åkerlund zrobił z popowego singla przypowieść o sławie, która na nowo zdefiniowała teledyski Gagi.",
+      "embed": {
+        "p": "yt",
+        "id": "d2smz_1L2_0"
+      },
+      "img": "https://s3.amazonaws.com/images.imvdb.com/video/209419288936-lady-gaga-paparazzi_music_video_ov.jpg",
+      "src": "https://imvdb.com/video/lady-gaga/paparazzi",
+      "srcName": "IMVDb"
+    },
+    {
+      "date": "2026-11-29",
+      "type": "news",
+      "id": "2026-11-29-polska-apel-wybory-palestyna",
+      "lang": "pl",
+      "title": "Polska wśród ośmiu państw wzywających do wyborów w Palestynie",
+      "text": "Szefowie dyplomacji Polski, Francji, Wielkiej Brytanii, Kanady, Australii, Belgii, Luksemburga i Norwegii zaapelowali do Autonomii Palestyńskiej o przeprowadzenie wyborów w pierwszym kwartale 2027 roku. Mahmud Abbas przesunął wcześniej głosowanie na 11 września 2027 roku.",
+      "src": "https://www.rmf24.pl/fakty/swiat/news-polska-i-siedem-innych-panstw-wzywaja-do-wczesniejszych-wybo,nIdn,1028126",
+      "srcName": "RMF24"
+    },
+    {
+      "date": "2026-11-29",
+      "type": "article",
+      "id": "2026-11-29-map-of-ancient-philosophy",
+      "lang": "en",
+      "title": "An animated map of ancient philosophy, from Thales to the Buddha",
+      "by": "Colin Marshall",
+      "text": "Dominic Walliman of Domain of Science, known for his illustrated maps of the sciences, has drawn one for philosophy, beginning in 600 BC. In an accompanying video he shows where Socrates, Plato, Aristotle, Laozi and Confucius fit in relation to one another.",
+      "img": "https://cdn8.openculture.com/2026/11/24220803/images-11.jpeg",
+      "src": "https://www.openculture.com/2026/11/the-map-of-ancient-philosophy.html",
+      "srcName": "Open Culture"
+    },
+    {
+      "date": "2026-11-29",
+      "type": "news",
+      "id": "2026-11-29-baza-usa-decyzja-przelom-roku",
+      "lang": "pl",
+      "title": "Decyzja o stałej bazie USA w Polsce dopiero na przełomie roku",
+      "text": "Lokalizacja stałej bazy wojsk amerykańskich ma zostać wskazana na przełomie grudnia i stycznia, a nie na początku grudnia, jak wcześniej sugerowano. Za faworytów uchodzą Wielkopolska i Dolny Śląsk, ale ostateczne słowo należy do strony amerykańskiej.",
+      "src": "https://www.rmf24.pl/fakty/polska/news-wielkopolska-czy-dolny-slask-sprawdzamy-gdzie-moze-powstac-s,nIdn,1028073",
+      "srcName": "RMF24"
+    },
+    {
+      "date": "2026-11-29",
+      "type": "photo",
+      "id": "2026-11-29-wm-04",
+      "title": "Hale County, Alabama, Charles i Floyd Burroughs",
+      "by": "Walker Evans, 1936",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/6/66/Charles_Burroughs_and_Floyd_Burroughs,_Hale_County,_Alabama.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Charles_Burroughs_and_Floyd_Burroughs,_Hale_County,_Alabama.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "date": "2026-11-29",
+      "type": "article",
+      "id": "2026-11-29-monika-borys-bezwstydne-obrazy",
+      "lang": "pl",
+      "title": "Od disco polo do patostreamów: klasy ludowe w książce Moniki Borys",
+      "by": "Aleksy Wójtowicz",
+      "text": "Bezwstydne obrazy śledzą, jak polska popkultura po 1989 roku przedstawiała klasy ludowe, od disco polo i Świata według Kiepskich po filmy Vegi i patostreamy. Recenzent pisze, że książka studzi entuzjazm wokół zwrotu ludowego i pokazuje lud raczej jako polityczny straszak niż jednorodną grupę.",
+      "img": "https://magazynszum.pl/wp-content/uploads/2026/11/borys-bezwstydne-obrazy-dokumentacja-kg-duze-04-1440x1152.jpg",
+      "src": "https://magazynszum.pl/od-disco-do-pato-bezwstydne-obrazy-moniki-borys/",
+      "srcName": "Magazyn SZUM"
+    },
+    {
+      "date": "2026-11-29",
+      "type": "video",
+      "id": "2026-11-29-rihanna-we-found-love",
+      "kind": "Teledysk · nagroda",
+      "title": "Rihanna feat. Calvin Harris – „We Found Love”",
+      "by": "reż. Melina Matsoukas",
+      "text": "Zdobywca Grammy 2013 za najlepszy krótki teledysk i nagrody MTV VMA 2012 za wideo roku. Melina Matsoukas pokazuje toksyczny związek w rytmie rave'u – od euforii przez narkotyki i przemoc aż po samotne odejście.",
+      "embed": {
+        "p": "yt",
+        "id": "HxKAPkzI4o8"
+      },
+      "dur": 276,
+      "src": "https://en.wikipedia.org/wiki/We_Found_Love_(music_video)",
+      "srcName": "Wikipedia"
+    },
+    {
+      "date": "2026-11-29",
+      "type": "article",
+      "id": "2026-11-29-cybernetyczna-przyzwoitka-gorzow",
+      "lang": "pl",
+      "title": "Cybernetyczna przyzwoitka, czyli kto pilnuje bliskości",
+      "by": "Redakcja",
+      "text": "W Miejskim Ośrodku Sztuki w Gorzowie Wielkopolskim Maryna Sakowska i Katarzyna Wyszkowska zbudowały wystawę wokół teoriofikcyjnej postaci, która pośredniczy w relacjach między ludźmi. Taką przyzwoitką może być obyczaj, rodzina, religia, rynek albo algorytm, a jej zadaniem jest zawsze regulowanie bliskości i pożądania.",
+      "img": "https://magazynszum.pl/wp-content/uploads/2026/11/2026-11-mos-gorzow-jpg-compressed-31-1440x960.jpg",
+      "src": "https://magazynszum.pl/cybernetyczna-przyzwoitka-maryny-sakowskiej-i-katarzyny-wyszkowskiej-w-miejskim-osrodku-sztuki-w-gorzowie-wielkopolskim/",
+      "srcName": "Magazyn SZUM"
+    },
+    {
+      "date": "2026-11-29",
+      "type": "news",
+      "id": "2026-11-29-kushner-putin-wywiad",
+      "lang": "pl",
+      "title": "Kushner nazywa Putina mistrzem polityki, wojnę nieporozumieniem",
+      "text": "W długim wywiadzie dla szefa Axel Springer doradca Trumpa Jared Kushner przedstawił wojnę w Ukrainie jako ciąg nieporozumień, obwinił Zachód za rozszerzenie NATO i dopuścił pozostawienie Rosji części zajętych ziem. Kijów i europejskie stolice skrytykowały pomysł nagradzania agresora.",
+      "src": "https://www.rmf24.pl/fakty/swiat/news-glosny-wywiad-kushnera-nazwal-putina-mistrzem-polityki-a-woj,nIdn,1028074",
+      "srcName": "RMF24"
+    },
+    {
+      "date": "2026-11-29",
+      "type": "news",
+      "id": "2026-11-29-netanjahu-rotacja-eisenkot",
+      "lang": "pl",
+      "title": "Netanjahu proponuje Eisenkotowi rotacyjny rząd jedności",
+      "text": "Premier Izraela zaproponował rząd jedności narodowej, w którym jako pierwszy premierem byłby lider opozycji Gadi Eisenkot, a potem on sam. Lapid i Golan odrzucili ofertę, a część dawnych koalicjantów Netanjahu zarzuciła mu grę na zwłokę.",
+      "src": "https://www.rp.pl/polityka/art45558181-netanjahu-proponuje-rotacyjny-rzad-chce-oddac-stanowisko-premiera-eisenkotowi",
+      "srcName": "Rzeczpospolita"
+    },
+    {
+      "date": "2026-11-29",
+      "type": "news",
+      "id": "2026-11-29-tajwan-wybory-lokalne",
+      "lang": "pl",
+      "title": "Wybory lokalne na Tajwanie: Kuomintang utrzymuje Tajpej",
+      "text": "Burmistrz Tajpej Chiang Wan-an z opozycyjnego KMT obronił stanowisko, a rządząca DPP zyskała, odbijając m.in. Taizhong. Wyniki uznawane są za zapowiedź wyborów prezydenckich i parlamentarnych w 2028 roku.",
+      "src": "https://www.aljazeera.com/news/2026/11/28/taiwan-opposition-party-wins-re-election-in-taipei-mayoral-race",
+      "srcName": "Al Jazeera"
+    },
+    {
+      "date": "2026-11-29",
+      "type": "news",
+      "id": "2026-11-29-most-krymski-zniszczenie",
+      "lang": "pl",
+      "title": "Telegraph: Zełenski kazał całkowicie zniszczyć Most Krymski",
+      "text": "Według brytyjskiego dziennika, powołującego się na ukraińskie źródła wojskowe, Kijów szykuje kolejne uderzenia na most łączący okupowany Krym z Rosją, uszkodzony już w ataku z 18 listopada. Ukraiński rozmówca ostrzegł, że celem mogą stać się też inne rosyjskie mosty i elektrownie.",
+      "src": "https://www.polsatnews.pl/wiadomosc/2026-11-28/calkowite-zniszczenie-zelenski-mial-wydac-polecenie/",
+      "srcName": "Polsat News"
+    },
     {
       "date": "2026-11-28",
       "type": "video",
