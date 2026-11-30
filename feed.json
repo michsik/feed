@@ -1,6 +1,375 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "items": [
+    {
+      "date": "2026-11-30",
+      "type": "video",
+      "id": "2026-11-30-glaive-asheghanistan",
+      "kind": "Teledysk",
+      "title": "glaive – „Asheghanistan”",
+      "by": "reż. Fleming Mason",
+      "text": "Banda wesołych, uzbrojonych dzieciaków z prowincji szykuje się do napadu na dom, a sielankowa zabawa na wsi powoli przechodzi w coś znacznie mroczniejszego. Nakręcony na Litwie, stylowy i kinowy dramat Fleminga Masona.",
+      "embed": {
+        "p": "yt",
+        "id": "9JAbdGALaNU"
+      },
+      "img": "https://admin.promonews.tv/sites/default/files/styles/bmvd_list/public/webform/Sequence%2004.00_00_08_13.png_comp.png?itok=ACJ0PtaV",
+      "src": "https://www.promonews.tv/videos/2026/11/12/glaive-asheghanistan-fleming-mason/96887",
+      "srcName": "Promonews"
+    },
+    {
+      "date": "2026-11-30",
+      "type": "photo",
+      "id": "2026-11-30-wm-01",
+      "title": "Nocny klub Hurricane, Nowy Jork – Duke Ellington",
+      "by": "Gordon Parks, 1943",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Duke_Ellington_at_the_Hurricane_Club_1943.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Duke_Ellington_at_the_Hurricane_Club_1943.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "date": "2026-11-30",
+      "type": "news",
+      "id": "2026-11-30-hiszpania-wybory-prawica",
+      "lang": "pl",
+      "title": "Prawica wygrywa przedterminowe wybory w Hiszpanii",
+      "text": "Według częściowych wyników niedzielnych wyborów Partia Ludowa i skrajnie prawicowy Vox mają razem większość w 350-osobowym Kongresie, przy rekordowej frekwencji. Premierem najpewniej zostanie lider PP Alberto Núñez Feijóo, co kończy rządy socjalisty Pedro Sáncheza.",
+      "src": "https://tvn24.pl/swiat/wybory-w-hiszpanii-sa-sondazowe-wyniki-st9363854",
+      "srcName": "TVN24"
+    },
+    {
+      "date": "2026-11-30",
+      "type": "article",
+      "id": "2026-11-30-ksiega-ludzkiego-ciala",
+      "lang": "en",
+      "title": "'The Book of the Human Body' Surveys 2,000 Years of Remarkable Anatomical Inquiry",
+      "by": "Kate Mothes",
+      "text": "A new Taschen anthology gathers two millennia of anatomical drawings, from Japanese smallpox treatises to Renaissance dissections. It shows how medicine slowly grew out of the barber-surgeon era into a scientific discipline, and how beautiful its images were along the way.",
+      "img": "https://www.thisiscolossal.com/wp-content/uploads/2026/11/human-body-11.jpg",
+      "src": "https://www.thisiscolossal.com/2026/11/the-book-of-the-human-body-taschen-anthology/",
+      "srcName": "Colossal"
+    },
+    {
+      "date": "2026-11-30",
+      "type": "photo",
+      "id": "2026-11-30-wm-02",
+      "title": "Garvey Club w Harlemie",
+      "by": "Gordon Parks, 1943",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/d/da/Garvey_Club_Inc._U._N._I._A._(Universal_Negro_Improvement_Association)_April_1943_in_New_York_City_and_a_follower_of_the_late_Marcus_Garvey_(cropped).jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Garvey_Club_Inc._U._N._I._A._(Universal_Negro_Improvement_Association)_April_1943_in_New_York_City_and_a_follower_of_the_late_Marcus_Garvey_(cropped).jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "date": "2026-11-30",
+      "type": "news",
+      "id": "2026-11-30-nawrocki-trump-rozmowa",
+      "lang": "pl",
+      "title": "Nawrocki rozmawiał telefonicznie z Trumpem",
+      "text": "Według Kancelarii Prezydenta Donald Trump zapewnił o zobowiązaniach z art. 5 NATO, a rozmowa dotyczyła m.in. obecności wojsk USA, współpracy zbrojeniowej i szczytu G20 w Miami, na który zaproszono polskiego prezydenta. Nawrocki podziękował też za decyzję o ulokowaniu w Polsce pierwszego w Europie centrum serwisowego pocisków PAC-3 do Patriotów.",
+      "src": "https://tvn24.pl/polska/karol-nawrocki-rozmawial-z-donaldem-trumpem-st9363894",
+      "srcName": "TVN24"
+    },
+    {
+      "date": "2026-11-30",
+      "type": "photo",
+      "id": "2026-11-30-wm-03",
+      "title": "Wrotki w Savoy Ballroom, Chicago",
+      "by": "Russell Lee, 1941",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Roller_skating_at_the_Savoy_Ballroom_-_Chicago,_Illinois_-_1941.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Roller_skating_at_the_Savoy_Ballroom_-_Chicago,_Illinois_-_1941.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "date": "2026-11-30",
+      "type": "news",
+      "id": "2026-11-30-zelenski-rozejm-linia-frontu",
+      "lang": "pl",
+      "title": "Zełenski gotów na rozejm wzdłuż obecnej linii frontu",
+      "text": "W wywiadzie dla Al-Dżaziry prezydent Ukrainy zaproponował zawieszenie broni na obecnych pozycjach i przejście do rozmów, zastrzegając, że nie oznaczałoby to uznania rosyjskiej aneksji. Wezwał zarazem USA do zaostrzenia sankcji wobec Moskwy i nowego pakietu pomocy wojskowej.",
+      "src": "https://www.polsatnews.pl/wiadomosc/2026-11-29/zelenski-z-propozycja-dla-putina-oferuje-bardzo-duzy-kompromis/",
+      "srcName": "Polsat News"
+    },
+    {
+      "date": "2026-11-30",
+      "type": "article",
+      "id": "2026-11-30-muzyka-starozytnego-swiata",
+      "lang": "en",
+      "title": "Listen to the Music of the Ancient World: From 40,000-Year-Old Flutes to Ancient Greek Songs",
+      "by": "Colin Marshall",
+      "text": "An archaeology video walks through the oldest surviving instruments, starting with Ice Age flutes carved from bird bone and mammoth ivory. Played as replicas, they let us hear something close to what our distant ancestors heard.",
+      "img": "https://cdn8.openculture.com/2026/11/26220924/Screenshot-2026-11-26-at-10.20.37-PM-1024x516.png",
+      "src": "https://www.openculture.com/2026/11/listen-to-the-music-of-the-ancient-world-from-40000-year-old-flutes-to-ancient-greek-songs.html",
+      "srcName": "Open Culture"
+    },
+    {
+      "date": "2026-11-30",
+      "type": "video",
+      "id": "2026-11-30-gucci-lido-il-gioco",
+      "kind": "Film modowy",
+      "title": "Gucci – „Il Gioco” (kampania Gucci Lido) z Daisy Edgar-Jones",
+      "by": "reż. rubberband. – Jason Sondock i Simon Davis (SMUGGLER / Amazed)",
+      "text": "Letnia kampania Gucci Lido 2025 to nastrojowa pocztówka z Riwiery: nadmorskie wille, stare żaglówki i spalone słońcem balkony, po których krążą Daisy Edgar-Jones, David Jonsson i Aliocha Schneider. Zamiast fabuły – klimat wakacyjnego romansu i dziennika z podróży, nagrodzony srebrem w kategorii mody na 1.4 Awards.",
+      "embed": {
+        "p": "vimeo",
+        "id": "1081354060"
+      },
+      "dur": 136,
+      "img": "https://theimpression.com/wp-content/uploads/2025/04/Gucci-Spring-2025-Ad-Campaign-The-Impression-001.jpg",
+      "src": "https://theimpression.com/gucci-lido-spring-2025-ad-campaign-review/",
+      "srcName": "The Impression"
+    },
+    {
+      "date": "2026-11-30",
+      "type": "photo",
+      "id": "2026-11-30-wm-04",
+      "title": "Chłopiec przy lunchu, San Antonio",
+      "by": "Russell Lee, 1939",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Mexican_boy_eating_lunch._San_Antonio,_Texas.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Mexican_boy_eating_lunch._San_Antonio,_Texas.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "date": "2026-11-30",
+      "type": "news",
+      "id": "2026-11-30-ormuz-tankowiec-mina",
+      "lang": "pl",
+      "title": "Kolejny tankowiec wszedł na minę w cieśninie Ormuz",
+      "text": "Strażnicy Rewolucji poinformowali, że trzeci już tankowiec eksplodował i stanął w ogniu po uderzeniu w minę u wybrzeży wyspy Ghanam; nie podano bandery ani losu załogi. Napięcie między Iranem a USA, które blokują irański eksport ropy, rośnie, a irański rial spadł do rekordowo niskiego poziomu.",
+      "src": "https://www.rudaw.net/english/categories/iran/1080386",
+      "srcName": "Rudaw"
+    },
+    {
+      "date": "2026-11-30",
+      "type": "photo",
+      "id": "2026-11-30-wm-05",
+      "title": "Przerwa w południe, Río Piedras",
+      "by": "Jack Delano, 1941",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Sugar_cane_workers_resting_at_the_noon_hour,_Rio_Piedras,_Puerto_Rico.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Sugar_cane_workers_resting_at_the_noon_hour,_Rio_Piedras,_Puerto_Rico.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "date": "2026-11-30",
+      "type": "news",
+      "id": "2026-11-30-kim-wizyta-chiny",
+      "lang": "pl",
+      "title": "Kim Dzong Un z wizytą państwową w Chinach",
+      "text": "Chińskie i północnokoreańskie media państwowe ogłosiły, że przywódca KRLD wkrótce uda się do Chin na zaproszenie Xi Jinpinga, nie podając daty. Byłaby to jego druga podróż do Chin w ciągu nieco ponad miesiąca.",
+      "src": "https://www.koreaherald.com/article/10953660",
+      "srcName": "The Korea Herald"
+    },
+    {
+      "date": "2026-11-30",
+      "type": "article",
+      "id": "2026-11-30-nan-goldin-siedem-glosow",
+      "lang": "en",
+      "title": "Seven Artists and Writers on the Genius of Nan Goldin",
+      "by": "Will Ferreira Dyke",
+      "text": "As a new Nan Goldin exhibition opens at London's Hayward Gallery, seven admirers, Alec Soth among them, reflect on what her work changed. They return to The Ballad of Sexual Dependency and to her way of turning the slideshow into an intimate, ever-shifting form.",
+      "img": "https://images-prod.anothermag.com/933/33-80-933-621/azure/another-prod/480/0/480499.jpg",
+      "src": "https://www.anothermag.com/art-photography/17661/nan-goldin-photography-artists-writers-legacy-hayward-gallery",
+      "srcName": "AnOther"
+    },
+    {
+      "date": "2026-11-30",
+      "type": "photo",
+      "id": "2026-11-30-wm-06",
+      "title": "Budka cyrkowa na jarmarku",
+      "by": "Jack Delano, 1941",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/1/19/Freak_show_1941.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Freak_show_1941.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "date": "2026-11-30",
+      "type": "news",
+      "id": "2026-11-30-kaczynski-protest-tk",
+      "lang": "pl",
+      "title": "Kaczyński na manifestacji przed Trybunałem Konstytucyjnym",
+      "text": "Prezes PiS przemawiał na niedzielnym proteście pod TK, który zgromadził co najmniej kilkaset osób, nazywając Trybunał ostatnią zaporą praworządności i oskarżając rywali o chęć podporządkowania Polski Niemcom i Rosji. Zapowiedział, że po wyborach w 2027 roku Trybunałem pokieruje prezes uznawany przez jego obóz za legalnego.",
+      "src": "https://www.polsatnews.pl/wiadomosc/2026-11-29/kaczynski-przemowil-pod-tk-wspomnial-o-niemcach-i-rosjanach/",
+      "srcName": "Polsat News"
+    },
+    {
+      "date": "2026-11-30",
+      "type": "photo",
+      "id": "2026-11-30-wm-07",
+      "title": "Hooverville w Portland",
+      "by": "Arthur Rothstein, 1936",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Hooverville_Portland_Oregon_1936.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Hooverville_Portland_Oregon_1936.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "date": "2026-11-30",
+      "type": "video",
+      "id": "2026-11-30-depeche-mode-enjoy-the-silence",
+      "kind": "Teledysk · klasyka",
+      "title": "Depeche Mode – „Enjoy the Silence”",
+      "by": "reż. Anton Corbijn",
+      "text": "Dave Gahan w królewskim płaszczu i koronie wędruje z leżakiem przez alpejskie śniegi, plaże Algarve i szkockie wzgórza, szukając miejsca, by po prostu usiąść w ciszy. Corbijn zrobił z tego obrazu przypowieść o kimś, kto ma wszystko, a pragnie tylko spokoju – to jeden z najbardziej rozpoznawalnych klipów 1990 roku.",
+      "embed": {
+        "p": "yt",
+        "id": "aGSKrC7dGcY"
+      },
+      "img": "https://i.ytimg.com/vi/aGSKrC7dGcY/hqdefault.jpg",
+      "src": "https://en.wikipedia.org/wiki/Enjoy_the_Silence",
+      "srcName": "Wikipedia"
+    },
+    {
+      "date": "2026-11-30",
+      "type": "news",
+      "id": "2026-11-30-sondaz-zerwanie-relacji-rosja",
+      "lang": "pl",
+      "title": "Prawie połowa Polaków za zerwaniem stosunków z Rosją",
+      "text": "W sondażu SW Research dla Rzeczpospolitej 47,4 proc. badanych opowiedziało się za zerwaniem relacji dyplomatycznych z Rosją po naruszeniu polskiej przestrzeni przez rosyjskie pociski, a przeciw było 26,8 proc. To pokłosie incydentu z 20 listopada, gdy rakiety spadły na Podkarpaciu i Lubelszczyźnie.",
+      "src": "https://www.polsatnews.pl/wiadomosc/2026-11-29/co-zrobic-w-reakcji-na-rosyjskie-pociski-jasny-wynik-sondazu/",
+      "srcName": "Polsat News"
+    },
+    {
+      "date": "2026-11-30",
+      "type": "article",
+      "id": "2026-11-30-big-girls-dont-cry",
+      "lang": "en",
+      "title": "Big Girls Don't Cry Will Make You Rethink Your Adolescence",
+      "by": "Nick Levine",
+      "text": "Paloma Schneideman talks about her debut feature, produced by Jane Campion, about a 14-year-old in mid-2000s New Zealand fixated on the local cool girl. The film treats teenage shame and desire with unusual tenderness, showing a girl who wants to be seen as an adult but still needs to be loved like a child.",
+      "img": "https://images-prod.anothermag.com/1200/0-0-1350-900/azure/another-prod/480/0/480472.jpg",
+      "src": "https://www.anothermag.com/design-living/17651/big-girls-dont-cry-paloma-schniedeman-interview",
+      "srcName": "AnOther"
+    },
+    {
+      "date": "2026-11-30",
+      "type": "photo",
+      "id": "2026-11-30-wm-08",
+      "title": "Chłopcy z sortowni węgla, Pittston",
+      "by": "Lewis Hine, 1911",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/6/60/Group_of_breaker_boys._Smallest_is_Sam_Beloma.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Group_of_breaker_boys._Smallest_is_Sam_Beloma.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "date": "2026-11-30",
+      "type": "news",
+      "id": "2026-11-30-petersburg-brak-paliwa",
+      "lang": "pl",
+      "title": "W Petersburgu brakuje paliwa po ukraińskich atakach",
+      "text": "Stacje w Petersburgu limitują sprzedaż benzyny i oleju napędowego po tym, jak ukraińskie drony poważnie uszkodziły rafinerię w Kiriszi, drugą co do wielkości w Rosji. Ukraina w niecały miesiąc uderzyła w co najmniej 20 rosyjskich rafinerii, a Rosja zwiększa import benzyny.",
+      "src": "https://www.rmf24.pl/fakty/swiat/news-w-petersburgu-wyschly-dystrybutory-ukrainskie-uderzenia-spar,nIdn,1028183",
+      "srcName": "RMF24"
+    },
+    {
+      "date": "2026-11-30",
+      "type": "photo",
+      "id": "2026-11-30-wm-09",
+      "title": "Dzieci przędzalni, Newton (Karolina Płn.)",
+      "by": "Lewis Hine, 1908",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Child_workers_in_Newton,_NC.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Child_workers_in_Newton,_NC.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "date": "2026-11-30",
+      "type": "news",
+      "id": "2026-11-30-ue-podatek-plastikowy",
+      "lang": "pl",
+      "title": "Polska zapłaci więcej do budżetu UE za plastik",
+      "text": "Nowa propozycja na lata 2028–2034 podnosi unijną opłatę od niepoddanych recyklingowi opakowań plastikowych z 0,80 do 1,25 euro za kilogram. Roczna składka Polski wzrosłaby z ok. 277 do ponad 433 mln euro, a Warszawa będzie zabiegać o utrzymanie przysługującej jej ulgi.",
+      "src": "https://www.rmf24.pl/fakty/polityka/news-kolejny-wzrost-polskiej-daniny-do-budzetu-ue-tym-razem-chodz,nIdn,1028127",
+      "srcName": "RMF24"
+    },
+    {
+      "date": "2026-11-30",
+      "type": "article",
+      "id": "2026-11-30-pompidou-massy",
+      "lang": "en",
+      "title": "Timber grid and external stair offer \"a wink\" to Centre Pompidou at its annexe in Massy",
+      "by": "Jon Astbury",
+      "text": "PCA-Stream has completed Centre Pompidou Francilien in Massy, a storage and exhibition building for the museum's collection. Its gridded timber deck and outdoor staircase nod to the high-tech look of the famous Paris original.",
+      "img": "https://static-2026.dezeen.com/uploads/2026/11/centre-pompidou-francilien-pca-stream-architecture-storage-exhibitions-france-cultural-infrastructure_dezeen_2364_hero.jpg",
+      "src": "https://www.dezeen.com/2026/11/28/centre-pompidou-francilien-pca-stream/",
+      "srcName": "Dezeen"
+    },
+    {
+      "date": "2026-11-30",
+      "type": "photo",
+      "id": "2026-11-30-wm-10",
+      "title": "Włóczęga w nowojorskiej piwnicy",
+      "by": "Jacob Riis, ok. 1890",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/3/36/Jacob_Riis_-_The_Tramp.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Jacob_Riis_-_The_Tramp.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "date": "2026-11-30",
+      "type": "video",
+      "id": "2026-11-30-doechii-anxiety",
+      "kind": "Teledysk · nagroda",
+      "title": "Doechii – „Anxiety”",
+      "by": "reż. James Mackel (Adele Drive / More Avenue)",
+      "text": "Zdobywca nagrody Grammy 2026 za najlepszy teledysk (Best Music Video). W słonecznym podmiejskim domu pilnowanym przez bliźniaczki rodem z „Lśnienia” chaos narasta z każdym ujęciem, aż Doechii ucieka na ulicę – mija słonia i rozkręca wielki taneczny finał.",
+      "embed": {
+        "p": "yt",
+        "id": "riCP9x31Kuk"
+      },
+      "img": "https://admin.promonews.tv/sites/default/files/styles/bmvd_list/public/Doechii%20%27Anxiety%27%20by%20James%20Mackel.png?itok=--AX4gau",
+      "src": "https://en.wikipedia.org/wiki/Grammy_Award_for_Best_Music_Video",
+      "srcName": "Wikipedia / IMVDb"
+    },
+    {
+      "date": "2026-11-30",
+      "type": "news",
+      "id": "2026-11-30-mroz-ostrzezenia-imgw",
+      "lang": "pl",
+      "title": "Silny mróz na południu kraju, IMGW ostrzega",
+      "text": "Na Śląsku, w Małopolsce i na Podkarpaciu nocą temperatura może spaść do ok. -15, a miejscami -17 stopni, ostrzeżenia obowiązują do wtorku. Od czwartku z zachodu nadejdzie cieplejsze powietrze z marznącymi opadami i ryzykiem gołoledzi.",
+      "src": "https://www.rmf24.pl/fakty/pogoda/news-siarczysty-mroz-gololedz-na-drogach-niebezpiecznie-co-szykuj,nIdn,1028141",
+      "srcName": "RMF24"
+    },
+    {
+      "date": "2026-11-30",
+      "type": "photo",
+      "id": "2026-11-30-wm-11",
+      "title": "Podwórze w Scheunenviertel, Berlin",
+      "by": "Heinrich Zille, ok. 1900",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/5/59/Heinrich_Zille_Im_Scheunenviertel.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Heinrich_Zille_Im_Scheunenviertel.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "date": "2026-11-30",
+      "type": "article",
+      "id": "2026-11-30-fiona-quadri-billboardy",
+      "lang": "en",
+      "title": "Fiona Quadri takes billboards out of the business of selling",
+      "by": "Ellis Tree",
+      "text": "In The Abundance of Being, London artist Fiona Quadri swaps adverts on city billboards for dense, colourful collages of everyday life. Each piece responds to its site, making local people and communities visible on the commute.",
+      "img": "https://m.itsnicethat.com/original_images/jam_afternoon.png",
+      "src": "https://www.itsnicethat.com/articles/fiona-quadri-the-abundance-of-being-art-project-261126",
+      "srcName": "It's Nice That"
+    },
+    {
+      "date": "2026-11-30",
+      "type": "photo",
+      "id": "2026-11-30-wm-12",
+      "title": "Poranek w plenerze",
+      "by": "Clarence H. White, 1905",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Clarence_H._White_-_Morning._Camera_Work_no._23.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Clarence_H._White_-_Morning._Camera_Work_no._23.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "date": "2026-11-30",
+      "type": "article",
+      "id": "2026-11-30-tradmaxxing-yesteryear",
+      "lang": "pl",
+      "title": "Tradmaxxing, czyli jak skomercjalizować trend tradycyjnych żon",
+      "by": "Aleksandra Kumala",
+      "text": "Recenzja powieści „Yesteryear” Caro Claire Burke o influencerce tradwife z farmy w Idaho, która musi zderzyć instagramową wizję przeszłości z prawdziwą. Autorka tekstu zarzuca książce, że zamiast zmierzyć się z rosnącą normalizacją nierówności płci, wykonuje tylko ruchy pozorowane.",
+      "img": "https://krytykapolityczna.pl/wp-content/uploads/2026/11/The_Ladies_home_journal_1948_14764187131.jpg",
+      "src": "https://krytykapolityczna.pl/kultura/yesteryear-caro-claire-burke-tradwife/",
+      "srcName": "Krytyka Polityczna"
+    },
     {
       "date": "2026-11-29",
       "type": "video",
@@ -8762,148 +9131,6 @@
       "img": "https://cdn8.openculture.com/2026/10/28221423/trial-1.jpg",
       "src": "https://www.openculture.com/2026/10/surreal-pinscreen-animations-bring-kafka-gogol-mussorgsky-to-life-1933-1972.html",
       "srcName": "Open Culture"
-    },
-    {
-      "date": "2026-10-30",
-      "type": "video",
-      "id": "2026-10-30-texas-another-way-to-cry",
-      "kind": "Teledysk",
-      "title": "Texas – „Another Way To Cry”",
-      "by": "reż. Niall Trask (Riff Raff Films)",
-      "text": "Zespół, który wziął nazwę od „Paris, Texas” Wendersa, odtwarza kluczową scenę filmu – tyle że w szkockiej dolinie Glen Coe. Robert Carlyle w czapce z daszkiem i marynarce składa hołd Harry’emu Deanowi Stantonowi, a obok niego gra Sharleen Spiteri.",
-      "embed": {
-        "p": "yt",
-        "id": "jIAvWrEYIMA"
-      },
-      "img": "https://admin.promonews.tv/sites/default/files/styles/bmvd_list/public/webform/Screenshot%202026-10-26%20at%2011.16.42.jpg?itok=zGpivWVa",
-      "src": "https://www.promonews.tv/videos/2026/10/29/texas-another-way-cry-niall-trask/96781",
-      "srcName": "Promonews"
-    },
-    {
-      "date": "2026-10-30",
-      "type": "article",
-      "id": "2026-10-30-sagrada-familia-megaprojekt",
-      "lang": "en",
-      "title": "Inside the Making of the Sagrada Família",
-      "text": "Ekipa kanału The B1M weszła do krzyża na szczycie centralnej wieży i do piwnicznej pracowni makiet, gdzie wciąż sprawdza się, jak zbudować to, czego Gaudí nie zdążył rozrysować. Wieżę zwieńczono w lutym, ale na wnętrza, dachy i fasadę główną trzeba poczekać jeszcze około dekady.",
-      "img": "https://cdn8.openculture.com/2026/10/27214713/Sagrada_Familia_02-1-1024x768.jpg",
-      "src": "https://www.openculture.com/2026/10/inside-the-making-of-the-sagrada-familia-barcelonas-144-year-megaproject.html",
-      "srcName": "Open Culture"
-    },
-    {
-      "date": "2026-10-30",
-      "type": "article",
-      "id": "2026-10-30-prymusy-z-oslej-lawki",
-      "lang": "pl",
-      "title": "Prymusy z Oślej Ławki",
-      "text": "Reportaż o Latarni na Wenei – darmowej scenie pod chmurką w Gnieźnie, którą od 2018 roku prowadzi stowarzyszenie Ośla Ławka bez etatów i stałego budżetu. Działacze chcą zrobić klub w sąsiedniej przepompowni, ale miasto milczy, więc napisali już do ministra kultury.",
-      "img": "https://www.dwutygodnik.com/_next/image?url=https%3A%2F%2Fdwutygodnik-storage.s3.eu-central-1.amazonaws.com%2Fprod%2Fpublic%2Fmedia%2Fuploads%2F1792744435967-jarzmofot.SebastianUciski.jpg&w=1920&q=75",
-      "src": "https://www.dwutygodnik.com/artykul/12726-prymusy-z-oslej-lawki.html",
-      "srcName": "Dwutygodnik"
-    },
-    {
-      "date": "2026-10-30",
-      "type": "video",
-      "id": "2026-10-30-dior-a24-zamiri",
-      "kind": "Film modowy",
-      "title": "Dior × A24 – „A24 meets Dior”",
-      "by": "reż. Aidan Zamiri (Object & Animal)",
-      "text": "Sabrina Carpenter, Josh O’Connor, Camille Cottin, Drew Starkey i Sophie Wilde próbują „zostać” Jonathanem Andersonem – ćwiczą jego pokłony po pokazie i kaleczą północnoirlandzki akcent, aż ktoś pęka. Dwuminutowa komedia otwiera dwuletnią współpracę Diora z A24, a sam Anderson pojawia się w cameo.",
-      "embed": {
-        "p": "yt",
-        "id": "LutBUtHdxKM"
-      },
-      "dur": 142,
-      "img": "https://imgix.bustle.com/uploads/image/2026/9/10/4242d59e/behind-the-scenes-c.jpg?w=1200&h=630&fit=crop&crop=focalpoint&fm=jpg&fp-x=0.4659&fp-y=0.4147",
-      "src": "https://lbbonline.com/news/5-Jonathan-Andersons-Walk-Into-the-Cherry-Lane-Theatre-for-A24-and-Dior",
-      "srcName": "LBB Online"
-    },
-    {
-      "date": "2026-10-30",
-      "type": "article",
-      "id": "2026-10-30-hazoume-my-blue-period",
-      "lang": "en",
-      "title": "Romuald Hazoumè – My Blue Period",
-      "text": "Artysta z Beninu robi maski z plastikowych kanistrów, piór, siatek i zużytych pędzli, mówiąc nimi o dziedzictwie kolonializmu, klimacie i wojnach. Błękit nowej serii w londyńskiej October Gallery ma równoważyć „czerwone linie” przemocy; wystawa trwa do 21 listopada.",
-      "img": "https://www.thisiscolossal.com/wp-content/uploads/2026/10/hazoume-3.jpg",
-      "src": "https://www.thisiscolossal.com/2026/10/romuald-hazoume-plastic-jug-mask-sculptures/",
-      "srcName": "Colossal"
-    },
-    {
-      "date": "2026-10-30",
-      "type": "article",
-      "id": "2026-10-30-kola-barw-goethe-newton",
-      "lang": "en",
-      "title": "Koła barw od Newtona do Goethego",
-      "text": "Przegląd kół kolorów z lat 1665–1810: od newtonowskiego podziału światła na siedem barw, przez sześć barw podstawowych i pochodnych Mosesa Harrisa, po koło Goethego i Schillera łączące kolory z temperamentami. Piękne tablice i spór, który ciągnął się aż do XIX wieku.",
-      "img": "https://cdn8.openculture.com/2026/10/27222559/color-wheels.jpg",
-      "src": "https://www.openculture.com/2026/10/the-vibrant-color-wheels-designed-by-goethe-newton-other-theorists.html",
-      "srcName": "Open Culture"
-    },
-    {
-      "date": "2026-10-30",
-      "type": "video",
-      "id": "2026-10-30-fka-twigs-cellophane",
-      "kind": "Teledysk · nagroda",
-      "title": "FKA twigs – „Cellophane”",
-      "by": "reż. Andrew Thomas Huang (Object & Animal)",
-      "text": "Twigs tańczy na rurze przed niewidzialną publicznością, wspina się ku latającej istocie z własną twarzą i spada do podziemia, gdzie oblepiają ją gliną. Klip zdobył cztery statuetki UK Music Video Awards 2019 (m.in. najlepszy teledysk alternatywny i zdjęcia) oraz nominację do Grammy 2020 za najlepszy teledysk.",
-      "embed": {
-        "p": "yt",
-        "id": "YkLjqFpBh84"
-      },
-      "img": "https://lede-admin.stereogum.com/wp-content/uploads/sites/64/2019/04/fka-twigs-cellophane-single-1556117421-scaled.jpg",
-      "src": "https://en.wikipedia.org/wiki/Cellophane_(FKA_Twigs_song)",
-      "srcName": "Wikipedia"
-    },
-    {
-      "date": "2026-10-30",
-      "type": "article",
-      "id": "2026-10-30-big-walk-spacer-przez-dzwieki",
-      "lang": "pl",
-      "title": "Spacer przez dźwięki",
-      "text": "Recenzja „Big Walk” od twórców „Untitled Goose Game”: do dwunastu graczy wędruje po tajemniczej wyspie, a głos cichnie z odległością, odbija się echem w jaskiniach i trzeszczy w krótkofalówkach. Komunikacja jest tu właściwą zagadką, a gra – świętem współpracy.",
-      "img": "https://www.dwutygodnik.com/_next/image?url=https%3A%2F%2Fdwutygodnik-storage.s3.eu-central-1.amazonaws.com%2Fprod%2Fpublic%2Fmedia%2Fuploads%2F1793028859757-IMG7937.jpeg&w=1920&q=75",
-      "src": "https://www.dwutygodnik.com/artykul/12732-spacer-przez-dzwieki.html",
-      "srcName": "Dwutygodnik"
-    },
-    {
-      "date": "2026-10-30",
-      "type": "article",
-      "id": "2026-10-30-krasner-pollock-met",
-      "lang": "en",
-      "title": "Krasner and Pollock at the Met",
-      "text": "Lucy Ives chwali wystawę „Past Continuous” za oszczędny, mądry montaż i przekonuje, że widzów przyciąga przede wszystkim to, jak Lee Krasner malowała i jak przetrwała małżeństwo z Pollockiem. Podsłuchana w sali uwaga o jej wyglądzie pokazuje, że seksizm wokół takich retrospektyw wcale nie zniknął.",
-      "img": "https://storage.ghost.io/c/51/f8/51f871d8-b6be-4a73-b958-0ca4fff0110a/content/images/size/w1200/2026/10/Untitled-3.jpg",
-      "src": "https://hyperallergic.com/the-mets-krasner-and-pollock-show-is-a-breathtaking-upending/",
-      "srcName": "Hyperallergic"
-    },
-    {
-      "date": "2026-10-30",
-      "type": "video",
-      "id": "2026-10-30-white-stripes-blue-orchid",
-      "kind": "Teledysk · klasyka",
-      "title": "The White Stripes – „Blue Orchid”",
-      "by": "reż. Floria Sigismondi",
-      "text": "Gotycka, niepokojąca baśń z modelką Karen Elson, która kończy się kopytami konia zawieszonymi nad jej głową i nagłą czernią. Na planie Elson poznała Jacka White’a – wkrótce potem wzięli ślub.",
-      "embed": {
-        "p": "yt",
-        "id": "jW8UlrtcEac"
-      },
-      "img": "https://i.ytimg.com/vi/jW8UlrtcEac/hqdefault.jpg",
-      "src": "https://en.wikipedia.org/wiki/Blue_Orchid",
-      "srcName": "Wikipedia"
-    },
-    {
-      "date": "2026-10-30",
-      "type": "article",
-      "id": "2026-10-30-gretchen-scherer-in-time",
-      "lang": "en",
-      "title": "Gretchen Scherer – In Time",
-      "text": "Maksymalistyczne obrazy historycznych wnętrz – muzeów, salonów, pałacowych sal i kościołów – gęsto obwieszonych dziełami sztuki i wypełnionych meblami, często według realnych miejsc. Wystawa w nowojorskiej Monya Rowe Gallery potrwa do 9 stycznia.",
-      "img": "https://www.thisiscolossal.com/wp-content/uploads/2026/10/scherer-11.jpg",
-      "src": "https://www.thisiscolossal.com/2026/10/gretchen-scherer-in-time-paintings-art-history-interiors/",
-      "srcName": "Colossal"
     }
   ]
 }
