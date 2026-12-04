@@ -1,6 +1,362 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "items": [
+    {
+      "date": "2026-12-04",
+      "type": "video",
+      "id": "2026-12-04-loewe-i-dreamt-of-loewe",
+      "kind": "Film modowy",
+      "title": "LOEWE – „I Dreamt of LOEWE” (zapowiedź kolekcji męskiej wiosna-lato 2024)",
+      "by": "reż. Luca Guadagnino i Jonathan Anderson (Lumen Lab; zdjęcia Edu Grau)",
+      "text": "Nagi chłopak budzi się na kanapie w nowojorskiej galerii David Zwirner, otoczony rzeźbami „Echolalia” Franza Westa, a wokół snują się modele w nowej kolekcji. Krótki, senny film nakręcony na taśmie 35 mm pod transowy podkład Tzusinga.",
+      "embed": {
+        "p": "yt",
+        "id": "4gzqeGURHec"
+      },
+      "dur": 179,
+      "img": "https://images-prod.anothermag.com/1200/0-61-1734-1156/azure/another-prod/430/5/435056.jpg",
+      "src": "https://anothermag.com/fashion-beauty/14937/luca-guadagnino-loewe-jonathan-anderson-short-film",
+      "srcName": "AnOther"
+    },
+    {
+      "date": "2026-12-04",
+      "type": "news",
+      "id": "2026-12-04-sejm-dwukadencyjnosc",
+      "lang": "pl",
+      "title": "Sejm znosi limit dwóch kadencji dla wójtów i burmistrzów",
+      "text": "Senacki projekt zmiany Kodeksu wyborczego przeszedł stosunkiem głosów 223 do 212 przy 7 wstrzymujących. W październiku podobny projekt PSL przepadł różnicą zaledwie dwóch głosów.",
+      "src": "https://tvn24.pl/polska/sejm-zdecydowal-w-sprawie-dwukadencyjnosci-w-samorzadach-st9371199",
+      "srcName": "TVN24"
+    },
+    {
+      "date": "2026-12-04",
+      "type": "photo",
+      "id": "2026-12-04-wm-01",
+      "title": "Paryż, rue Saint-Rustique na Montmartrze",
+      "by": "Eugène Atget, 1922",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Eug%C3%A8ne_Atget,_Rue_St._Rustique,_Montmartre,_1922.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Eug%C3%A8ne_Atget,_Rue_St._Rustique,_Montmartre,_1922.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "date": "2026-12-04",
+      "type": "article",
+      "id": "2026-12-04-vandebrug-emulsion",
+      "lang": "en",
+      "title": "Landscapes Assembled From Peeled Photographs",
+      "by": "Kate Mothes",
+      "text": "Antwerp-based Joost Vandebrug lifts photographic emulsions onto cards and arranges them into grids, so each landscape becomes a mosaic of slightly mismatched fragments. Creases and flaws are kept on purpose, mirroring how memory reshapes places.",
+      "img": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/vandebrug-5.jpeg",
+      "src": "https://www.thisiscolossal.com/2026/12/joost-vandebrug-photography-emulsion-transfers-landscapes-memory/",
+      "srcName": "Colossal"
+    },
+    {
+      "date": "2026-12-04",
+      "type": "news",
+      "id": "2026-12-04-psl-mentzen-spotkanie",
+      "lang": "pl",
+      "title": "Kosiniak-Kamysz przy stole z Mentzenem",
+      "text": "Lider PSL opublikował zdjęcie ze spotkania z politykami Nowej Nadziei, tłumacząc, że rozmawiano o propozycjach zmian w konstytucji. Tusk zapewnił, że to część wspólnego planu, a koalicji KO–PSL nie da się rozbić.",
+      "src": "https://tvn24.pl/polska/donald-tusk-o-spotkaniu-wladyslawa-kosiniaka-kamysza-i-slawomira-mentzena-czesc-naszego-planu-st9371223",
+      "srcName": "TVN24"
+    },
+    {
+      "date": "2026-12-04",
+      "type": "photo",
+      "id": "2026-12-04-wm-02",
+      "title": "Paryż, szyld „À l'Homme Armé” przy rue des Blancs-Manteaux",
+      "by": "Eugène Atget, ok. 1900",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Eug%C3%A8ne_Atget,_%C3%80_L%27Homme_Arm%C3%A9,_25_rue_des_Blancs-Manteaux,_Paris.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Eug%C3%A8ne_Atget,_%C3%80_L%27Homme_Arm%C3%A9,_25_rue_des_Blancs-Manteaux,_Paris.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "date": "2026-12-04",
+      "type": "news",
+      "id": "2026-12-04-ceny-gazu-2027",
+      "lang": "pl",
+      "title": "Ceny gazu dla domów zamrożone także w 2027 roku",
+      "text": "Sejm niemal jednogłośnie przyjął ustawę utrzymującą dla gospodarstw domowych i instytucji publicznych cenę 197,29 zł netto za MWh. Resort energii zapowiada osobną ustawę ograniczającą ceny ciepła systemowego.",
+      "src": "https://energia.rp.pl/gaz/art45586401-sejm-zamrozil-ceny-gazu-rzad-zapowiada-kolejne-oslony",
+      "srcName": "Rzeczpospolita"
+    },
+    {
+      "date": "2026-12-04",
+      "type": "photo",
+      "id": "2026-12-04-wm-03",
+      "title": "Londyn, wędrowni koczownicy przy wozie mieszkalnym",
+      "by": "John Thomson, 1877",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/John_Thomson_(Scottish,_1837-1921)_-_London_Nomades_-_2019.48_-_Cleveland_Museum_of_Art.jpg/1280px-John_Thomson_(Scottish,_1837-1921)_-_London_Nomades_-_2019.48_-_Cleveland_Museum_of_Art.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:John_Thomson_(Scottish,_1837-1921)_-_London_Nomades_-_2019.48_-_Cleveland_Museum_of_Art.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "date": "2026-12-04",
+      "type": "video",
+      "id": "2026-12-04-sugababes-love-language",
+      "kind": "Teledysk",
+      "title": "Sugababes – „Love Language”",
+      "by": "reż. Douglas Reddan (FRIEND)",
+      "text": "Mutya, Keisha i Siobhán śpiewają w pustym kinie – najpierw każda osobno, potem w zwielokrotnionych kopiach, wreszcie razem. Skromna, nostalgiczna zapowiedź pierwszej od 26 lat płyty oryginalnego składu.",
+      "embed": {
+        "p": "yt",
+        "id": "IS3d9m_1WdI"
+      },
+      "img": "https://admin.promonews.tv/sites/default/files/styles/bmvd_list/public/webform/Screenshot%202026-12-01%20at%2013.28.24.png?itok=GEJ8NBNF",
+      "src": "https://www.promonews.tv/videos/2026/12/01/sugababes-love-language-douglas-reddan/97175",
+      "srcName": "Promonews"
+    },
+    {
+      "date": "2026-12-04",
+      "type": "news",
+      "id": "2026-12-04-gololedz-szpitale",
+      "lang": "pl",
+      "title": "Gołoledź sparaliżowała drogi i oblężenie SOR-ów",
+      "text": "Marznący deszcz zamienił ulice i chodniki w lodowiska, a w czwartkowy wieczór w samym Szpitalu Bródnowskim w kolejce czekało ponad 130 osób. Na przejeździe w Porażynie pociąg uderzył w auto, z którego kierowca zdążył wyskoczyć.",
+      "src": "https://tvn24.pl/poznan/trudne-warunki-pogodowe-pacjenci-z-urazami-zglaszaja-sie-do-szpitali-st9370368",
+      "srcName": "TVN24"
+    },
+    {
+      "date": "2026-12-04",
+      "type": "photo",
+      "id": "2026-12-04-wm-04",
+      "title": "Berlin, skrzyżowanie na Friedrichstraße",
+      "by": "Heinrich Zille, ok. 1900",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Zille,_Heinrich_-_Berlin_%E2%80%93_Stra%C3%9Fen_und_Stra%C3%9Fenszenen,_auf_einer_Kreuzung_der_Friedrichstra%C3%9Fe_(Zeno_Fotografie).jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Zille,_Heinrich_-_Berlin_%E2%80%93_Stra%C3%9Fen_und_Stra%C3%9Fenszenen,_auf_einer_Kreuzung_der_Friedrichstra%C3%9Fe_(Zeno_Fotografie).jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "date": "2026-12-04",
+      "type": "article",
+      "id": "2026-12-04-drzewo-zycia-mozaika",
+      "lang": "en",
+      "title": "A Mariupol Mosaic Reborn From Rubble",
+      "by": "Kate Mothes",
+      "text": "Kyiv artists rebuilt Alla Horska’s 1967 mosaic “The Tree of Life” from ceramic, glass and wood fragments salvaged from bombed buildings. The original, once bricked over by the Soviets, was damaged by shelling in 2022.",
+      "img": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/tree-of-life-9-960x617.png",
+      "src": "https://www.thisiscolossal.com/2026/12/historic-ukraine-mosaic-tree-of-life/",
+      "srcName": "Colossal"
+    },
+    {
+      "date": "2026-12-04",
+      "type": "news",
+      "id": "2026-12-04-ue-wizy-rosjanie",
+      "lang": "pl",
+      "title": "UE ograniczy wizy dla Rosjan",
+      "text": "Ministrowie spraw wewnętrznych państw Unii uzgodnili ostrzejszą kontrolę wniosków i mniej wiz turystycznych oraz sportowych dla obywateli Rosji. Porozumienie nie jest wiążące prawnie, ale jest odpowiedzią na nasilone ataki hybrydowe.",
+      "src": "https://www.rmf24.pl/fakty/swiat/news-ograniczenia-dla-rosjan-w-europie-unia-europejska-tnie-liczb,nIdn,1028874",
+      "srcName": "RMF24"
+    },
+    {
+      "date": "2026-12-04",
+      "type": "photo",
+      "id": "2026-12-04-wm-05",
+      "title": "Manhattan, Union Square",
+      "by": "Berenice Abbott, 1936",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Union_Square,_Manhattan_(NYPL_b13668355-482717).jpg/1280px-Union_Square,_Manhattan_(NYPL_b13668355-482717).jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Union_Square,_Manhattan_(NYPL_b13668355-482717).jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "date": "2026-12-04",
+      "type": "photo",
+      "id": "2026-12-04-wm-06",
+      "title": "Manhattan, Most Manhattański od strony Bowery i Canal Street",
+      "by": "Berenice Abbott, 1936",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Manhattan_Bridge,_From_Bowery_and_Canal_Street,_Manhattan_to_Warren_and_Bridge_Street,_Brooklyn,_Manhattan_(NYPL_b13668355-482814).jpg/1280px-Manhattan_Bridge,_From_Bowery_and_Canal_Street,_Manhattan_to_Warren_and_Bridge_Street,_Brooklyn,_Manhattan_(NYPL_b13668355-482814).jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Manhattan_Bridge,_From_Bowery_and_Canal_Street,_Manhattan_to_Warren_and_Bridge_Street,_Brooklyn,_Manhattan_(NYPL_b13668355-482814).jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "date": "2026-12-04",
+      "type": "video",
+      "id": "2026-12-04-missy-elliott-the-rain",
+      "kind": "Teledysk · klasyka",
+      "title": "Missy Elliott – „The Rain (Supa Dupa Fly)”",
+      "by": "reż. Hype Williams",
+      "text": "Debiut Missy u Hype'a Williamsa z 1997 r.: obiektyw rybie oko i lśniący, nadmuchany kombinezon przypominający worek na śmieci zmieniły wyobrażenie o tym, jak może wyglądać raperka. W 2023 r. Rolling Stone uznał go za najlepszy rapowy teledysk w historii.",
+      "embed": {
+        "p": "yt",
+        "id": "hHcyJPTTn9w"
+      },
+      "img": "https://i.ytimg.com/vi/hHcyJPTTn9w/hqdefault.jpg",
+      "src": "https://en.wikipedia.org/wiki/The_Rain_(Supa_Dupa_Fly)",
+      "srcName": "Wikipedia"
+    },
+    {
+      "date": "2026-12-04",
+      "type": "news",
+      "id": "2026-12-04-rubio-rosja-nie-chce-pokoju",
+      "lang": "pl",
+      "title": "Rubio do sojuszników: Rosja nie traktuje rozmów poważnie",
+      "text": "Według „Wall Street Journal” sekretarz stanu USA powiedział na zamkniętym spotkaniu NATO, że Moskwa nie jest zainteresowana pokojem, i zachęcał Europę do większej pomocy wojskowej dla Kijowa. To wyraźnie inny ton niż u Trumpa i jego wysłanników.",
+      "src": "https://www.jpost.com/international/internationalrussia-ukraine-war/article-917080",
+      "srcName": "The Jerusalem Post"
+    },
+    {
+      "date": "2026-12-04",
+      "type": "photo",
+      "id": "2026-12-04-wm-07",
+      "title": "Belzoni, Missisipi – sobotnie wejście „dla kolorowych” do kina",
+      "by": "Marion Post Wolcott, 1939",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/1/16/Negro_going_in_colored_entrance_of_movie_house_on_Saturday_afternoon,_Belzoni,_Mississippi_Delta,_Mississippi_LOC_3549667550.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Negro_going_in_colored_entrance_of_movie_house_on_Saturday_afternoon,_Belzoni,_Mississippi_Delta,_Mississippi_LOC_3549667550.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "date": "2026-12-04",
+      "type": "article",
+      "id": "2026-12-04-kristin-field-pigmenty",
+      "lang": "en",
+      "title": "A Summer Garden Turned Into 81 Paints",
+      "by": "Grace Ebert",
+      "text": "Chicago artist Kristin Field grew 77 plants in one season and processed their roots, leaves and flowers into watercolour pigments. She accepts that many of these natural colours will fade over time.",
+      "img": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/field-8.jpeg",
+      "src": "https://www.thisiscolossal.com/2026/12/kristin-field-garden-pigments/",
+      "srcName": "Colossal"
+    },
+    {
+      "date": "2026-12-04",
+      "type": "news",
+      "id": "2026-12-04-kijow-zaloba",
+      "lang": "pl",
+      "title": "Dzień żałoby w Kijowie",
+      "text": "Piątek jest w stolicy Ukrainy dniem żałoby po rosyjskich atakach z 2 i 3 grudnia, w których zginęło co najmniej 13 osób. Jeden z dronów trafił w dach centrum handlowego na Obołoni.",
+      "src": "https://ua.news/en/capital/4-grudnia-v-kiievi-ogolosili-dnem-zhalobi-za-zagiblimi-vnaslidok-rosiiskikh-atak",
+      "srcName": "UA.News"
+    },
+    {
+      "date": "2026-12-04",
+      "type": "photo",
+      "id": "2026-12-04-wm-08",
+      "title": "Ozarki, Missouri – dzieci odbierają pocztę ze skrzynki",
+      "by": "John Vachon, 1940",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/6/6f/John_Vachon,_Ozark_children_getting_mail_from_RFD_box,_Missouri,_1940.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:John_Vachon,_Ozark_children_getting_mail_from_RFD_box,_Missouri,_1940.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "date": "2026-12-04",
+      "type": "article",
+      "id": "2026-12-04-plakaty-radykalne",
+      "lang": "en",
+      "title": "2,400 Radical Posters, Now Online",
+      "by": "Josh Jones",
+      "text": "The University of Michigan’s Labadie Collection has digitized political posters from left-wing movements spanning the late 1800s to the 1970s. A visual archive of protest from before campaigns moved online.",
+      "img": "https://cdn8.openculture.com/2026/12/02224027/radical-poster-1024x665.png",
+      "src": "https://www.openculture.com/2026/12/view-2400-radical-political-posters-online.html",
+      "srcName": "Open Culture"
+    },
+    {
+      "date": "2026-12-04",
+      "type": "video",
+      "id": "2026-12-04-lil-nas-x-old-town-road",
+      "kind": "Teledysk · nagroda",
+      "title": "Lil Nas X feat. Billy Ray Cyrus – „Old Town Road” (Official Movie)",
+      "by": "reż. Calmatic",
+      "text": "Kowboj z 1889 r. ucieka przed pościgiem do podziemnego tunelu i wyłania się na współczesnym przedmieściu, a obok niego pojawiają się m.in. Chris Rock i Vince Staples. Klip zdobył nagrodę MTV VMA 2019 za najlepszą reżyserię oraz Grammy 2020 w kategorii Best Music Video.",
+      "embed": {
+        "p": "yt",
+        "id": "w2Ov5jzm3j8"
+      },
+      "dur": 309,
+      "img": "https://i.ytimg.com/vi/w2Ov5jzm3j8/hqdefault.jpg",
+      "src": "https://en.wikipedia.org/wiki/Old_Town_Road",
+      "srcName": "Wikipedia"
+    },
+    {
+      "date": "2026-12-04",
+      "type": "news",
+      "id": "2026-12-04-huang-nvidia-senat",
+      "lang": "pl",
+      "title": "Szef Nvidii przyznaje: nasze chipy są przemycane",
+      "text": "Jensen Huang zeznał przed senacką komisją bankową, że komputery z chipami Nvidii trafiają za granicę nielegalnymi kanałami, i zapowiedział wzmocnienie zabezpieczeń. Demokraci pytali też o wart 25 mln dolarów datek firmy na projekt sali balowej Trumpa.",
+      "src": "https://pl.euronews.com/2026/12/03/szef-nvidii-przyznaje-przed-senatem-usa-ze-istnieje-przemyt-chipow-za-granice",
+      "srcName": "Euronews"
+    },
+    {
+      "date": "2026-12-04",
+      "type": "photo",
+      "id": "2026-12-04-wm-09",
+      "title": "Plaquemines (Luizjana), bezrobotny traper",
+      "by": "Ben Shahn, 1935",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/9/9d/UnemployedTrapperPlaqueminesShahn.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:UnemployedTrapperPlaqueminesShahn.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "date": "2026-12-04",
+      "type": "article",
+      "id": "2026-12-04-maslowska-threny",
+      "lang": "pl",
+      "title": "Masłowska i Zimpel: płyta pełna rezygnacji",
+      "by": "Piotr Szwed",
+      "text": "Recenzja „Trenów” – albumu nagranego przez Dorotę Masłowską z Wacławem Zimplem, cichszego i bardziej osobistego niż jej wcześniejsze płyty. Autor uznaje go za najciekawszą rzecz w jej muzycznym dorobku.",
+      "src": "https://www.dwutygodnik.com/artykul/12787-britney-w-pustym-mieszkaniu.html",
+      "srcName": "Dwutygodnik"
+    },
+    {
+      "date": "2026-12-04",
+      "type": "news",
+      "id": "2026-12-04-gonzalez-wenezuela",
+      "lang": "pl",
+      "title": "Edmundo González wrócił do Wenezueli",
+      "text": "Opozycyjny kandydat z wyborów 2024 r. wylądował w Caracas po ponad dwóch latach na emigracji w Hiszpanii. Wraca sześć tygodni po Marii Corinie Machado, do kraju rządzonego tymczasowo przez Delcy Rodríguez.",
+      "src": "https://www.informador.mx/internacional/venezuela-vuelve-el-excandidato-opositor-edmundo-gonzalez-tras-casi-2-anos-de-exilio-20261203-0218.html",
+      "srcName": "El Informador (AP)"
+    },
+    {
+      "date": "2026-12-04",
+      "type": "photo",
+      "id": "2026-12-04-wm-10",
+      "title": "Dziewczęta przy grze w rzucanie obręczy",
+      "by": "Clarence H. White, 1899",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/8/83/The_ring_toss_-_Clarence_H._White._LCCN96513079.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:The_ring_toss_-_Clarence_H._White._LCCN96513079.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "date": "2026-12-04",
+      "type": "article",
+      "id": "2026-12-04-krusznia-suwalszczyzna",
+      "lang": "pl",
+      "title": "Krusznia, muzyka z trójstyku granic",
+      "by": "Remek Mazur-Hanaj",
+      "text": "Esej o stowarzyszeniu z Krasnopola, które od lat uczy się od starszych wiejskich muzykantów i śpiewaczek z Suwalszczyzny. Zamiast dużych festiwali wybrali kameralne warsztaty i lokalność.",
+      "src": "https://www.dwutygodnik.com/artykul/12786-krusznia-na-trojstyku.html",
+      "srcName": "Dwutygodnik"
+    },
+    {
+      "date": "2026-12-04",
+      "type": "photo",
+      "id": "2026-12-04-wm-11",
+      "title": "Paryż, rue de l'Arcade od rue Saint-Lazare",
+      "by": "Charles Marville, ok. 1853–70",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Charles_Marville,_Rue_de_l%27Arcade,_de_la_rue_St._Lazare,_ca._1853%E2%80%9370.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Charles_Marville,_Rue_de_l%27Arcade,_de_la_rue_St._Lazare,_ca._1853%E2%80%9370.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "date": "2026-12-04",
+      "type": "news",
+      "id": "2026-12-04-usa-reporter-pierwszy-kanal",
+      "lang": "pl",
+      "title": "USA zatrzymały korespondenta rosyjskiego Pierwszego Kanału",
+      "text": "Służby zatrzymały Michaiła Akinczenkę, zarzucając mu pobieranie pensji od objętej sankcjami stacji, i chcą go deportować. Ambasada Rosji domaga się jego natychmiastowego uwolnienia.",
+      "src": "https://wiadomosci.wp.pl/usa-zatrzymaly-reportera-rosyjskiej-telewizji-moskwa-protestuje-7357851519527136a",
+      "srcName": "Wirtualna Polska"
+    },
+    {
+      "date": "2026-12-04",
+      "type": "photo",
+      "id": "2026-12-04-wm-12",
+      "title": "Paryż, rue Neuve-Saint-Augustin od rue de Richelieu",
+      "by": "Charles Marville, ok. 1853–70",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Charles_Marville,_Rue_Neuve-Saint-Augustin,_de_la_rue_Richelieu,_ca._1853%E2%80%9370.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Charles_Marville,_Rue_Neuve-Saint-Augustin,_de_la_rue_Richelieu,_ca._1853%E2%80%9370.jpg",
+      "srcName": "Wikimedia Commons"
+    },
     {
       "date": "2026-12-03",
       "type": "video",
