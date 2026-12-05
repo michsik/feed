@@ -1,6 +1,342 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "items": [
+    {
+      "date": "2026-12-05",
+      "type": "video",
+      "id": "2026-12-05-anna-meredith-mink",
+      "kind": "Teledysk",
+      "title": "Anna Meredith – „Mink”",
+      "by": "reż. Ewan Jones Morris",
+      "text": "Brytyjska kompozytorka gra ze swoim zespołem w kręgu pośrodku londyńskiej przestrzeni Lightroom, a otaczające ich ściany ożywają ruchomymi grafikami. Ewan Jones Morris zamienia koncertowe nagranie w hipnotyczną, wielkoformatową instalację.",
+      "embed": {
+        "p": "yt",
+        "id": "faXJn12epek"
+      },
+      "img": "https://admin.promonews.tv/sites/default/files/styles/bmvd_list/public/Anna%20Meredith%20%27Mink%27%20by%20Ewan%20Jones%20Morris.png?itok=u0usrzmF",
+      "src": "https://www.promonews.tv/videos/2026/12/03/anna-meredith-mink-ewan-jones-morris/97189",
+      "srcName": "Promonews"
+    },
+    {
+      "date": "2026-12-05",
+      "type": "news",
+      "id": "2026-12-05-budzet-2027-sejm",
+      "lang": "pl",
+      "title": "Sejm przyjął budżet na 2027 rok",
+      "text": "Za ustawą głosowało 236 posłów, przeciw 206; wydatki mają sięgnąć 977,6 mld zł, a deficyt nie więcej niż 281,2 mld zł. Teraz projekt trafi do Senatu, a odrzucono poprawkę Lewicy tnącą o 100 mln zł budżet Kancelarii Prezydenta.",
+      "src": "https://www.rmf24.pl/fakty/ekonomia/news-sejm-uchwalil-budzet-na-2027-rok-wiadomo-co-z-poprawka-zmnie,nIdn,1028982",
+      "srcName": "RMF24"
+    },
+    {
+      "date": "2026-12-05",
+      "type": "photo",
+      "id": "2026-12-05-wm-01",
+      "title": "Memphis, oczekiwanie na autobus Greyhound na dworcu",
+      "by": "Esther Bubley, 1943",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/6/69/Greyhound_bus_trip_from_Louisville,_Kentucky,_to_Memphis,_Tennessee,_and_the_terminals._Waiting_for_the_bus_at_the_Memphis_termina.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Greyhound_bus_trip_from_Louisville,_Kentucky,_to_Memphis,_Tennessee,_and_the_terminals._Waiting_for_the_bus_at_the_Memphis_termina.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "date": "2026-12-05",
+      "type": "article",
+      "id": "2026-12-05-anonymous-project-snapshots",
+      "lang": "en",
+      "title": "The Anonymous Project Celebrates the Amateur Snapshot",
+      "by": "Kate Mothes",
+      "text": "Since buying a box of old slides in 2017, filmmaker Lee Shulman has built a vast archive of anonymous Kodachrome family pictures, helped along by the late Martin Parr. A selection of these mid-century British holidays, parties and breakfast tables is heading to the Martin Parr Foundation in a show about the overlooked charm of the amateur photo.",
+      "img": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/anonymous-9.jpg",
+      "src": "https://www.thisiscolossal.com/2026/12/the-anonymous-project-lee-shulman-martin-parr-amateur-photography/",
+      "srcName": "Colossal"
+    },
+    {
+      "date": "2026-12-05",
+      "type": "news",
+      "id": "2026-12-05-sarow-wybuch",
+      "lang": "pl",
+      "title": "Wybuch w rosyjskim ośrodku jądrowym w Sarowie",
+      "text": "W zamkniętym mieście Sarow zginęło pięć osób; Rosjanie twierdzą, że do wypadku doszło w zakładzie niezwiązanym bezpośrednio z technologią jądrową. Państwowa Agencja Atomistyki zapewnia, że poziom promieniowania w Polsce jest w normie.",
+      "src": "https://www.rmf24.pl/fakty/polska/news-jest-komunikat-ws-sytuacji-radiacyjnej-na-terenie-polski-to-,nIdn,1028990",
+      "srcName": "RMF24"
+    },
+    {
+      "date": "2026-12-05",
+      "type": "photo",
+      "id": "2026-12-05-wm-02",
+      "title": "Nowy Jork, Juan Tizol w klubie Hurricane",
+      "by": "Gordon Parks, 1943",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Juan_Tizol_1943.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Juan_Tizol_1943.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "date": "2026-12-05",
+      "type": "news",
+      "id": "2026-12-05-kijow-rakiety-balistyczne",
+      "lang": "pl",
+      "title": "Kolejny atak rakietowy na Kijów",
+      "text": "W piątek wieczorem Rosja ostrzelała stolicę Ukrainy rakietami balistycznymi, są ranni po wschodniej stronie Dniepru. Wcześniej szczątki zestrzelonych dronów raniły cztery osoby w centrum miasta.",
+      "src": "https://www.thestar.com.my/news/world/2026/12/05/new-russian-attack-on-capital-by-ballistic-missiles-kyiv-mayor-says",
+      "srcName": "Reuters / The Star"
+    },
+    {
+      "date": "2026-12-05",
+      "type": "video",
+      "id": "2026-12-05-kenzo-dawn-in-luxor",
+      "kind": "Film modowy",
+      "title": "KENZO – „Dawn in Luxor” (kolekcja wiosna-lato 2014) z Grace Mahary",
+      "by": "reż. Kahlil Joseph (muzyka: Shabazz Palaces)",
+      "text": "Kahlil Joseph, późniejszy współtwórca „Lemonade” Beyoncé, zrobił dla Kenzo senny, kalifornijski poemat wizualny z modelką Grace Mahary nad oceanem i Palaceerem Lazaro w jamajskiej knajpce. Ścieżkę dźwiękową dali Shabazz Palaces, a całość bliżej ma do filmu artystycznego niż do reklamy.",
+      "embed": {
+        "p": "vimeo",
+        "id": "111160913"
+      },
+      "dur": 274,
+      "src": "https://ashadedviewonfashion.com/2014/11/20/dawn-luxor-kenzo-kahlil-joseph/",
+      "srcName": "A Shaded View on Fashion"
+    },
+    {
+      "date": "2026-12-05",
+      "type": "photo",
+      "id": "2026-12-05-wm-03",
+      "title": "Leland (Missisipi), kino Rex",
+      "by": "Dorothea Lange, 1937",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Rex_theatre.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Rex_theatre.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "date": "2026-12-05",
+      "type": "news",
+      "id": "2026-12-05-kaczor-nie-zyje",
+      "lang": "pl",
+      "title": "Nie żyje Kazimierz Kaczor",
+      "text": "Aktor znany z „Alternatyw 4”, „Polskich dróg” i „Złotopolskich”, wieloletni prowadzący „Va banque”, zmarł w wieku 85 lat. Śmierć potwierdził Związek Artystów Scen Polskich.",
+      "src": "https://www.rmf24.pl/fakty/kultura/news-kazimierz-kaczor-nie-zyje-wybitny-aktor-mial-85-lat,nIdn,1029000",
+      "srcName": "RMF24"
+    },
+    {
+      "date": "2026-12-05",
+      "type": "article",
+      "id": "2026-12-05-fahrenheit-451-permission-slip",
+      "lang": "en",
+      "title": "Father Writes a Brilliant Letter About Censorship After Son Brings Home Permission Slip to Read Fahrenheit 451",
+      "by": "Josh Jones",
+      "text": "When a school asked parents to sign off on their eighth-grader reading Bradbury's novel about book burning, writer Daniel Radosh answered the teacher with a pointed note on the irony of the request. The piece also recalls that for years the publisher quietly sold schools a censored edition of the book without Bradbury knowing.",
+      "img": "https://cdn8.openculture.com/2026/12/01234308/bradbury-censorship-letter.png",
+      "src": "https://www.openculture.com/2026/12/father-letter-censorship-fahrenheit-451-permission-slip.html",
+      "srcName": "Open Culture"
+    },
+    {
+      "date": "2026-12-05",
+      "type": "photo",
+      "id": "2026-12-05-wm-04",
+      "title": "Hrabstwo Cimarron (Oklahoma), burza pyłowa",
+      "by": "Arthur Rothstein, 1936",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Farmer_walking_in_dust_storm_Cimarron_County_Oklahoma.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Farmer_walking_in_dust_storm_Cimarron_County_Oklahoma.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "date": "2026-12-05",
+      "type": "news",
+      "id": "2026-12-05-flota-cieni-paryz",
+      "lang": "pl",
+      "title": "Czterdzieści państw przeciw rosyjskiej flocie cieni",
+      "text": "Na konferencji w Paryżu, zorganizowanej przez Francję i Wielką Brytanię, kraje Europy, w tym Polska, zobowiązały się częściej zatrzymywać i kontrolować tankowce omijające sankcje. Według Kijowa Rosja zarobiła na ropie od stycznia do października 162 mld dolarów.",
+      "src": "https://www.news4jax.com/news/world/2026/12/04/european-diplomats-vow-a-tougher-clampdown-on-russias-shadow-fleet/",
+      "srcName": "AP"
+    },
+    {
+      "date": "2026-12-05",
+      "type": "article",
+      "id": "2026-12-05-gastrolabe-rotating-restaurant",
+      "lang": "en",
+      "title": "Bompas & Parr creates contra-rotating restaurant The Gastrolabe",
+      "by": "Amy Frearson",
+      "text": "For a week-long London pop-up in brutalist Space House, the studio built a 51-seat table made of two nested rings that turn in opposite directions between courses. The idea, born during lockdown, means diners get a new view and new neighbours with every dish.",
+      "img": "https://static-2026.dezeen.com/uploads/2026/12/gastrolabe-bompas-parr_dezeen_2364_sq_3.jpg",
+      "src": "https://www.dezeen.com/2026/12/03/gastrolabe-bompas-parr-rotating-restaurant/",
+      "srcName": "Dezeen"
+    },
+    {
+      "date": "2026-12-05",
+      "type": "video",
+      "id": "2026-12-05-blur-coffee-and-tv",
+      "kind": "Teledysk · klasyka",
+      "title": "Blur – „Coffee & TV”",
+      "by": "reż. Garth Jennings (Hammer & Tongs)",
+      "text": "Mały karton mleka z twarzą zaginionego Grahama Coxona na boku wyrusza w miasto, żeby go odnaleźć – i po drodze przeżywa krótką, smutną miłość z kartonem truskawkowego mleka. Teledysk zgarnął m.in. nagrody NME i MTV Europe za najlepszy klip, a dziś regularnie trafia do rankingów najlepszych teledysków wszech czasów.",
+      "embed": {
+        "p": "yt",
+        "id": "6oqXVx3sBOk"
+      },
+      "src": "https://en.wikipedia.org/wiki/Coffee_%26_TV",
+      "srcName": "Wikipedia"
+    },
+    {
+      "date": "2026-12-05",
+      "type": "photo",
+      "id": "2026-12-05-wm-05",
+      "title": "Nowy Jork, Bandits' Roost przy Mulberry Street",
+      "by": "Jacob Riis, ok. 1888",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Bandits_Roost,_59_and_a_half_Mulberry_Street.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Bandits_Roost,_59_and_a_half_Mulberry_Street.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "date": "2026-12-05",
+      "type": "news",
+      "id": "2026-12-05-jachira-centrum",
+      "lang": "pl",
+      "title": "Jachira ratuje klub Centrum",
+      "text": "Posłanka Klaudia Jachira odeszła z KO i dołączyła do Centrum, które po odejściu Rafała Komarewicza straciło wymagane 15 posłów. Dzięki temu ugrupowanie zachowuje status klubu parlamentarnego.",
+      "src": "https://www.rp.pl/polityka/art45588141-klaudia-jachira-odchodzi-z-klubu-ko-dolacza-do-centrum",
+      "srcName": "Rzeczpospolita"
+    },
+    {
+      "date": "2026-12-05",
+      "type": "article",
+      "id": "2026-12-05-alex-webb-walking-blues",
+      "lang": "en",
+      "title": "Alex Webb's Walking Blues",
+      "by": "Paul Moore",
+      "text": "The Magnum photographer's new Aperture book treats street photography like blues improvisation, with dense frames of light, shadow, bodies and architecture caught in a single unedited moment. Webb describes his method as endless wandering and waiting until a picture almost announces itself.",
+      "img": "https://m.itsnicethat.com/original_images/alex-webb-photography-itsnicethat-1.jpg?class=w1440",
+      "src": "https://www.itsnicethat.com/articles/alex-webb-walking-blues-publication-photography-project-031226",
+      "srcName": "It's Nice That"
+    },
+    {
+      "date": "2026-12-05",
+      "type": "news",
+      "id": "2026-12-05-lagarde-wef",
+      "lang": "pl",
+      "title": "Lagarde pokieruje Światowym Forum Ekonomicznym",
+      "text": "Rada WEF jednogłośnie wybrała odchodzącą szefową EBC na przewodniczącą organizacji znanej ze szczytów w Davos. Lagarde ma objąć funkcję w drugiej połowie marca 2027 roku, po odejściu z banku w lutym.",
+      "src": "https://www.aljazeera.com/economy/2026/12/4/outgoing-ecb-president-lagarde-picked-to-head-world-economic-forum",
+      "srcName": "Al Jazeera"
+    },
+    {
+      "date": "2026-12-05",
+      "type": "photo",
+      "id": "2026-12-05-wm-06",
+      "title": "Savannah, targ Yamacraw przy Fahn Street",
+      "by": "Frances Benjamin Johnston, ok. 1939",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/7/71/Yamacraw_Market,_Fahn_Street,_Savannah,_Chatham_County,_Georgia.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Yamacraw_Market,_Fahn_Street,_Savannah,_Chatham_County,_Georgia.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "date": "2026-12-05",
+      "type": "article",
+      "id": "2026-12-05-clio-barnard-buildings-fall",
+      "lang": "en",
+      "title": "Clio Barnard Calls Last Orders on Youth in Her Devastating New Drama",
+      "by": "Rory Doherty",
+      "text": "Barnard adapts Keiran Goddard's novel I See Buildings Fall Like Lightning, following five Birmingham school friends nearing thirty as the housing crisis and a stagnant economy squeeze their plans. In conversation she talks about the unique intimacy of childhood friendships and how it frays under adult pressures.",
+      "img": "https://images-prod.anothermag.com/1200/0-0-1350-900/azure/another-prod/480/0/480640.jpg",
+      "src": "https://www.anothermag.com/design-living/17665/clio-barnard-interview-film-i-see-buildings-fall-like-lightning-anthony-boyle",
+      "srcName": "AnOther"
+    },
+    {
+      "date": "2026-12-05",
+      "type": "video",
+      "id": "2026-12-05-taylor-swift-bad-blood",
+      "kind": "Teledysk · nagroda",
+      "title": "Taylor Swift feat. Kendrick Lamar – „Bad Blood”",
+      "by": "reż. Joseph Kahn",
+      "text": "Futurystyczny film akcji w pigułce, w którym Swift zbiera drużynę złożoną z gwiazd muzyki, kina i wybiegów, by zemścić się na dawnej sojuszniczce. Klip wygrał Grammy 2016 za najlepszy teledysk oraz statuetkę MTV VMA 2015 w kategorii Video of the Year.",
+      "embed": {
+        "p": "yt",
+        "id": "QcIy9NiNbmo"
+      },
+      "src": "https://en.wikipedia.org/wiki/Bad_Blood_(Taylor_Swift_song)",
+      "srcName": "Wikipedia"
+    },
+    {
+      "date": "2026-12-05",
+      "type": "news",
+      "id": "2026-12-05-gornicy-barborka",
+      "lang": "pl",
+      "title": "Górnicy z węglem pod ministerstwem w Barbórkę",
+      "text": "Związkowcy wysypali worki węgla przed wejściem do resortu klimatu w Warszawie, protestując przeciw odchodzeniu od węgla na rzecz gazu. Eksperci przypominają, że górnictwo dostaje w tym roku 5,5 mld zł dopłat z budżetu.",
+      "src": "https://wydarzenia.interia.pl/kraj/news-akcja-gornikow-przed-ministerstwem-rozsypali-wegiel-zwrocili,nId,23583446",
+      "srcName": "Interia"
+    },
+    {
+      "date": "2026-12-05",
+      "type": "photo",
+      "id": "2026-12-05-wm-07",
+      "title": "Nowy Orlean, Maspero's Exchange przy Chartres Street",
+      "by": "Frances Benjamin Johnston, ok. 1937",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/5/54/Maspero%27s_Exchange,_440_Chartres_St.,_New_Orleans,_Orleans_Parish,_Louisiana.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Maspero%27s_Exchange,_440_Chartres_St.,_New_Orleans,_Orleans_Parish,_Louisiana.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "date": "2026-12-05",
+      "type": "article",
+      "id": "2026-12-05-traktor-czy-reaktor-bwa",
+      "lang": "pl",
+      "title": "Energia zależności i po zależności. „Traktor czy reaktor” w BWA Wrocław",
+      "by": "Piotr Puldzian Płucienniczak",
+      "text": "Recenzja wrocławskiej wystawy o energii, pracy i społecznym metabolizmie – od węglowego pawilonu z 1948 roku po współczesną zależność od rosyjskich surowców. Autor docenia diagnozę przeszłości, ale dopytuje, jak mogłaby wyglądać sprawiedliwsza przyszłość energetyczna.",
+      "img": "https://magazynszum.pl/wp-content/uploads/2026/12/druzhba-nomeda-i-gediminas-urbonas-fragment-instalacji-1-1440x960.jpg",
+      "src": "https://magazynszum.pl/energia-zaleznosci-i-po-zaleznosci-traktor-czy-reaktor-w-bwa-wroclaw/",
+      "srcName": "Magazyn SZUM"
+    },
+    {
+      "date": "2026-12-05",
+      "type": "news",
+      "id": "2026-12-05-bitcoin-ponizej-50-tys",
+      "lang": "pl",
+      "title": "Bitcoin poniżej 50 tys. dolarów",
+      "text": "Kryptowaluta potaniała w ciągu pięciu dni o prawie 17 proc. i po raz pierwszy od sierpnia 2024 r. spadła pod tę granicę. Rynek wystraszyło zalecenie NSA, by przyspieszyć przejście na szyfrowanie odporne na komputery kwantowe.",
+      "src": "https://www.foxbusiness.com/markets/bitcoin-falls-below-50000-nsa-quantum-computing-warning-rattles-crypto-markets",
+      "srcName": "Fox Business"
+    },
+    {
+      "date": "2026-12-05",
+      "type": "photo",
+      "id": "2026-12-05-wm-08",
+      "title": "Twin Lakes (Connecticut), cienie na werandzie",
+      "by": "Paul Strand, 1916",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/3/38/Paul_Strand._Abstraction,_Twin_Lakes,_Connecticut._1916.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Paul_Strand._Abstraction,_Twin_Lakes,_Connecticut._1916.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "date": "2026-12-05",
+      "type": "article",
+      "id": "2026-12-05-monika-mamzeta-wstyd",
+      "lang": "pl",
+      "title": "Sztuka się wstydem żywi. O ginealogicznej sztuce Moniki Mamzety",
+      "by": "Paweł Możdżyński",
+      "text": "Esej o twórczości Moniki Mamzety, która od lat bada kobiece ciało, normy piękna i nieustanną samokontrolę wymuszaną przez oceniające spojrzenie. Punktem wyjścia jest fotograficzna praca „90-60-90”, czytana przez pryzmat Bourdieu i Foucaulta.",
+      "img": "https://magazynszum.pl/wp-content/uploads/2026/12/monika-mamzeta-90-60-90-1440x1920.jpg",
+      "src": "https://magazynszum.pl/sztuka-sie-wstydem-zywi-o-ginealogicznej-sztuce-moniki-mamzety/",
+      "srcName": "Magazyn SZUM"
+    },
+    {
+      "date": "2026-12-05",
+      "type": "news",
+      "id": "2026-12-05-gaza-sily-miedzynarodowe",
+      "lang": "pl",
+      "title": "Siły międzynarodowe mogą wejść do Gazy w ciągu miesiąca",
+      "text": "Nikołaj Mładenow, szef amerykańskiej Rady Pokoju, powiedział AP, że misja stabilizacyjna może trafić do Strefy Gazy w ciągu 30–60 dni. Szkolenie palestyńskiej policji ma wkrótce ruszyć w Egipcie.",
+      "src": "https://www.news4jax.com/news/world/2026/12/04/international-force-could-enter-gaza-in-a-month-board-of-peace-head-tells-the-ap/",
+      "srcName": "AP"
+    },
+    {
+      "date": "2026-12-05",
+      "type": "photo",
+      "id": "2026-12-05-wm-09",
+      "title": "St. Louis, palący gazeciarze przy Skeeter's Branch",
+      "by": "Lewis Hine, 1910",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/11-00_A.M._Monday,_May_9th,_1910._Newsies_at_Skeeter%27s_Branch,_Jefferson_near_Franklin._They_were_all_smoking._Location-_St._Louis,_Missouri._MET_DP352686.jpg/1280px-11-00_A.M._Monday,_May_9th,_1910._Newsies_at_Skeeter%27s_Branch,_Jefferson_near_Franklin._They_were_all_smoking._Location-_St._Louis,_Missouri._MET_DP352686.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:11-00_A.M._Monday,_May_9th,_1910._Newsies_at_Skeeter%27s_Branch,_Jefferson_near_Franklin._They_were_all_smoking._Location-_St._Louis,_Missouri._MET_DP352686.jpg",
+      "srcName": "Wikimedia Commons"
+    },
     {
       "date": "2026-12-04",
       "type": "video",
@@ -9300,391 +9636,6 @@
       "date": "2026-11-05",
       "type": "photo",
       "id": "2026-11-05-wm-12"
-    },
-    {
-      "date": "2026-11-04",
-      "type": "video",
-      "id": "2026-11-04-them-and-i-say-you-dont",
-      "kind": "Teledysk",
-      "title": "Them & I – „Say You Don't”",
-      "by": "reż. Jim Longden (This Thing Of Ours)",
-      "text": "Jedno nieprzerwane ujęcie na taśmie 16 mm, kręcone przy ograniczonym zapasie filmu. Zmiany scen dzieją się na oczach widza: przez kadr przechodzą rekwizyty i statyści, a w centrum zostaje Jake Edwards, czyli Them & I.",
-      "embed": {
-        "p": "yt",
-        "id": "lfA2PPZd608"
-      },
-      "dur": 157,
-      "img": "https://admin.promonews.tv/sites/default/files/styles/bmvd_list/public/Them%20%26%20I%20%27Say%20You%20Don%27t%27%20by%20Jim%20Longden.png?itok=39tZsXoc",
-      "src": "https://www.promonews.tv/videos/2026/11/02/them-i-say-you-dont-jim-longden/96822",
-      "srcName": "Promonews"
-    },
-    {
-      "title": "Trzecia klasa na pokładzie parowca",
-      "by": "Alfred Stieglitz, 1907",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/The_Steerage_MET_DP217541.jpg/1280px-The_Steerage_MET_DP217541.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:The_Steerage_MET_DP217541.jpg",
-      "srcName": "Wikimedia Commons",
-      "date": "2026-11-04",
-      "type": "photo",
-      "id": "2026-11-04-wm-01"
-    },
-    {
-      "date": "2026-11-04",
-      "type": "news",
-      "id": "2026-11-04-demokraci-kongres",
-      "lang": "pl",
-      "title": "Demokraci przejmują cały Kongres USA",
-      "text": "Według prognoz NBC i CNN Demokraci po Izbie Reprezentantów zdobyli też Senat, odbierając Republikanom co najmniej sześć miejsc; wyniki są na razie nieoficjalne. W Teksasie James Talarico pokonał Kena Paxtona, a Gina Hinojosa odebrała fotel gubernatora Gregowi Abbottowi.",
-      "src": "https://www.polsatnews.pl/wiadomosc/2026-11-04/demokraci-zdobywaja-caly-kongres-wielkie-zmiany-w-usa/",
-      "srcName": "Polsat News"
-    },
-    {
-      "date": "2026-11-04",
-      "type": "article",
-      "id": "2026-11-04-bowie-mtv",
-      "lang": "en",
-      "title": "Watch David Bowie Take MTV to Task (1983)",
-      "text": "W wywiadzie sprzed ponad czterech dekad Bowie przyciska prowadzącego pytaniem, dlaczego stacja tak rzadko pokazuje czarnoskórych artystów. Kilka miesięcy później tę barierę zaczął przełamywać „Thriller”.",
-      "src": "https://www.openculture.com/2026/11/watch-david-bowie-take-mtv-to-task-for-failing-to-play-music-videos-by-black-artists-1983.html",
-      "srcName": "Open Culture",
-      "img": "https://cdn8.openculture.com/2026/11/01204513/Bowie-MTV-83-1.png"
-    },
-    {
-      "title": "Rue de la Montagne-Sainte-Geneviève, Paryż",
-      "by": "Eugène Atget, 1924",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Eug%C3%A8ne_Atget,_Rue_de_la_Montagne-Sainte-Genevi%C3%A8ve,_1924.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Eug%C3%A8ne_Atget,_Rue_de_la_Montagne-Sainte-Genevi%C3%A8ve,_1924.jpg",
-      "srcName": "Wikimedia Commons",
-      "date": "2026-11-04",
-      "type": "photo",
-      "id": "2026-11-04-wm-02"
-    },
-    {
-      "date": "2026-11-04",
-      "type": "news",
-      "id": "2026-11-04-rbn-nawrocki-tusk",
-      "lang": "pl",
-      "title": "Nawrocki na RBN wini Tuska za kryzys wokół Trybunału",
-      "text": "Prezydent mówił o poważnym kryzysie konstytucyjnym i zażądał, by premier jeszcze przed przyszłym tygodniem wycofał się z działań rządu w TK; pytał też o harmonogram stałej obecności wojsk USA. Rzecznik rządu Adam Szłapka odpowiedział, że Nawrocki zrobił z posiedzenia wiec wyborczy.",
-      "src": "https://pl.euronews.com/2026/11/03/nawrocki-uderzyl-w-tuska-pelna-odpowiedzialnosc-ponosi-jeden-czlowiek",
-      "srcName": "Euronews"
-    },
-    {
-      "date": "2026-11-04",
-      "type": "article",
-      "id": "2026-11-04-ivan-mcclellan-rodeo",
-      "lang": "en",
-      "title": "Ivan McClellan Returns to Black Rodeo Culture",
-      "text": "Rozszerzone wydanie „Eight Seconds” dodaje 91 nowych zdjęć czarnoskórych uczestników rodeo z pięciu stanów. McClellan zamiast przepalonego światła reportaży stawia na cień i ciepłe tony.",
-      "src": "https://www.thisiscolossal.com/2026/11/ivan-mclellan-eight-seconds-legacy-in-motion/",
-      "srcName": "Colossal",
-      "img": "https://www.thisiscolossal.com/wp-content/uploads/2026/11/mcclellan-4.jpg"
-    },
-    {
-      "title": "Matka migrantka, Nipomo, Kalifornia",
-      "by": "Dorothea Lange, 1936",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Migrant_Mother_(LOC_fsa.8b29516).jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Migrant_Mother_(LOC_fsa.8b29516).jpg",
-      "srcName": "Wikimedia Commons",
-      "date": "2026-11-04",
-      "type": "photo",
-      "id": "2026-11-04-wm-03"
-    },
-    {
-      "date": "2026-11-04",
-      "type": "news",
-      "id": "2026-11-04-koalicja-cwiczenia-polska",
-      "lang": "pl",
-      "title": "W Polsce przećwiczą wysłanie sił na Ukrainę po pokoju",
-      "text": "Od 9 do 22 listopada Wielka Brytania i Francja poprowadzą manewry „Koalicja” z udziałem blisko 3 tys. żołnierzy z 12 krajów Europy. Sprawdzą przerzut, ochronę i zaopatrzenie wielonarodowych sił, a USA uczestniczą w rozmowach, ale nie w samej misji.",
-      "src": "https://www.yahoo.com/news/world/articles/thousands-european-troops-rehearse-ukraine-000714716.html",
-      "srcName": "BBC / Yahoo News"
-    },
-    {
-      "date": "2026-11-04",
-      "type": "video",
-      "id": "2026-11-04-fatboy-slim-weapon-of-choice",
-      "kind": "Teledysk · nagroda",
-      "title": "Fatboy Slim ft. Bootsy Collins – „Weapon of Choice”",
-      "by": "reż. Spike Jonze",
-      "text": "Christopher Walken tańczy i szybuje przez pusty hotelowy hol. Klip zdobył sześć statuetek MTV VMA w 2001 r., m.in. za reżyserię, a w 2002 r. Grammy dla najlepszego teledysku.",
-      "embed": {
-        "p": "yt",
-        "id": "wCDIYvFmgW8"
-      },
-      "img": "https://i.ytimg.com/vi/wCDIYvFmgW8/hqdefault.jpg",
-      "src": "https://en.wikipedia.org/wiki/Weapon_of_Choice_(song)",
-      "srcName": "Wikipedia"
-    },
-    {
-      "title": "Ośmiornica, Nowy Jork",
-      "by": "Alvin Langdon Coburn, 1912",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Alvin_Langdon_Coburn_-_The_Octopus,_New_York_-_Google_Art_Project.jpg/1280px-Alvin_Langdon_Coburn_-_The_Octopus,_New_York_-_Google_Art_Project.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Alvin_Langdon_Coburn_-_The_Octopus,_New_York_-_Google_Art_Project.jpg",
-      "srcName": "Wikimedia Commons",
-      "date": "2026-11-04",
-      "type": "photo",
-      "id": "2026-11-04-wm-04"
-    },
-    {
-      "date": "2026-11-04",
-      "type": "article",
-      "id": "2026-11-04-witajcie-w-hope",
-      "lang": "pl",
-      "title": "Inwazja: symulacja",
-      "text": "Jakub Popielecki o „Witajcie w Hope” Na Hong-jina, które rozciąga kino akcji i horror do granic absurdu i stawia zwykłych mieszkańców zamiast herosów. Obraz społeczności po katastrofie brzmi tu bardzo współcześnie.",
-      "src": "https://www.dwutygodnik.com/artykul/12746-inwazja-symulacja.html",
-      "srcName": "Dwutygodnik",
-      "img": "https://www.dwutygodnik.com/_next/image?url=https%3A%2F%2Fdwutygodnik-storage.s3.eu-central-1.amazonaws.com%2Fprod%2Fpublic%2Fmedia%2Fuploads%2F1793632463038-still06-scaled.jpg&w=1920&q=75"
-    },
-    {
-      "date": "2026-11-04",
-      "type": "news",
-      "id": "2026-11-04-komyszuwacha-bomby",
-      "lang": "pl",
-      "title": "Rosyjskie bomby zabiły co najmniej 33 osoby w punkcie pomocy",
-      "text": "Kierowane bomby lotnicze uderzyły w szkołę w Komyszuwasze w obwodzie zaporoskim, w której rozdawano pomoc humanitarną; wśród zabitych są ratownicy i policjanci. Pod gruzami może nadal być około 50 osób.",
-      "src": "https://kyivindependent.com/exceptionally-horrific-strike-russian-bombs-strike-school-used-as-humanitarian-aid-center-in-zaporizhzhia-oblast-killing-24/",
-      "srcName": "The Kyiv Independent"
-    },
-    {
-      "title": "Chłopcy przy sortowaniu węgla, South Pittston",
-      "by": "Lewis Hine, 1911",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Breaker_boys_working_in_Ewen_Breaker._S._Pittston,_Pa._-_NARA_-_523380.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Breaker_boys_working_in_Ewen_Breaker._S._Pittston,_Pa._-_NARA_-_523380.jpg",
-      "srcName": "Wikimedia Commons",
-      "date": "2026-11-04",
-      "type": "photo",
-      "id": "2026-11-04-wm-05"
-    },
-    {
-      "date": "2026-11-04",
-      "type": "news",
-      "id": "2026-11-04-rpp-stopy",
-      "lang": "pl",
-      "title": "RPP decyduje dziś o stopach, analitycy nie czekają na zmianę",
-      "text": "Rada obraduje przy stopie referencyjnej 3,75%, a w sondażu wśród 19 zespołów ekonomistów nikt nie spodziewa się podwyżki. Inflacja spadła w październiku wstępnie do 3,5% z 4,1% we wrześniu.",
-      "src": "https://www.money.pl/gospodarka/rpp-zdecyduje-w-sprawie-stop-co-zrobi-ekonomisci-jednomyslni-7347148887689696a.html",
-      "srcName": "Money.pl"
-    },
-    {
-      "date": "2026-11-04",
-      "type": "article",
-      "id": "2026-11-04-alex-rorison",
-      "lang": "en",
-      "title": "Alex Rorison: photographs as physical objects",
-      "text": "Londyński fotograf mody drukuje, skanuje i haftuje swoje zdjęcia, traktując je jak przedmioty, a nie piksele. Zadowala go około 30 procent prób, bo najbardziej ceni sam eksperyment.",
-      "src": "https://www.itsnicethat.com/articles/alex-rorison-photography-discover-021126",
-      "srcName": "It's Nice That",
-      "img": "https://m.itsnicethat.com/original_images/acr_size_asics_45_WR.jpg?class=w1440"
-    },
-    {
-      "title": "Lenox Avenue 422–424, Harlem",
-      "by": "Berenice Abbott, 1938",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Harlem_Street-_II._422-424_Lenox_Avenue,_Manhattan_(NYPL_b13668355-482597).jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Harlem_Street-_II._422-424_Lenox_Avenue,_Manhattan_(NYPL_b13668355-482597).jpg",
-      "srcName": "Wikimedia Commons",
-      "date": "2026-11-04",
-      "type": "photo",
-      "id": "2026-11-04-wm-06"
-    },
-    {
-      "date": "2026-11-04",
-      "type": "news",
-      "id": "2026-11-04-usa-iran-keszm",
-      "lang": "pl",
-      "title": "USA potajemnie atakowały Iran, m.in. wyspę Keszm",
-      "text": "„Wall Street Journal” ujawnił serię ograniczonych uderzeń z ostatnich tygodni, których Waszyngton oficjalnie nie ogłosił, a Trump twierdzi, że wojnę z Iranem już wygrał. Teheran mówi o braku przełomu w rozmowach pośrednich, a do irańskiej stolicy jedzie kolejna delegacja z Kataru.",
-      "src": "https://www.iranintl.com/en/202611038742",
-      "srcName": "Iran International"
-    },
-    {
-      "date": "2026-11-04",
-      "type": "video",
-      "id": "2026-11-04-tiffany-love-is-a-gift",
-      "kind": "Film modowy",
-      "title": "Tiffany & Co. – „Love is a Gift” z Amandą Seyfried",
-      "by": "reż. Derek Cianfrance (American Haiku)",
-      "text": "Dwuminutowa świąteczna opowieść skacze między dzisiejszym Nowym Jorkiem a latami 90.: Seyfried gra choreografkę, a córka powoli dostrzega w matce osobną artystkę. Reżyser „Blue Valentine” traktuje reklamę biżuterii jak mały dramat rodzinny.",
-      "embed": {
-        "p": "yt",
-        "id": "zFNioiOVo28"
-      },
-      "dur": 120,
-      "img": "https://i.ytimg.com/vi/zFNioiOVo28/hqdefault.jpg",
-      "src": "https://www.bandt.com.au/tiffany-co-rewinds-to-90s-new-york-with-amanda-seyfried-for-global-christmas-campaign/",
-      "srcName": "B&T"
-    },
-    {
-      "title": "Uliczny fotograf na Clapham Common, Londyn",
-      "by": "John Thomson, 1877",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/7/73/Clapham_Common_Industries_(5844816649).jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Clapham_Common_Industries_(5844816649).jpg",
-      "srcName": "Wikimedia Commons",
-      "date": "2026-11-04",
-      "type": "photo",
-      "id": "2026-11-04-wm-07"
-    },
-    {
-      "date": "2026-11-04",
-      "type": "article",
-      "id": "2026-11-04-ana-mendieta-tate",
-      "lang": "en",
-      "title": "Ana Mendieta's Lasting Imprint on Art",
-      "text": "Przegląd w Tate Modern układa dorobek artystki według miejsc, a nie chronologii, co wydobywa związek jej prac z ziemią i ciałem. Recenzja pokazuje, ile z tej praktyki wciąż działa na widza.",
-      "src": "https://hyperallergic.com/ana-mendietas-lasting-imprint-on-art/",
-      "srcName": "Hyperallergic",
-      "img": "https://storage.ghost.io/c/51/f8/51f871d8-b6be-4a73-b958-0ca4fff0110a/content/images/size/w1200/2026/11/2-1-1.jpg"
-    },
-    {
-      "date": "2026-11-04",
-      "type": "news",
-      "id": "2026-11-04-tk-kworum-budzet",
-      "lang": "pl",
-      "title": "Ośmioro sędziów TK uznało, że wystarczy ich do kworum",
-      "text": "Zgromadzenie zwołane przez Annę Korwin-Piotrowską liczyło kworum od 12 sędziów, bez zawieszonych Święczkowskiego i Sochańskiego oraz Wyrembaka, i przyjęło plan budżetu Trybunału na 2027 r. Wykreślono z niego zakup dwóch aut, a prawnicy spierają się o ważność tego wyliczenia.",
-      "src": "https://www.prawo.pl/prawnicy-sady/zgromadzenie-ogolne-sedziow-tk-kworum-korwin-piotrowska-immunitet-swieczkowskiego,1556540.html",
-      "srcName": "Prawo.pl"
-    },
-    {
-      "title": "Rue Tirechape od strony Rivoli, Paryż",
-      "by": "Charles Marville, ok. 1853–70",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Charles_Marville,_Rue_Tirechape,_de_la_rue_de_Rivoli,_ca._1853%E2%80%9370.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Charles_Marville,_Rue_Tirechape,_de_la_rue_de_Rivoli,_ca._1853%E2%80%9370.jpg",
-      "srcName": "Wikimedia Commons",
-      "date": "2026-11-04",
-      "type": "photo",
-      "id": "2026-11-04-wm-08"
-    },
-    {
-      "date": "2026-11-04",
-      "type": "article",
-      "id": "2026-11-04-intl-plakat",
-      "lang": "en",
-      "title": "Designing a good poster is a dark art",
-      "text": "Współzałożyciel konkursu INTL opowiada, po co dziś plakat i co widać w 2670 tegorocznych zgłoszeniach z 78 krajów. Wśród trendów: fakturowe powierzchnie, kolażowa typografia lat 90. i celowa naiwność.",
-      "src": "https://www.itsnicethat.com/features/intl-poster-competition-graphic-design-spotlight-021126",
-      "srcName": "It's Nice That",
-      "img": "https://m.itsnicethat.com/original_images/Hero_copy.png?class=w1440"
-    },
-    {
-      "date": "2026-11-04",
-      "type": "news",
-      "id": "2026-11-04-abu-zabi-rozmowy",
-      "lang": "pl",
-      "title": "Rozmowy Ukrainy i Rosji wracają do Abu Zabi",
-      "text": "Steve Witkoff zapowiedział, że USA będą pośredniczyć w negocjacjach roboczych 10–11 listopada, m.in. o bezpieczeństwie po wojnie i deeskalacji. Poprzednie trzy rundy nie dały porozumienia pokojowego, a stanowiska w sprawie gwarancji wciąż mocno się różnią.",
-      "src": "https://www.kyivpost.com/post/88971",
-      "srcName": "Kyiv Post"
-    },
-    {
-      "title": "Niewidoma kobieta, Nowy Jork",
-      "by": "Paul Strand, 1916",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/4/46/Blind_Woman.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Blind_Woman.jpg",
-      "srcName": "Wikimedia Commons",
-      "date": "2026-11-04",
-      "type": "photo",
-      "id": "2026-11-04-wm-09"
-    },
-    {
-      "date": "2026-11-04",
-      "type": "news",
-      "id": "2026-11-04-granica-kaliningrad",
-      "lang": "pl",
-      "title": "Służby w gotowości po ruchu przy granicy z Rosją",
-      "text": "Tusk poinformował o osobach z latarkami przy granicy z obwodem królewieckim; według RMF FM interwencja objęła okolice Sępopola, a nikt nie przeszedł na polską stronę. Wywiad ostrzega przed prowokacjami na początku listopada, dlatego powołano sztab dla Warmii i Mazur oraz Podlasia.",
-      "src": "https://www.rmf24.pl/fakty/polska/news-premier-dostal-meldunek-o-ruchach-przy-naszej-granicy-z-rosj,nIdn,1024572",
-      "srcName": "RMF24"
-    },
-    {
-      "date": "2026-11-04",
-      "type": "video",
-      "id": "2026-11-04-flying-lotus-until-the-quiet-comes",
-      "kind": "Teledysk · klasyka",
-      "title": "Flying Lotus – „Until the Quiet Comes”",
-      "by": "reż. Kahlil Joseph",
-      "text": "Niecałe cztery minuty snu o Los Angeles: chłopiec w pustym basenie strzela z palca, po czym sam pada na ziemię. Muzyczny film splata trzy utwory z albumu i przyniósł Josephowi nagrodę specjalną jury krótkich metraży w Sundance 2013.",
-      "embed": {
-        "p": "yt",
-        "id": "-pVHC1DXQ7U"
-      },
-      "dur": 230,
-      "img": "https://i.ytimg.com/vi/-pVHC1DXQ7U/hqdefault.jpg",
-      "src": "https://openspace.sfmoma.org/?p=48149",
-      "srcName": "SFMOMA Open Space"
-    },
-    {
-      "title": "Nocni lokatorzy w kamienicy przy Bayard Street",
-      "by": "Jacob Riis, ok. 1889",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Jacob_Riis,_Lodgers_in_a_Crowded_Bayard_Street_Tenement.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Jacob_Riis,_Lodgers_in_a_Crowded_Bayard_Street_Tenement.jpg",
-      "srcName": "Wikimedia Commons",
-      "date": "2026-11-04",
-      "type": "photo",
-      "id": "2026-11-04-wm-10"
-    },
-    {
-      "date": "2026-11-04",
-      "type": "article",
-      "id": "2026-11-04-jazzowa-jesien-stanko",
-      "lang": "pl",
-      "title": "Siła do kieszeni",
-      "text": "Anna Stańko, dyrektorka artystyczna Jazzowej Jesieni, opowiada o pracy z ojcem i dziedzictwie jego trąbek. Festiwal w Bielsku-Białej zaczyna się właśnie dziś i potrwa do 8 listopada.",
-      "src": "https://www.dwutygodnik.com/artykul/12741-sila-do-kieszeni.html",
-      "srcName": "Dwutygodnik",
-      "img": "https://www.dwutygodnik.com/_next/image?url=https%3A%2F%2Fdwutygodnik-storage.s3.eu-central-1.amazonaws.com%2Fprod%2Fpublic%2Fmedia%2Fuploads%2F1793261207226-TS15byMagdalenaLawniczak.jpeg&w=1920&q=75"
-    },
-    {
-      "date": "2026-11-04",
-      "type": "news",
-      "id": "2026-11-04-huti-aden",
-      "lang": "pl",
-      "title": "Huti najbliżej Adenu od 2015 roku",
-      "text": "Według źródeł wojskowych Reutersa rebelianci stanęli 80 km od tymczasowej stolicy Jemenu i zagrażają ostatniej drodze łączącej rządowe tereny z Taiz. Oblężone od października miasto opuściło ponad 100 tys. osób.",
-      "src": "https://www.al-monitor.com/originals/2026/11/yemens-houthis-advance-within-80-km-aden-sources-say",
-      "srcName": "Al-Monitor / Reuters"
-    },
-    {
-      "title": "Dom gry na rogu Jackson Street, Chinatown w San Francisco",
-      "by": "Arnold Genthe, ok. 1900",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/9/99/Gambling_hall,_Jackson_Street_corner,_Chinatown,_San_Francisco_LOC_agc.7a08913.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Gambling_hall,_Jackson_Street_corner,_Chinatown,_San_Francisco_LOC_agc.7a08913.jpg",
-      "srcName": "Wikimedia Commons",
-      "date": "2026-11-04",
-      "type": "photo",
-      "id": "2026-11-04-wm-11"
-    },
-    {
-      "date": "2026-11-04",
-      "type": "article",
-      "id": "2026-11-04-digitalsf-archiwum",
-      "lang": "en",
-      "title": "San Francisco's Free Archive of 80,000 Images",
-      "text": "Biblioteka publiczna San Francisco udostępniła w DigitalSF ponad 80 tys. dokumentów i obrazów do pobrania. Można tam szukać trzęsień ziemi, gorączki złota, poetów Beat, punka czy Harveya Milka.",
-      "src": "https://www.openculture.com/2026/11/the-san-francisco-public-library-launches-a-free-online-archive-with-80000-historical-images-documents-to-explore-download.html",
-      "srcName": "Open Culture",
-      "img": "https://cdn8.openculture.com/2026/11/02224541/OC-San-Francisco-postcard.jpg"
-    },
-    {
-      "date": "2026-11-04",
-      "type": "news",
-      "id": "2026-11-04-grzywny-projekt",
-      "lang": "pl",
-      "title": "Rząd chce dziesięciokrotnie wyższych grzywien",
-      "text": "Według projektu omawianego na posiedzeniu rządu minimalna stawka dzienna wzrosłaby z 10 do 100 zł, a maksymalna z 2 tys. do 10 tys. zł. Najwyższa grzywna mogłaby sięgnąć 5,4 mln zł.",
-      "src": "https://superbiz.se.pl/wiadomosci/rzad-chce-drastycznie-podniesc-grzywny-kwoty-moga-siegnac-nawet-10-tys-zl-aa-dqwU-wtEn-ZQ4o.html",
-      "srcName": "Super Biznes"
-    },
-    {
-      "title": "Róg Pike i Henry Street, Manhattan",
-      "by": "Berenice Abbott, 1936",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Pike_and_Henry_Streets,_Manhattan_(NYPL_b13668355-482679).jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Pike_and_Henry_Streets,_Manhattan_(NYPL_b13668355-482679).jpg",
-      "srcName": "Wikimedia Commons",
-      "date": "2026-11-04",
-      "type": "photo",
-      "id": "2026-11-04-wm-12"
     }
   ]
 }
