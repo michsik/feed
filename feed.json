@@ -1,6 +1,383 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "items": [
+    {
+      "date": "2026-12-06",
+      "type": "video",
+      "id": "2026-12-06-califato-la-paloma",
+      "kind": "Teledysk",
+      "title": "Califato ¾ – „La Paloma”",
+      "by": "reż. Alex Orma (Antiestático / Nowrapyet)",
+      "text": "Pepón Nieto jako mężczyzna obsesyjnie goniący gołębia po odludnej rybackiej wiosce – slapstickowa komedia akcji z przeskokami perspektywy. Andaluzyjski kolektyw dostał klip, który kończy się zaskakująco czule.",
+      "embed": {
+        "p": "yt",
+        "id": "Q4yrEx0vPdg"
+      },
+      "img": "https://admin.promonews.tv/sites/default/files/styles/bmvd_list/public/Califato%203%3A4%20%27La%20Paloma%27%20by%20Alex%20Orma.png?itok=IWxnTAqh",
+      "src": "https://www.promonews.tv/videos/2026/12/03/califato-34-la-paloma-alex-orma/97188",
+      "srcName": "Promonews"
+    },
+    {
+      "date": "2026-12-06",
+      "type": "news",
+      "id": "2026-12-06-iran-prosi-londyn",
+      "lang": "pl",
+      "title": "Iran szuka brytyjskiego pośrednika w rozmowach z USA",
+      "text": "Według „Telegraph” Teheran poprosił Londyn o pomoc w odblokowaniu negocjacji z Waszyngtonem o zakończeniu wojny, a doradca Jonathan Powell miał już rozmawiać z obiema stronami. Brytyjski rząd zaprzecza, by otrzymał taką prośbę, a cieśnina Ormuz pozostaje zablokowana od lutego.",
+      "src": "https://www.rmf24.pl/fakty/swiat/news-iran-liczy-na-brytyjska-pomoc-w-rozmowach-z-usa-telegraph-in,nIdn,1029128",
+      "srcName": "RMF24"
+    },
+    {
+      "date": "2026-12-06",
+      "type": "photo",
+      "id": "2026-12-06-wm-01",
+      "title": "Statek pasażerski, pokład trzeciej klasy („The Steerage”)",
+      "by": "Alfred Stieglitz, 1907",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/7/73/The_Steerage_MET_DP217541.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:The_Steerage_MET_DP217541.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "date": "2026-12-06",
+      "type": "article",
+      "id": "2026-12-06-life-magazine-powraca",
+      "lang": "en",
+      "title": "Life Magazine Returns in Print",
+      "by": "It's Nice That",
+      "text": "Dokładnie 90 lat po pierwszym numerze „Life” wraca jako kwartalnik bez reklam, liczący 248 stron. Za dyrekcję artystyczną odpowiada Richard Turley, a za fotografię Eve Lyons, która chce zestawiać różne style bez hierarchii.",
+      "img": "https://m.itsnicethat.com/original_images/LIFE_Magazine_ISSUE-01_Mockup_Spread_9.jpg?class=w1440",
+      "src": "https://www.itsnicethat.com/features/life-magazine-relaunch-eve-lyons-photography-publication-spotlight-021226",
+      "srcName": "It's Nice That"
+    },
+    {
+      "date": "2026-12-06",
+      "type": "news",
+      "id": "2026-12-06-f16-ormuz",
+      "lang": "pl",
+      "title": "Amerykański F-16 rozbił się przy cieśninie Ormuz",
+      "text": "Pilot katapultował się w pobliżu Omanu i został uratowany, a CENTCOM bada przyczynę katastrofy. Irańskie źródła podają sprzeczne wersje – od zestrzelenia przez obronę przeciwlotniczą po błąd innego amerykańskiego myśliwca.",
+      "src": "https://wiadomosci.dziennik.pl/swiat/artykuly/11412781,powazny-blad-operacyjny-sprzeczne-informacje-po-katastrofie-amerykanskiego-f-16.html",
+      "srcName": "Dziennik.pl"
+    },
+    {
+      "date": "2026-12-06",
+      "type": "photo",
+      "id": "2026-12-06-wm-02",
+      "title": "Chinatown w San Francisco, róg Jackson Street przy domu gry",
+      "by": "Arnold Genthe, ok. 1896–1906",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/9/99/Gambling_hall,_Jackson_Street_corner,_Chinatown,_San_Francisco_LOC_agc.7a08913.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Gambling_hall,_Jackson_Street_corner,_Chinatown,_San_Francisco_LOC_agc.7a08913.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "date": "2026-12-06",
+      "type": "article",
+      "id": "2026-12-06-pila-punk",
+      "lang": "pl",
+      "title": "Piła. Ukłoń się świrom",
+      "by": "Jakub Knera",
+      "text": "Reportaż o undergroundowej scenie Piły od końca lat 80. – od teczek SB i fanzinów po koncerty w klubie Kulturka i występ Fugazi w 1990 roku. Opowieść o tym, jak kolejne pokolenia przejmowały lokalną scenę.",
+      "src": "https://www.dwutygodnik.com/artykul/12802-pila-uklon-sie-swirom.html",
+      "srcName": "Dwutygodnik"
+    },
+    {
+      "date": "2026-12-06",
+      "type": "news",
+      "id": "2026-12-06-alert-rcb-podkarpacie",
+      "lang": "pl",
+      "title": "Poderwane myśliwce i alert RCB na Podkarpaciu",
+      "text": "Po rosyjskim nalocie na Ukrainę RCB wysłało ostrzeżenia m.in. do mieszkańców Krosna i Przemyśla, a lotniska w Rzeszowie i Lublinie czasowo wstrzymały ruch. Alert odwołano, wojsko mówi o działaniach prewencyjnych i braku zagrożenia dla Polski.",
+      "src": "https://wiadomosci.dziennik.pl/wydarzenia/artykuly/11412755,alert-rcb-dla-podkarpacia-wojsko-jest-w-gotowosci.html",
+      "srcName": "Dziennik.pl"
+    },
+    {
+      "date": "2026-12-06",
+      "type": "photo",
+      "id": "2026-12-06-wm-03",
+      "title": "Paryż, kataryniarz na ulicy",
+      "by": "Eugène Atget, 1898–99",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/0/04/Eug%C3%A8ne_Atget,_Organ-grinder,_1898%E2%80%9399.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Eug%C3%A8ne_Atget,_Organ-grinder,_1898%E2%80%9399.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "date": "2026-12-06",
+      "type": "video",
+      "id": "2026-12-06-miu-miu-fw26",
+      "kind": "Film modowy",
+      "title": "Miu Miu – kampania jesień-zima 2026 z Hailey Bieber i Xiao Wen Ju",
+      "by": "reż. Renell Medrano (dyr. kreatywna Miuccia Prada)",
+      "text": "Minutowy film fotografki i reżyserki Renell Medrano do jesiennej kampanii marki. Dwie modelki, stylizacje Lotty Volkovej i luźna, podglądana z bliska codzienność zamiast wystudiowanej pozy.",
+      "embed": {
+        "p": "yt",
+        "id": "APKToc2iKds"
+      },
+      "dur": 60,
+      "src": "https://www.youtube.com/watch?v=APKToc2iKds",
+      "srcName": "YouTube · Miu Miu"
+    },
+    {
+      "date": "2026-12-06",
+      "type": "news",
+      "id": "2026-12-06-ko-podzial-mandatow",
+      "lang": "pl",
+      "title": "Senatorowie KO chcą nowego podziału mandatów do Sejmu",
+      "text": "Projekt zmian w kodeksie wyborczym jednorazowo przeliczyłby liczbę posłów w okręgach według danych PKW – więcej mandatów zyskałyby m.in. okręgi podwarszawski i wrocławski. To odpowiedź na październikowe weto prezydenta Nawrockiego wobec automatycznej aktualizacji.",
+      "src": "https://wiadomosci.dziennik.pl/polityka/artykuly/11412818,nowy-podzial-mandatow-w-sejmie-senatorowie-ko-znalezli-sposob-na-weto-karola-nawrockiego.html",
+      "srcName": "Dziennik.pl"
+    },
+    {
+      "date": "2026-12-06",
+      "type": "photo",
+      "id": "2026-12-06-wm-04",
+      "title": "Paryż, witryna z gorsetami na Boulevard de Strasbourg",
+      "by": "Eugène Atget, 1912",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Eug%C3%A8ne_Atget,_Boulevard_de_Strasbourg,_Corsets,_Paris,_1912.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Eug%C3%A8ne_Atget,_Boulevard_de_Strasbourg,_Corsets,_Paris,_1912.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "date": "2026-12-06",
+      "type": "article",
+      "id": "2026-12-06-nicola-ptaki",
+      "lang": "en",
+      "title": "Plump Wooden Birds by Nicola",
+      "by": "Kate Mothes",
+      "text": "Japońska artystka rzeźbi pulchne gołębie, papugi i przepiórki z drewna magnolii honoki. Wykańcza je woskiem pszczelim, a pióra podkreśla gwaszem akrylowym.",
+      "img": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/nicola-9.jpeg",
+      "src": "https://www.thisiscolossal.com/2026/12/nicola-carved-wood-bird-sculptures/",
+      "srcName": "Colossal"
+    },
+    {
+      "date": "2026-12-06",
+      "type": "news",
+      "id": "2026-12-06-mi6-rosja-europa",
+      "lang": "pl",
+      "title": "Szefowa MI6: Rosja nasila działania przeciw Europie",
+      "text": "Blaise Metreweli ostrzegła na forum w Dosze przed rosnącą falą sabotażu, szpiegostwa i cyberataków, które przyspiesza sztuczna inteligencja. Dodała, że konfrontacja z Moskwą nie jest przesądzona, ale Europa musi szykować się na trudniejsze relacje.",
+      "src": "https://wiadomosci.dziennik.pl/swiat/artykuly/11412800,brytyjski-wywiad-ostrzega-rosja-intensyfikuje-dzialania-wymierzone-w-europe.html",
+      "srcName": "Dziennik.pl"
+    },
+    {
+      "date": "2026-12-06",
+      "type": "photo",
+      "id": "2026-12-06-wm-05",
+      "title": "Los Angeles, japońsko-amerykańska rodzina czekająca na przesiedlenie",
+      "by": "Russell Lee, 1942",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Russell_Lee,_Japanese-American_family_waiting_for_relocation,_Los_Angeles,_1942.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Russell_Lee,_Japanese-American_family_waiting_for_relocation,_Los_Angeles,_1942.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "date": "2026-12-06",
+      "type": "article",
+      "id": "2026-12-06-najlepsze-filmy-o-sztuce-2026",
+      "lang": "en",
+      "title": "The 10 Best Art Films of 2026",
+      "by": "Hyperallergic",
+      "text": "Redakcja wybiera najciekawsze filmy o sztuce i artystach mijającego roku – od „The Man I Love” Iry Sachsa po dokumenty o Barbarze Hammer i Edwardzie Saidzie. Dobra lista do nadrobienia w grudniowe wieczory.",
+      "img": "https://storage.ghost.io/c/51/f8/51f871d8-b6be-4a73-b958-0ca4fff0110a/content/images/size/w1200/2026/12/Untitled-Design--6-.jpg",
+      "src": "https://hyperallergic.com/the-10-best-art-films-of-2026/",
+      "srcName": "Hyperallergic"
+    },
+    {
+      "date": "2026-12-06",
+      "type": "news",
+      "id": "2026-12-06-tusk-chiny",
+      "lang": "pl",
+      "title": "Tusk jeszcze w grudniu poleci do Chin",
+      "text": "Chińskie MSZ zapowiedziało wizytę polskiego premiera i jego spotkanie z Xi Jinpingiem. Pekin chce przy tej okazji pogłębić współpracę – w tym roku mija dziesięć lat od ogłoszenia strategicznego partnerstwa obu krajów.",
+      "src": "https://wiadomosci.dziennik.pl/polityka/artykuly/11412767,ekspert-komentuje-podroz-premiera-tuska-dyplomacja-pand.html",
+      "srcName": "Dziennik.pl"
+    },
+    {
+      "date": "2026-12-06",
+      "type": "photo",
+      "id": "2026-12-06-wm-06",
+      "title": "Manhattan, sklepy radiowe na Cortlandt Street („Radio Row”)",
+      "by": "Berenice Abbott, 1936",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/6/67/Radio_Row,_Cortlandt_Street,_Manhattan_(NYPL_b13668355-482561).jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Radio_Row,_Cortlandt_Street,_Manhattan_(NYPL_b13668355-482561).jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "date": "2026-12-06",
+      "type": "video",
+      "id": "2026-12-06-missy-get-ur-freak-on",
+      "kind": "Teledysk · klasyka",
+      "title": "Missy Elliott – „Get Ur Freak On”",
+      "by": "reż. Dave Meyers",
+      "text": "Pierwsza wspólna praca Missy i Dave'a Meyersa: tancerze kucający na betonowych blokach w industrialnym podziemiu, królowa huśtająca się na żyrandolu i efekty rodem z „Matrixa”. W tle przewija się plejada gości, od Ludacrisa po Timbalanda.",
+      "embed": {
+        "p": "yt",
+        "id": "FPoKiGQzbSQ"
+      },
+      "dur": 245,
+      "img": "https://s3.amazonaws.com/images.imvdb.com/video/818892840186-missy-elliott-get-ur-freak-on_music_video_ov.jpg",
+      "src": "https://en.wikipedia.org/wiki/Get_Ur_Freak_On",
+      "srcName": "Wikipedia"
+    },
+    {
+      "date": "2026-12-06",
+      "type": "news",
+      "id": "2026-12-06-bolton-wyrok",
+      "lang": "pl",
+      "title": "John Bolton skazany na pół roku więzienia",
+      "text": "Były doradca Trumpa ds. bezpieczeństwa narodowego usłyszał wyrok za przekazanie krewnym dzienników zawierających informacje niejawne; prokuratura chciała pięciu lat. Musi też zapłacić 2,25 mln dolarów grzywny.",
+      "src": "https://www.aljazeera.com/news/2026/12/4/trump-ex-national-security-adviser-bolton-sentenced-to-six-months-in-prison",
+      "srcName": "Al Jazeera"
+    },
+    {
+      "date": "2026-12-06",
+      "type": "photo",
+      "id": "2026-12-06-wm-07",
+      "title": "Manhattan, róg Pike i Henry Street na Lower East Side",
+      "by": "Berenice Abbott, ok. 1936",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Pike_and_Henry_Streets,_Manhattan_(NYPL_b13668355-482679).jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Pike_and_Henry_Streets,_Manhattan_(NYPL_b13668355-482679).jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "date": "2026-12-06",
+      "type": "article",
+      "id": "2026-12-06-emmett-till-wystawa",
+      "lang": "en",
+      "title": "An Art Show for Emmett Till",
+      "by": "Hyperallergic",
+      "text": "Muzeum Fotografii Współczesnej w Chicago wyobraża sobie życie, którego Emmett Till nie zdążył przeżyć, w setkach prac i zdjęć. Przy wystawie pomagał jego kuzyn, ostatni żyjący świadek morderstwa z 1955 roku.",
+      "img": "https://storage.ghost.io/c/51/f8/51f871d8-b6be-4a73-b958-0ca4fff0110a/content/images/size/w1200/2026/12/IMG_0670--1--2-1.jpg",
+      "src": "https://hyperallergic.com/an-art-show-for-emmett-till/",
+      "srcName": "Hyperallergic"
+    },
+    {
+      "date": "2026-12-06",
+      "type": "news",
+      "id": "2026-12-06-ukraina-energetyka",
+      "lang": "pl",
+      "title": "Ponad 40 ataków na ukraińską energetykę w trzy dni",
+      "text": "Minister energii Denys Szmyhal mówi o bardzo trudnej sytuacji po serii rosyjskich uderzeń w pierwszych dniach grudnia. Moskwa przyznaje, że celem były m.in. dwie stacje 330 kV pod Kijowem.",
+      "src": "https://www.rmf24.pl/fakty/swiat/news-sytuacja-bardzo-trudna-rosja-zaatakowala-ponad-40-razy-w-cia,nIdn,1028917",
+      "srcName": "RMF24"
+    },
+    {
+      "date": "2026-12-06",
+      "type": "photo",
+      "id": "2026-12-06-wm-08",
+      "title": "Paryż, wąska rue de Glatigny na wyspie Cité",
+      "by": "Charles Marville, 1865",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Rue_de_Glatigny,_Paris,_1865.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Rue_de_Glatigny,_Paris,_1865.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "date": "2026-12-06",
+      "type": "article",
+      "id": "2026-12-06-atlantyda",
+      "lang": "en",
+      "title": "Was Atlantis Real?",
+      "by": "Open Culture",
+      "text": "Skąd wzięła się Atlantyda Platona i czy kryje się za nią pamięć o minojskiej Krecie, czy tylko filozoficzna przypowieść. Przegląd teorii i poszukiwań – od Bahamów po Saharę – które jak dotąd nic nie dały.",
+      "img": "https://cdn8.openculture.com/2026/12/02221345/atlantis-1024x576.jpg",
+      "src": "https://www.openculture.com/2026/12/was-atlantis-real-platos-lost-civilization-and-the-search-for-its-ruins.html",
+      "srcName": "Open Culture"
+    },
+    {
+      "date": "2026-12-06",
+      "type": "news",
+      "id": "2026-12-06-pakistan-reko-diq",
+      "lang": "pl",
+      "title": "Atak na obóz górników w Beludżystanie",
+      "text": "Bojownicy Beludżyjskiego Frontu Wyzwolenia uderzyli w obóz przy kopalni miedzi i złota Reko Diq, zabijając pięć osób. Około 20 zakładników, w tym cudzoziemcy, wciąż jest w ich rękach, a blisko tysiąc osób ewakuowano.",
+      "src": "https://www.rmf24.pl/fakty/swiat/news-krwawy-atak-na-oboz-gornikow-nie-zyje-piec-osob-wsrod-zaklad,nIdn,1029114",
+      "srcName": "RMF24"
+    },
+    {
+      "date": "2026-12-06",
+      "type": "photo",
+      "id": "2026-12-06-wm-09",
+      "title": "Paryż, Boulevard de Port-Royal w czasie przebudowy",
+      "by": "Charles Marville, ok. 1853–70",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/1/17/Charles_Marville,_Boulevard_du_Port_Royal,_du_cours_de_la_rue_Denfert_Rochereau,_ca._1853%E2%80%9370.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Charles_Marville,_Boulevard_du_Port_Royal,_du_cours_de_la_rue_Denfert_Rochereau,_ca._1853%E2%80%9370.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "date": "2026-12-06",
+      "type": "video",
+      "id": "2026-12-06-pearl-jam-jeremy",
+      "kind": "Teledysk · nagroda",
+      "title": "Pearl Jam – „Jeremy”",
+      "by": "reż. Mark Pellington",
+      "text": "Na MTV Video Music Awards 1993 klip zdobył cztery statuetki, w tym za teledysk roku i najlepszą reżyserię. Pellington zderza poszarpany montaż, napisy i twarz Eddiego Veddera w historii nastolatka odrzuconego przez szkołę i rodzinę.",
+      "embed": {
+        "p": "yt",
+        "id": "JNZezhUkOSk"
+      },
+      "dur": 334,
+      "src": "https://en.wikipedia.org/wiki/Jeremy_(song)",
+      "srcName": "Wikipedia"
+    },
+    {
+      "date": "2026-12-06",
+      "type": "news",
+      "id": "2026-12-06-ceny-paliw-weekend",
+      "lang": "pl",
+      "title": "Nieco niższe maksymalne ceny paliw",
+      "text": "Do poniedziałku litr Pb95 kosztuje najwyżej 5,98 zł, a diesla 7,22 zł – to trzecia odsłona rządowego pakietu „Ceny Paliwa Niżej”. Analitycy uprzedzają jednak, że benzyna może w przyszłym tygodniu przebić 6 zł.",
+      "src": "https://www.rmf24.pl/fakty/ekonomia/news-nowe-ceny-paliw-od-soboty-dobra-wiadomosc-dla-kierowcow,nIdn,1028993",
+      "srcName": "RMF24"
+    },
+    {
+      "date": "2026-12-06",
+      "type": "photo",
+      "id": "2026-12-06-wm-10",
+      "title": "Newark, rodzeństwo sprzedające gazety na ulicy",
+      "by": "Lewis Hine, 1909",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/7/77/Lewis_Hine,_Joseph,_10,_and_Rosy,_8,_newsies,_Newark,_New_Jersey,_1909.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Lewis_Hine,_Joseph,_10,_and_Rosy,_8,_newsies,_Newark,_New_Jersey,_1909.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "date": "2026-12-06",
+      "type": "article",
+      "id": "2026-12-06-arab-design-now",
+      "lang": "en",
+      "title": "Arab Design Now at Design Doha Biennial",
+      "by": "Dezeen",
+      "text": "Główna wystawa biennale w Dosze pokazuje prace 81 projektantów z 27 krajów, a kuratorka Noura Al Sayeh zwraca uwagę na kontekst, w jakim powstały. Ekspozycję można oglądać do końca stycznia 2027.",
+      "src": "https://www.dezeen.com/2026/12/03/arab-design-now-2026/",
+      "srcName": "Dezeen"
+    },
+    {
+      "date": "2026-12-06",
+      "type": "news",
+      "id": "2026-12-06-waltz-rzecznik",
+      "lang": "pl",
+      "title": "Mike Waltz nowym rzecznikiem Białego Domu",
+      "text": "Obecny ambasador USA przy ONZ przejmie funkcję 1 stycznia; stanowisko jest praktycznie nieobsadzone od odejścia Karoline Leavitt w sierpniu. Waltz stracił wcześniej posadę doradcy ds. bezpieczeństwa po aferze z czatem na Signalu.",
+      "src": "https://wiadomosci.dziennik.pl/swiat/artykuly/11412777,trump-wybral-nowego-rzecznika-bialego-domu-w-2025-roku-wywolal-skandal.html",
+      "srcName": "Dziennik.pl"
+    },
+    {
+      "date": "2026-12-06",
+      "type": "photo",
+      "id": "2026-12-06-wm-11",
+      "title": "Chłopcy ustawiający kręgle w kręgielni",
+      "by": "Lewis Hine, ok. 1910",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Pinboys_nclc.04636.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Pinboys_nclc.04636.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "date": "2026-12-06",
+      "type": "photo",
+      "id": "2026-12-06-wm-12",
+      "title": "Nowy Jork z góry, ścieżki Madison Square w śniegu („The Octopus”)",
+      "by": "Alvin Langdon Coburn, 1912",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Alvin_Langdon_Coburn_-_The_Octopus,_New_York_-_Google_Art_Project.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Alvin_Langdon_Coburn_-_The_Octopus,_New_York_-_Google_Art_Project.jpg",
+      "srcName": "Wikimedia Commons"
+    },
     {
       "date": "2026-12-05",
       "type": "video",
@@ -9264,378 +9641,6 @@
       "img": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Homeless_family_of_seven,_walking_the_highway_from_Phoenix,_Arizona,_8b33132a.jpg",
       "src": "https://commons.wikimedia.org/wiki/File:Homeless_family_of_seven,_walking_the_highway_from_Phoenix,_Arizona,_8b33132a.jpg",
       "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-05",
-      "type": "video",
-      "id": "2026-11-05-viktor-viktoria-i-love-to-wear",
-      "kind": "Teledysk",
-      "title": "Viktor Viktoria & A Man To Pet – „I Love To Wear (Jean Paul Gaultier)”",
-      "by": "reż. Thomas Hardiman (Somesuch)",
-      "text": "Duet głosi miłość do Gaultiera w centrach ogrodniczych, sortowniach śmieci, na farmach, siłowniach i w zapomnianych teatrach. Hardiman składa z tego zabawną, kompletnie odjechaną podróż przez zwyczajne miejsca.",
-      "embed": {
-        "p": "yt",
-        "id": "nk7BlEhyWLQ"
-      },
-      "img": "https://admin.promonews.tv/sites/default/files/styles/bmvd_list/public/Viktor%20Viktoria%20%26%20A%20Man%20To%20Pet%20%27I%20Love%20To%20Wear%20%28Jean%20Paul%20Gaultier%29%27%20by%20Thomas%20Hardiman.png?itok=73VZowfX",
-      "src": "https://www.promonews.tv/videos/2026/10/26/viktor-viktoria-man-pet-i-love-wear-jean-paul-gaultier-thomas-hardiman/96750",
-      "srcName": "Promonews"
-    },
-    {
-      "title": "Autostopowicze pod Vicksburgiem",
-      "by": "Walker Evans, 1936",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Walker_Evans_Hitchhidkers_Vicksburg_(vicinity)_March_1936.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Walker_Evans_Hitchhidkers_Vicksburg_(vicinity)_March_1936.jpg",
-      "srcName": "Wikimedia Commons",
-      "date": "2026-11-05",
-      "type": "photo",
-      "id": "2026-11-05-wm-01"
-    },
-    {
-      "date": "2026-11-05",
-      "type": "news",
-      "id": "2026-11-05-vance-iran-wybory",
-      "lang": "pl",
-      "title": "Vance: to wojna z Iranem kosztowała Republikanów Kongres",
-      "text": "Wiceprezydent wprost wskazał wojnę jako powód klęski, a Trump przyznał mu w dużej mierze rację, choć zapewnia, że zaatakowałby ponownie. Sondaż ABC pokazuje jednak, że wyborcom jeszcze częściej chodziło o korupcję i koszty życia.",
-      "src": "https://abcnews.com/Politics/vance-blames-iran-war-republicans-midterms-defeat-trump/story?id=137849295",
-      "srcName": "ABC News"
-    },
-    {
-      "date": "2026-11-05",
-      "type": "article",
-      "id": "2026-11-05-arkivism",
-      "lang": "en",
-      "title": "A Search Engine for 4 Million Public-Domain Works",
-      "text": "Arkivism przeszukuje dzieła i stare fotografie po zwykłym opisie, np. „miasteczko o zachodzie słońca”. Wszystko pochodzi z zasobów CC0 lub domeny publicznej, m.in. Library of Congress i Rijksmuseum.",
-      "src": "https://www.openculture.com/2026/11/a-new-search-engine-lets-you-explore-4-million-works-of-art.html",
-      "srcName": "Open Culture",
-      "img": "https://cdn8.openculture.com/2026/11/03214920/Screenshot-2026-11-03-at-9.59.57-PM-1024x634.png"
-    },
-    {
-      "title": "Jitterbug w barze w delcie Missisipi",
-      "by": "Marion Post Wolcott, 1939",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/3/38/Jitterbug_Wolcott_FSA.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Jitterbug_Wolcott_FSA.jpg",
-      "srcName": "Wikimedia Commons",
-      "date": "2026-11-05",
-      "type": "photo",
-      "id": "2026-11-05-wm-02"
-    },
-    {
-      "date": "2026-11-05",
-      "type": "news",
-      "id": "2026-11-05-ostroleka-cba",
-      "lang": "pl",
-      "title": "CBA zatrzymało 25 osób w sprawie elektrowni Ostrołęka",
-      "text": "Śledztwo dotyczy lat 2018–2019 i szkody ponad miliarda złotych na niekorzyść spółek Elektrownia Ostrołęka, Enea i Energa. Przeszukania objęły 30 miejsc w 11 województwach, a Tomasz Siemoniak zapowiada szerokie postępowanie.",
-      "src": "https://www.polsatnews.pl/wiadomosc/2026-11-04/sprawa-elektrowni-ostroleka-wielka-akcja-cba-zatrzymano-dziesiatki-osob/",
-      "srcName": "Polsat News"
-    },
-    {
-      "date": "2026-11-05",
-      "type": "article",
-      "id": "2026-11-05-matisse-czerwona-pracownia",
-      "lang": "en",
-      "title": "The Long Comeback of Matisse's Red Studio",
-      "text": "Krótki film Great Art Explained opowiada, jak obraz z 1911 r. przepadł na Armory Show i na dekadę trafił do ukrycia. Dziś w MoMA uchodzi za przełom w spłaszczeniu obrazu kolorem.",
-      "src": "https://www.thisiscolossal.com/2026/11/great-art-explained-henri-matisse-the-red-studio-video/",
-      "srcName": "Colossal",
-      "img": "https://www.thisiscolossal.com/wp-content/uploads/2026/11/red-studio-3.jpg"
-    },
-    {
-      "title": "Gazeciarz w Harlemie",
-      "by": "Gordon Parks, 1943",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Harlem-newsboy-May-1943.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Harlem-newsboy-May-1943.jpg",
-      "srcName": "Wikimedia Commons",
-      "date": "2026-11-05",
-      "type": "photo",
-      "id": "2026-11-05-wm-03"
-    },
-    {
-      "date": "2026-11-05",
-      "type": "news",
-      "id": "2026-11-05-rpp-stopy-listopad",
-      "lang": "pl",
-      "title": "RPP bez zmian: główna stopa NBP nadal 3,75 proc.",
-      "text": "Szybki odczyt inflacji za październik (3,5 proc.) okazał się niższy od prognoz, więc Rada mogła jeszcze poczekać. Analitycy spierają się o podwyżki w 2027 r., a dziś sygnałów szukają na konferencji Adama Glapińskiego.",
-      "src": "https://www.rp.pl/finanse/art45444041-rpp-nie-zmienila-stop-procentowych-bez-niespodzianki",
-      "srcName": "Rzeczpospolita"
-    },
-    {
-      "date": "2026-11-05",
-      "type": "video",
-      "id": "2026-11-05-gener8ion-storm",
-      "kind": "Teledysk · nagroda",
-      "title": "GENER8ION z Yung Leanem – „STORM”",
-      "by": "reż. Romain Gavras (Iconoclast)",
-      "text": "Wczoraj w Londynie zdobył tytuł teledysku roku UK Music Video Awards 2026 i łącznie pięć statuetek tej gali. Yung Lean gra szkolnego tyrana w dystopijnej szkole z internatem, w której nie ma nauczycieli, a ruch układał Damien Jalet.",
-      "embed": {
-        "p": "yt",
-        "id": "x6_mbnsh6VU"
-      },
-      "dur": 454,
-      "img": "https://admin.promonews.tv/sites/default/files/styles/bmvd_list/public/x6_mbnsh6VU.jpg?itok=_oY-FDCV",
-      "src": "https://www.promonews.tv/videos/2026/04/28/gener8ion-storm-romain-gavras/94735",
-      "srcName": "Promonews"
-    },
-    {
-      "title": "Szycie patchworku w Gee's Bend",
-      "by": "Arthur Rothstein, 1937",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Sewing_a_quilt._Gees_Bend,_Alabama_-_April_1937.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Sewing_a_quilt._Gees_Bend,_Alabama_-_April_1937.jpg",
-      "srcName": "Wikimedia Commons",
-      "date": "2026-11-05",
-      "type": "photo",
-      "id": "2026-11-05-wm-04"
-    },
-    {
-      "date": "2026-11-05",
-      "type": "article",
-      "id": "2026-11-05-nerd-i-cesarz",
-      "lang": "pl",
-      "title": "Nerd i cesarz",
-      "text": "Łukasz Najder o „The Social Reckoning” Aarona Sorkina, gdzie Jeremy Strong gra zimnego, wszechmocnego Zuckerberga. Recenzent widzi tu dobrze obsadzone kino lęku, które nie wyjaśnia, skąd ta władza się wzięła.",
-      "src": "https://www.dwutygodnik.com/artykul/12738-nerd-i-cesarz.html",
-      "srcName": "Dwutygodnik"
-    },
-    {
-      "date": "2026-11-05",
-      "type": "news",
-      "id": "2026-11-05-iran-hormuz-trump",
-      "lang": "pl",
-      "title": "Trump grozi Iranowi mocnym uderzeniem, Katar szuka porozumienia",
-      "text": "Prezydent mówi o możliwym ciężkim ataku, ale zapewnia, że nie planuje go od razu, a Teheran twierdzi, że cztery tankowce zapaliły się po wejściu na miny w Ormuzie. Katarscy mediatorzy zabiegają o poparcie obu stron dla projektu umowy.",
-      "src": "https://gulfnews.com/world/mena/middle-east-conflict-trump-warns-of-heavy-hit-as-iran-says-americans-voted-no-to-war-1.500735100",
-      "srcName": "Gulf News"
-    },
-    {
-      "title": "Berlin: chłopcy ćwiczą stanie na rękach",
-      "by": "Heinrich Zille, ok. 1900",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/4/41/Zille,_Heinrich_-_Kinder_und_Kinderspielpl%C3%A4tze,_acht_Jungen_%C3%BCben_Handstand_(Zeno_Fotografie).jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Zille,_Heinrich_-_Kinder_und_Kinderspielpl%C3%A4tze,_acht_Jungen_%C3%BCben_Handstand_(Zeno_Fotografie).jpg",
-      "srcName": "Wikimedia Commons",
-      "date": "2026-11-05",
-      "type": "photo",
-      "id": "2026-11-05-wm-05"
-    },
-    {
-      "date": "2026-11-05",
-      "type": "news",
-      "id": "2026-11-05-akt-oskarzenia-braun",
-      "lang": "pl",
-      "title": "Akt oskarżenia przeciw Grzegorzowi Braunowi",
-      "text": "Warszawska prokuratura zarzuca mu kradzież flag Ukrainy i UE, zniszczenie wystawy o osobach LGBT+ w Sejmie oraz zniesławienie organizatorów akcji „Żonkile”. Na ławie oskarżonych ma zasiąść pięć innych osób, w tym poseł Roman Fritz.",
-      "src": "https://www.polsatnews.pl/wiadomosc/2026-11-04/akt-oskarzenia-przeciwko-grzegorzowi-braunowi-prokuratura-podala-szczegoly/",
-      "srcName": "Polsat News"
-    },
-    {
-      "date": "2026-11-05",
-      "type": "article",
-      "id": "2026-11-05-metropolis-kraftwerk",
-      "lang": "en",
-      "title": "Metropolis With a Kraftwerk Soundtrack",
-      "text": "Fanowski montaż z 2009 r. łączy film Langa z muzyką Kraftwerk, a obok niego istnieją elektroniczne ścieżki Dietera Moebiusa i Jeffa Millsa. Przy okazji krótka historia cięć i dziewięciu wersji tego klasyka.",
-      "src": "https://www.openculture.com/2026/11/if-fritz-langs-iconic-film-metropolis-had-a-kraftwerk-soundtrack.html",
-      "srcName": "Open Culture",
-      "img": "https://cdn8.openculture.com/2026/11/03211458/Metropolis-Wells-2.jpeg"
-    },
-    {
-      "title": "Wykończenia wagonu na stacji Proviso, Chicago",
-      "by": "Jack Delano, 1942",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/5/54/Jack_Delano_-_C_%26_NW_RR,_putting_the_finishing_touches_on_a_rebuilt_caboose_at_the_rip_tracks_at_Proviso_yard,_Chicago,_Ill..jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Jack_Delano_-_C_%26_NW_RR,_putting_the_finishing_touches_on_a_rebuilt_caboose_at_the_rip_tracks_at_Proviso_yard,_Chicago,_Ill..jpg",
-      "srcName": "Wikimedia Commons",
-      "date": "2026-11-05",
-      "type": "photo",
-      "id": "2026-11-05-wm-06"
-    },
-    {
-      "date": "2026-11-05",
-      "type": "news",
-      "id": "2026-11-05-demokraci-rozliczenia",
-      "lang": "pl",
-      "title": "Demokraci szykują śledztwa wobec Trumpa i jego otoczenia",
-      "text": "Na celowniku komisji mają być interesy rodziny prezydenta, decyzja o wojnie z Iranem i sprawa Epsteina. Impeachment może ruszyć w Izbie, ale usunięcie z urzędu wymaga dwóch trzecich głosów w Senacie.",
-      "src": "https://tvn24.pl/swiat/demokraci-zapowiadaja-rozliczenia-donalda-trumpa-co-moga-zrobic-st9323179",
-      "srcName": "TVN24"
-    },
-    {
-      "date": "2026-11-05",
-      "type": "video",
-      "id": "2026-11-05-miu-miu-muta",
-      "kind": "Film modowy",
-      "title": "Miu Miu – „Muta”",
-      "by": "reż. Lucrecia Martel",
-      "text": "Odcinek serii Women's Tales z 2011 r.: na luksusowym statku krążą modelki bez twarzy, przypominające owady, porozumiewając się trzaskami i wibracjami. Na koniec znikają ciała, a zostają same ubrania, co można czytać jako kąśliwy komentarz do mody.",
-      "embed": {
-        "p": "yt",
-        "id": "ALPGLecuorc"
-      },
-      "dur": 420,
-      "img": "https://numerocinqmagazine.com/wp-content/uploads/2012/03/MUTA_Frame_1.jpg",
-      "src": "https://numerocinqmagazine.com/2012/03/29/numero-cinq-at-the-movies-lucrecia-martels-muta-introduced-by-sophie-lavoie/",
-      "srcName": "Numéro Cinq"
-    },
-    {
-      "title": "Radio w pokoju na stancji, Waszyngton",
-      "by": "Esther Bubley, 1943",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/7/78/Esther_Bubley,_A_radio_is_company_for_this_girl_in_her_boardinghouse_room,_Washington,_D.C.,_1943.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Esther_Bubley,_A_radio_is_company_for_this_girl_in_her_boardinghouse_room,_Washington,_D.C.,_1943.jpg",
-      "srcName": "Wikimedia Commons",
-      "date": "2026-11-05",
-      "type": "photo",
-      "id": "2026-11-05-wm-07"
-    },
-    {
-      "date": "2026-11-05",
-      "type": "article",
-      "id": "2026-11-05-lagos-street-style",
-      "lang": "en",
-      "title": "Street Style at Lagos Fashion Week",
-      "text": "Tantolohun Ayanda sfotografował dla Dazed uliczne stylizacje ze święta mody w największym mieście Nigerii. To galeria 27 kadrów z sezonu SS27.",
-      "src": "https://www.dazeddigital.com/fashion/article/71286/1/lagos-fashion-week-2026-street-style-ss27-photos-nigeria",
-      "srcName": "Dazed",
-      "img": "https://images-prod.dazeddigital.com/1200/127-120-2273-1515/azure/dazed-prod/1450/8/1458716.jpg"
-    },
-    {
-      "date": "2026-11-05",
-      "type": "news",
-      "id": "2026-11-05-tk-zgromadzenie-10-listopada",
-      "lang": "pl",
-      "title": "Sędziowie TK zbiorą się ponownie 10 listopada",
-      "text": "Anna Korwin-Piotrowska chce zmienić regulamin Trybunału, tak by jasno opisać zarządzanie i przydział spraw, których czeka około 1200. Skuteczność wtorkowego zgromadzenia pozostaje podważana, m.in. z powodu kworum.",
-      "src": "https://www.polsatnews.pl/wiadomosc/2026-11-04/kolejne-zebranie-sedziow-tk-korwin-piotrkowska-podala-termin/",
-      "srcName": "Polsat News"
-    },
-    {
-      "title": "Dzieci z wiejskiej szkoły, Teksas",
-      "by": "Russell Lee, 1939",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/0/06/Rural_school_children,_San_Augustine_County,_Texas_(LOC_fsac.1a35425).jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Rural_school_children,_San_Augustine_County,_Texas_(LOC_fsac.1a35425).jpg",
-      "srcName": "Wikimedia Commons",
-      "date": "2026-11-05",
-      "type": "photo",
-      "id": "2026-11-05-wm-08"
-    },
-    {
-      "date": "2026-11-05",
-      "type": "news",
-      "id": "2026-11-05-ropa-po-wyborach",
-      "lang": "pl",
-      "title": "Ropa tanieje o ponad 8 procent po wyborach w USA",
-      "text": "Rynek liczy na szybszy koniec wojny z Iranem, więc Brent spadł na zamknięciu do 94,62 dolara, a WTI do 88,12 dolara za baryłkę. Niskie zapasy oleju napędowego w USA sprawiają jednak, że ewentualny rozejm szybko nie przyniesie ulgi.",
-      "src": "https://www.rigzone.com/news/wire/oil_plunges_as_election_shifts_iran_outlook-04-nov-2026-185012-article/",
-      "srcName": "Rigzone"
-    },
-    {
-      "title": "Plaza del Vapor, Hawana",
-      "by": "Walker Evans, 1933",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Plaza_del_Vapor_Havana,_Cuba_Walker_Evans.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Plaza_del_Vapor_Havana,_Cuba_Walker_Evans.jpg",
-      "srcName": "Wikimedia Commons",
-      "date": "2026-11-05",
-      "type": "photo",
-      "id": "2026-11-05-wm-09"
-    },
-    {
-      "date": "2026-11-05",
-      "type": "article",
-      "id": "2026-11-05-aminah-robinson",
-      "lang": "en",
-      "title": "Aminah Robinson's Beaded Books and Dolls",
-      "text": "Artystka z Columbus zapisała życie czarnej społeczności w książkach z guzików, koralików i muszli oraz w lalkach. Nowojorska wystawa „Beaded and Bound” pokaże 25 prac od 19 listopada.",
-      "src": "https://www.thisiscolossal.com/2026/11/aminah-brenda-lynn-robinsons-beaded-books-dolls-textiles/",
-      "srcName": "Colossal",
-      "img": "https://www.thisiscolossal.com/wp-content/uploads/2026/11/robinson-6-e1793807743309.jpg"
-    },
-    {
-      "date": "2026-11-05",
-      "type": "news",
-      "id": "2026-11-05-nawrocki-traktat-z-uk",
-      "lang": "pl",
-      "title": "Nawrocki ratyfikował traktat obronny z Wielką Brytanią",
-      "text": "Podpisana ustawa zatwierdza umowę z maja, która obejmuje cyberbezpieczeństwo, ochronę infrastruktury krytycznej i klauzulę wzajemnej pomocy w razie ataku. Prezydent podpisał też m.in. umorzenie części dawnych należności ZUS sprzed 1999 r.",
-      "src": "https://www.polsatnews.pl/wiadomosc/2026-11-04/karol-nawrocki-podpisal-piec-ustaw-jest-komunikat-kancelarii-prezydenta",
-      "srcName": "Polsat News"
-    },
-    {
-      "title": "Szyld na szopie, Luizjana",
-      "by": "John Vachon, 1943",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Plaquemines_Parish_1943_E_Riche_Sign_Shack_by_Vachon.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Plaquemines_Parish_1943_E_Riche_Sign_Shack_by_Vachon.jpg",
-      "srcName": "Wikimedia Commons",
-      "date": "2026-11-05",
-      "type": "photo",
-      "id": "2026-11-05-wm-10"
-    },
-    {
-      "date": "2026-11-05",
-      "type": "video",
-      "id": "2026-11-05-chemical-brothers-star-guitar",
-      "kind": "Teledysk · klasyka",
-      "title": "The Chemical Brothers – „Star Guitar”",
-      "by": "reż. Michel Gondry",
-      "text": "Jedna jazda pociągiem: budynki, słupy i wiadukty za oknem przelatują dokładnie w rytm kolejnych warstw utworu. Gondry nakręcił trasę z Nîmes do Valence wiele razy, a synchronizację rozrysował wcześniej na papierze milimetrowym.",
-      "embed": {
-        "p": "yt",
-        "id": "0S43IwBF0uM"
-      },
-      "img": "https://i.ytimg.com/vi/0S43IwBF0uM/hqdefault.jpg",
-      "src": "https://en.wikipedia.org/wiki/Star_Guitar",
-      "srcName": "Wikipedia"
-    },
-    {
-      "title": "Lekcja w Hampton Institute",
-      "by": "Frances Benjamin Johnston, 1899",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Hampton_Institute,_Va._1899_-_Classroom_scenes_-_testintg_combined_draught_of_animals_LCCN2001703743.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Hampton_Institute,_Va._1899_-_Classroom_scenes_-_testintg_combined_draught_of_animals_LCCN2001703743.jpg",
-      "srcName": "Wikimedia Commons",
-      "date": "2026-11-05",
-      "type": "photo",
-      "id": "2026-11-05-wm-11"
-    },
-    {
-      "date": "2026-11-05",
-      "type": "news",
-      "id": "2026-11-05-dniepr-hospicjum",
-      "lang": "pl",
-      "title": "Rosyjska rakieta zniszczyła hospicjum w Dnieprze",
-      "text": "Około 50 ciężko chorych pacjentów przeniesiono do innego szpitala, a w całej Ukrainie jednej doby zginęło co najmniej 38 osób. Ataki uderzyły też w energetykę w dziewięciu regionach, powodując wyłączenia prądu.",
-      "src": "https://kyivindependent.com/russian-attacks-across-ukraine-kill-38-injure-158-as-russia-hits-dnipro-hospitals-in-morning-missile-strike/",
-      "srcName": "The Kyiv Independent"
-    },
-    {
-      "date": "2026-11-05",
-      "type": "article",
-      "id": "2026-11-05-prior-occupants-westbeth",
-      "lang": "en",
-      "title": "The Prior Occupants of Westbeth",
-      "text": "14-minutowy film Alison Nguyen sięga po tajne akta Bell Labs, które mieściły się w dzisiejszym nowojorskim domu artystów. Recenzentka chwali research, ale brakuje jej czytelności.",
-      "src": "https://hyperallergic.com/the-prior-occupants-of-westbeth-are-just-beyond-reach/",
-      "srcName": "Hyperallergic",
-      "img": "https://storage.ghost.io/c/51/f8/51f871d8-b6be-4a73-b958-0ca4fff0110a/content/images/size/w1200/2026/10/HC_AlisonNguyen_Still_0010_4096px.jpg"
-    },
-    {
-      "date": "2026-11-05",
-      "type": "news",
-      "id": "2026-11-05-trump-izrael-pomoc",
-      "lang": "pl",
-      "title": "Trump: USA przestaną finansować izraelską armię",
-      "text": "W rozmowie z Fox News powiedział, że uzgodnił z Netanjahu koniec pomocy wojskowej wartej około 4 mld dolarów rocznie, a jej ostatni rok to 2026. Izrael wciąż będzie mógł kupować amerykańską broń.",
-      "src": "https://www.polsatnews.pl/wiadomosc/2026-11-03/usa-zakonczy-finansowanie-wojska-izraela-trump-zawarlismy-umowe/",
-      "srcName": "Polsat News"
-    },
-    {
-      "title": "Czytelniczki, Newark, Ohio",
-      "by": "Clarence H. White, ok. 1897",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/5/59/The_readers_(Letitia_Felix_and_Ada_Follett),_Newark,_Ohio_-_Clarence_H._White._LCCN2003653996.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:The_readers_(Letitia_Felix_and_Ada_Follett),_Newark,_Ohio_-_Clarence_H._White._LCCN2003653996.jpg",
-      "srcName": "Wikimedia Commons",
-      "date": "2026-11-05",
-      "type": "photo",
-      "id": "2026-11-05-wm-12"
     }
   ]
 }
