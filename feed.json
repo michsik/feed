@@ -1,6 +1,360 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "items": [
+    {
+      "date": "2026-12-07",
+      "type": "video",
+      "id": "2026-12-07-chloe-qisha-mama",
+      "kind": "Teledysk",
+      "title": "Chloe Qisha – „Mama!”",
+      "by": "reż. Bedroom – Soren Harrison i Amir Hossain (FRIEND)",
+      "text": "Klip pomyślany jako list do mamy: każdy z kochanków piosenkarki – motocyklista, DJ, morderca – dostaje własny filmowy gatunek, od szpiegowskiego kina lat 90. po horror o wampirach. Kręcone na taśmie 35 mm, z mrugnięciami do „Bonnie i Clyde’a” i „Rocky Horror Picture Show”.",
+      "embed": {
+        "p": "yt",
+        "id": "H46cu415aR4"
+      },
+      "img": "https://admin.promonews.tv/sites/default/files/styles/bmvd_list/public/webform/chloe_qisha_mama_still02.jpg?itok=8cBJhssP",
+      "src": "https://www.promonews.tv/videos/2026/11/25/chloe-qisha-mama-bedroom/97106",
+      "srcName": "Promonews"
+    },
+    {
+      "date": "2026-12-07",
+      "type": "news",
+      "id": "2026-12-07-ajzenkot-rzad-izrael",
+      "lang": "pl",
+      "title": "Ajzenkot utworzył rząd mniejszościowy w Izraelu",
+      "text": "Lider opozycji Gadi Ajzenkot na kilka godzin przed upływem terminu zgłosił prezydentowi Herzogowi powołanie gabinetu opartego na 47 mandatach jego bloku i zewnętrznym poparciu partii arabskich. O odsunięciu Netanjahu od władzy przesądzi głosowanie nad wotum zaufania w Knesecie w najbliższych dniach.",
+      "src": "https://tvn24.pl/swiat/izrael-gadi-ajzenkot-poinformowal-o-utworzeniu-rzadu-st9375261",
+      "srcName": "TVN24"
+    },
+    {
+      "date": "2026-12-07",
+      "type": "photo",
+      "id": "2026-12-07-wm-01",
+      "title": "Chicago, robotnicy przy wagonie na stacji Proviso",
+      "by": "Jack Delano, 1942",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/5/54/Jack_Delano_-_C_%26_NW_RR,_putting_the_finishing_touches_on_a_rebuilt_caboose_at_the_rip_tracks_at_Proviso_yard,_Chicago,_Ill..jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Jack_Delano_-_C_%26_NW_RR,_putting_the_finishing_touches_on_a_rebuilt_caboose_at_the_rip_tracks_at_Proviso_yard,_Chicago,_Ill..jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "date": "2026-12-07",
+      "type": "article",
+      "id": "2026-12-07-vanguardistas",
+      "lang": "en",
+      "title": "Sto lat latynoamerykańskich artystek w jednym tomie",
+      "by": "Grace Ebert",
+      "text": "Książka „Vanguardistas” wydawnictwa Hirmer zbiera ponad 70 artystek z trzynastu krajów, od Fridy Kahlo i Remedios Varo po Anę Mendietę i Beatriz González. Towarzyszy wystawie, która 5 stycznia rusza w Kunstmuseum Basel i pokazuje, jak kobiety współtworzyły awangardę, polityczny opór i myślenie o ciele.",
+      "img": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/vanguardistas-5.jpg",
+      "src": "https://www.thisiscolossal.com/2026/12/vanguardistas-latin-american-women-artists-book/",
+      "srcName": "Colossal"
+    },
+    {
+      "date": "2026-12-07",
+      "type": "photo",
+      "id": "2026-12-07-wm-02",
+      "title": "Hawana, Plaza del Vapor",
+      "by": "Walker Evans, 1933",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Plaza_del_Vapor_Havana,_Cuba_Walker_Evans.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Plaza_del_Vapor_Havana,_Cuba_Walker_Evans.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "date": "2026-12-07",
+      "type": "news",
+      "id": "2026-12-07-zelenski-blackout",
+      "lang": "pl",
+      "title": "Zełenski: Rosja szykuje uderzenia, by wywołać blackout",
+      "text": "Prezydent Ukrainy ostrzegł, że Moskwa planuje kolejne ataki na sieć energetyczną i logistykę, by pogrążyć kraj w ciemności. W ciągu tygodnia Rosja użyła wobec Ukrainy ok. 1750 dronów, ponad 1600 bomb lotniczych i 82 rakiet.",
+      "src": "https://wiadomosci.wp.pl/zelenski-ostrzega-przed-blackoutem-rosja-szykuje-nowe-ataki-7358721589913984a",
+      "srcName": "WP"
+    },
+    {
+      "date": "2026-12-07",
+      "type": "photo",
+      "id": "2026-12-07-wm-03",
+      "title": "Clarksdale, sobotni wieczór w juke joincie",
+      "by": "Marion Post Wolcott, 1939",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Jitterbugging_in_Negro_juke_joint,_Saturday_evening,_outside_Clarksdale,_Mississippi_LOC_3549665322.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Jitterbugging_in_Negro_juke_joint,_Saturday_evening,_outside_Clarksdale,_Mississippi_LOC_3549665322.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "date": "2026-12-07",
+      "type": "news",
+      "id": "2026-12-07-duda-rozwoj-plus",
+      "lang": "pl",
+      "title": "Andrzej Duda w radzie programowej Rozwoju Plus",
+      "text": "Były prezydent będzie współtworzył program wyborczy ruchu Mateusza Morawieckiego przed wyborami w 2027 roku. Duda zastrzegł jednak, że nie wraca do bieżącej polityki.",
+      "src": "https://tvn24.pl/polska/andrzej-duda-i-mateusz-morawiecki-wystapili-razem-rozpoczynamy-nowy-rozdzial-st9375136",
+      "srcName": "TVN24"
+    },
+    {
+      "date": "2026-12-07",
+      "type": "article",
+      "id": "2026-12-07-radzieckie-animacje-propagandowe",
+      "lang": "en",
+      "title": "Dziwny świat radzieckich animacji propagandowych",
+      "by": "Colin Marshall",
+      "text": "Od „Radzieckich zabawek” Wiertowa z 1924 roku po psychodeliczną „Strzelnicę” z 1979 – styl kreskówek się zmieniał, ale przekaz pozostawał ten sam: u nas dobrze, u nich źle. Do tekstu dołączona jest playlista ponad dwudziestu filmów.",
+      "img": "https://cdn8.openculture.com/2026/12/03212602/Screenshot-2024-02-06-at-10.29.10-PM-1024x701-2.png",
+      "src": "https://www.openculture.com/2026/12/the-strange-world-of-soviet-animated-propaganda-films.html",
+      "srcName": "Open Culture"
+    },
+    {
+      "date": "2026-12-07",
+      "type": "news",
+      "id": "2026-12-07-kaczynski-braun",
+      "lang": "pl",
+      "title": "Kaczyński nie wyklucza koalicji z Braunem",
+      "text": "W wywiadzie dla Rzeczpospolitej prezes PiS zadeklarował gotowość współpracy z każdym, kto pomoże odsunąć obecny rząd, także z Grzegorzem Braunem. Przyznał też, że jego partia nie ma dziś bliskich sojuszników na prawicy.",
+      "src": "https://www.rp.pl/polityka/art45594401-jutro-w-rzeczpospolitej-wywiad-z-prezesem-pis-jaroslaw-kaczynski-nie-wyklucza-koalicji-z-braunem",
+      "srcName": "Rzeczpospolita"
+    },
+    {
+      "date": "2026-12-07",
+      "type": "video",
+      "id": "2026-12-07-hm-come-together",
+      "kind": "Film modowy",
+      "title": "H&M – „Come Together” z Adrienem Brodym",
+      "by": "reż. Wes Anderson (zdjęcia Bruno Delbonnel)",
+      "text": "Świąteczny film dla H&M z 2016 roku: pociąg Winter Express utyka w śniegu, a konduktor grany przez Adriena Brody’ego urządza pasażerom bożonarodzeniowy brunch w wagonie restauracyjnym. Czterominutowa miniatura w czystym stylu Andersona – kadry jak przekroje wagonów i ciepły, melancholijny ton.",
+      "embed": {
+        "p": "yt",
+        "id": "VDinoNRC49c"
+      },
+      "dur": 240,
+      "img": "https://www.tubefilter.com/wp-content/uploads/2016/11/wes-anderson-h-and-m.jpg",
+      "src": "https://en.wikipedia.org/wiki/Come_Together:_A_Fashion_Picture_in_Motion",
+      "srcName": "Wikipedia"
+    },
+    {
+      "date": "2026-12-07",
+      "type": "photo",
+      "id": "2026-12-07-wm-04",
+      "title": "Florin, przed sklepem spożywczym",
+      "by": "Dorothea Lange, 1942",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Florin,_California._In_front_of_grocery_store_owned_by_resident_of_Japanese_descent,_two_days_befor_._._._-_NARA_-_537886.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Florin,_California._In_front_of_grocery_store_owned_by_resident_of_Japanese_descent,_two_days_befor_._._._-_NARA_-_537886.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "date": "2026-12-07",
+      "type": "article",
+      "id": "2026-12-07-martin-maloney-graz",
+      "lang": "en",
+      "title": "Zapomniany pionier konceptualizmu wraca w Grazu",
+      "by": "Andrea Scrima",
+      "text": "Martin Maloney dzielił pracownię z Lawrence’em Weinerem i obracał się wśród LeWitta czy Kosutha, a potem zniknął ze świata sztuki i zmarł w biedzie. Grazer Kunstverein pokazuje jego prace tekstowe, rzeźby z materiałowych stosów i korespondencję – pierwszą dużą wystawę od ponad 20 lat.",
+      "img": "https://storage.ghost.io/c/51/f8/51f871d8-b6be-4a73-b958-0ca4fff0110a/content/images/size/w1200/2026/11/Copy-of-260917_GKV_Martin-Maloney_012_300dpi_---Tom-Biela.jpg",
+      "src": "https://hyperallergic.com/the-conceptual-art-pioneer-who-died-broke-and-forgotten/",
+      "srcName": "Hyperallergic"
+    },
+    {
+      "date": "2026-12-07",
+      "type": "photo",
+      "id": "2026-12-07-wm-05",
+      "title": "Harlem, gazeciarz na ulicy",
+      "by": "Gordon Parks, 1943",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Harlem-newsboy-May-1943.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Harlem-newsboy-May-1943.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "date": "2026-12-07",
+      "type": "news",
+      "id": "2026-12-07-samolot-usa-moskwa",
+      "lang": "pl",
+      "title": "Rządowy samolot USA niespodziewanie w Moskwie",
+      "text": "Boeing 757 używany przez amerykański Departament Sprawiedliwości przyleciał z Rygi na lotnisko Wnukowo i po nieco ponad godzinie odleciał z powrotem. Nie wiadomo, kto był na pokładzie, a żadnej oficjalnej wizyty nie zapowiadano.",
+      "src": "https://tvn24.pl/swiat/rosja-do-moskwy-bez-zapowiedzi-przylecial-rzadowy-samolot-z-usa-st9375246",
+      "srcName": "TVN24"
+    },
+    {
+      "date": "2026-12-07",
+      "type": "photo",
+      "id": "2026-12-07-wm-06",
+      "title": "Omaha, auta zaparkowane ukośnie na ulicy",
+      "by": "John Vachon, 1938",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Cars_parked_diagonally,_Omaha,_Nebraska_ppmsca.10438u.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Cars_parked_diagonally,_Omaha,_Nebraska_ppmsca.10438u.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "date": "2026-12-07",
+      "type": "news",
+      "id": "2026-12-07-tusk-pekin-start",
+      "lang": "pl",
+      "title": "Tusk rozpoczyna dziś wizytę w Chinach",
+      "text": "Nowe w sprawie: wizyta premiera w Pekinie startuje wieczorem 7 grudnia, a w planie są rozmowy z Xi Jinpingiem, premierem Li Qiangiem i szefem parlamentu Zhao Leji. Szefowi rządu towarzyszą wicepremier Domański i przedstawiciele polskiego biznesu.",
+      "src": "https://www.rp.pl/gospodarka/art45592651-donald-tusk-jedzie-do-pekinu-stawka-sa-relacje-chin-z-polska-i-unia-europejska",
+      "srcName": "Rzeczpospolita"
+    },
+    {
+      "date": "2026-12-07",
+      "type": "article",
+      "id": "2026-12-07-roza-litwa-czerwien",
+      "lang": "pl",
+      "title": "Czerwień jako życie u Róży Litwy w Zamku Ujazdowskim",
+      "by": "Wojciech Albiński",
+      "text": "Na wystawie „Czy można zaufać czerwieni” splątane formy, krzewy róż, gruz i obrazy ślimaków czy kręgosłupów składają się w opowieść o kruchości życia. Recenzent jest zachwycony całością, choć same płaskie obrazy uważa za słabsze; pokaz trwa do 28 lutego.",
+      "img": "https://magazynszum.pl/wp-content/uploads/2026/12/czy-mozna-zaufac-czerwieni-fot.zuzanna-wudarska-internet-09-1440x960.jpg",
+      "src": "https://magazynszum.pl/mozna-czy-mozna-zaufac-czerwieni-rozy-litwy-w-csw-zamek-ujazdowski/",
+      "srcName": "Magazyn SZUM"
+    },
+    {
+      "date": "2026-12-07",
+      "type": "news",
+      "id": "2026-12-07-francja-baltowie-rozejm",
+      "lang": "pl",
+      "title": "Francja i państwa bałtyckie wzywają Rosję do rozejmu",
+      "text": "Szefowie MSZ Francji, Litwy, Łotwy i Estonii zażądali od Moskwy natychmiastowego i bezwarunkowego zawieszenia broni wzdłuż linii frontu oraz zapowiedzieli dalsze wsparcie Kijowa. Paryż ograniczy też o połowę liczbę wiz turystycznych dla Rosjan w 2027 roku.",
+      "src": "https://www.rmf24.pl/fakty/swiat/news-francja-litwa-lotwa-i-estonia-oto-ich-wspolny-komunikat-do-k,nIdn,1029188",
+      "srcName": "RMF24"
+    },
+    {
+      "date": "2026-12-07",
+      "type": "photo",
+      "id": "2026-12-07-wm-07",
+      "title": "Waszyngton, dziewczyna z radiem w pensjonacie",
+      "by": "Esther Bubley, 1943",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/7/78/Esther_Bubley,_A_radio_is_company_for_this_girl_in_her_boardinghouse_room,_Washington,_D.C.,_1943.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Esther_Bubley,_A_radio_is_company_for_this_girl_in_her_boardinghouse_room,_Washington,_D.C.,_1943.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "date": "2026-12-07",
+      "type": "video",
+      "id": "2026-12-07-chemical-brothers-star-guitar",
+      "kind": "Teledysk · klasyka",
+      "title": "The Chemical Brothers – „Star Guitar”",
+      "by": "reż. Michel Gondry",
+      "text": "Widok z okna jadącego pociągu, w którym każdy słup, budynek i wagon za szybą pojawia się dokładnie w rytm konkretnego dźwięku utworu. Klip z 2002 roku to jeden z najczystszych przykładów Gondry’ego zamieniającego muzykę w krajobraz.",
+      "embed": {
+        "p": "yt",
+        "id": "0S43IwBF0uM"
+      },
+      "src": "https://www.youtube.com/watch?v=0S43IwBF0uM",
+      "srcName": "YouTube · The Chemical Brothers"
+    },
+    {
+      "date": "2026-12-07",
+      "type": "article",
+      "id": "2026-12-07-kino-ukrainskie",
+      "lang": "pl",
+      "title": "Kino ukraińskie, które przetrwa każdą katastrofę",
+      "by": "Sonya Vseliubska",
+      "text": "Autorka prowadzi od „Ziemi” Dowżenki i „Cieni zapomnianych przodków” Paradżanowa po „Plemię” Słaboszpyckiego i wojenne dokumenty, pokazując kinematografię, która raz po raz odradza się po upadkach. Przekonuje, że jej historię trzeba wreszcie opisać z nieimperialnej perspektywy.",
+      "src": "https://www.dwutygodnik.com/artykul/12806-poetyka-w-warunkach-niemozliwych.html",
+      "srcName": "Dwutygodnik"
+    },
+    {
+      "date": "2026-12-07",
+      "type": "photo",
+      "id": "2026-12-07-wm-08",
+      "title": "Okolice Vicksburga, autostopowicze przy drodze",
+      "by": "Walker Evans, 1936",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Walker_Evans_Hitchhidkers_Vicksburg_(vicinity)_March_1936.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Walker_Evans_Hitchhidkers_Vicksburg_(vicinity)_March_1936.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "date": "2026-12-07",
+      "type": "news",
+      "id": "2026-12-07-f16-bratobojczy-ogien",
+      "lang": "pl",
+      "title": "F-16 nad Ormuzem zestrzelony przez Amerykanów",
+      "text": "Nowe w sprawie: dowództwo CENTCOM potwierdziło, że myśliwiec został omyłkowo namierzony przez inną amerykańską maszynę, a pilot zdążył się katapultować. Do incydentu doszło podczas odpierania irańskich ataków dronowych i rakietowych w rejonie cieśniny.",
+      "src": "https://www.rmf24.pl/fakty/swiat/news-pentagon-ujawnil-przyczyny-katastrofy-f-16-mysliwiec-zostal-,nIdn,1029208",
+      "srcName": "RMF24"
+    },
+    {
+      "date": "2026-12-07",
+      "type": "photo",
+      "id": "2026-12-07-wm-09",
+      "title": "Morehead, chrzest w rzece",
+      "by": "Marion Post Wolcott, 1940",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/c/cd/BaptismMoreheadMPostWolcottA.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:BaptismMoreheadMPostWolcottA.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "date": "2026-12-07",
+      "type": "news",
+      "id": "2026-12-07-il20-baltyk",
+      "lang": "pl",
+      "title": "Polskie myśliwce przechwyciły rosyjski Ił-20",
+      "text": "Para dyżurnych maszyn z Malborka przechwyciła rosyjski samolot rozpoznawczy około 20 km od Ustki, który następnie zawrócił w stronę Rosji. Polska przestrzeń powietrzna nie została naruszona, ale to już kolejny taki incydent nad Bałtykiem w tym tygodniu.",
+      "src": "https://www.rmf24.pl/fakty/polska/news-polskie-mysliwce-przechwycily-rosyjski-samolot-nad-baltykiem,nIdn,1029175",
+      "srcName": "RMF24"
+    },
+    {
+      "date": "2026-12-07",
+      "type": "article",
+      "id": "2026-12-07-kengo-kuma-kopenhaga",
+      "lang": "en",
+      "title": "Piramidalna łaźnia Kengo Kumy w Kopenhadze",
+      "text": "Na wyspie Papirøen otwarto Kai Water Culture House – centrum wodne z dziesięcioma basenami wewnątrz i na zewnątrz oraz strefami wellness i kultury. Pięć piramidalnych brył wymurowano z 300 tysięcy ręcznie robionych cegieł.",
+      "src": "https://www.dezeen.com/2026/12/05/kengo-kuma-kai-water-culture-house-copenhagen-2/",
+      "srcName": "Dezeen"
+    },
+    {
+      "date": "2026-12-07",
+      "type": "news",
+      "id": "2026-12-07-a4-bez-oplat",
+      "lang": "pl",
+      "title": "A4 Kraków–Katowice bez opłat od 16 marca",
+      "text": "Po wygaśnięciu koncesji Stalexportu samochody osobowe i motocykle pojadą tym odcinkiem za darmo, zapowiedział minister infrastruktury Dariusz Klimczak. Resort planuje też rozbudowę trasy i audyt dotychczasowej umowy koncesyjnej.",
+      "src": "https://radiokrakow.pl/wiadomosci/krakow/za-100-dni-z-krakowa-do-katowic-pojedziemy-a4-bez-oplat/188621",
+      "srcName": "Radio Kraków"
+    },
+    {
+      "date": "2026-12-07",
+      "type": "photo",
+      "id": "2026-12-07-wm-10",
+      "title": "Brawley, rodzina wędrująca szosą 99",
+      "by": "Dorothea Lange, 1939",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/0/08/On_U.S._99._Near_Brawley,_Imperial_County._Homeless_family_of_seven,_walking_the_highway_from_Phoenix,_where_they_picked_cotton.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:On_U.S._99._Near_Brawley,_Imperial_County._Homeless_family_of_seven,_walking_the_highway_from_Phoenix,_where_they_picked_cotton.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "date": "2026-12-07",
+      "type": "article",
+      "id": "2026-12-07-fakemink-stone-island",
+      "lang": "en",
+      "title": "Fakemink, nowa muza mody",
+      "by": "Isobel Van Dyke, James Greig",
+      "text": "Raper, który chodził już w pokazach Gucci i reklamował Supreme, został twarzą kampanii Stone Island z kurtką zmieniającą odcień pod wpływem temperatury. W przeglądzie tygodnia także kolekcja GCDS z Pokémonami i nowe buty Martine Rose dla Nike.",
+      "img": "https://images-prod.dazeddigital.com/1200/0-0-2400-1600/azure/dazed-prod/1460/0/1460932.jpg",
+      "src": "https://www.dazeddigital.com/fashion/article/71470/1/is-fakemink-fashion-new-muse-stone-island",
+      "srcName": "Dazed"
+    },
+    {
+      "date": "2026-12-07",
+      "type": "photo",
+      "id": "2026-12-07-wm-11",
+      "title": "Chicago, czyściciele lokomotyw w parowozowni",
+      "by": "Jack Delano, 1942",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Roundhouse_wipers.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Roundhouse_wipers.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "date": "2026-12-07",
+      "type": "video",
+      "id": "2026-12-07-pharrell-happy",
+      "kind": "Teledysk · nagroda",
+      "title": "Pharrell Williams – „Happy”",
+      "by": "reż. We Are From LA",
+      "text": "Ludzie tańczący na ulicach, parkingach i w sklepach Los Angeles – czterominutowa wersja projektu, który w całości trwał 24 godziny. Klip zdobył nagrodę Grammy za najlepszy teledysk na 57. gali (2015), a wcześniej miał nominacje do MTV VMA 2014, m.in. w kategorii Teledysk roku.",
+      "embed": {
+        "p": "yt",
+        "id": "y6Sxv-sUYtM"
+      },
+      "src": "https://en.wikipedia.org/wiki/Happy_(Pharrell_Williams_song)",
+      "srcName": "Wikipedia"
+    },
     {
       "date": "2026-12-06",
       "type": "video",
@@ -9298,348 +9652,6 @@
       "by": "Gordon Parks, 1943",
       "img": "https://upload.wikimedia.org/wikipedia/commons/0/0f/New_York,_New_York._A_follower_of_the_late_Marcus_Garvey_who_started_the_%22Back_to_Africa%22_movement_8d28528v.jpg",
       "src": "https://commons.wikimedia.org/wiki/File:New_York,_New_York._A_follower_of_the_late_Marcus_Garvey_who_started_the_%22Back_to_Africa%22_movement_8d28528v.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-06",
-      "type": "video",
-      "id": "2026-11-06-chloe-qisha-he-likes-boys",
-      "kind": "Teledysk",
-      "title": "Chloe Qisha – „He Likes Boys”",
-      "by": "reż. Bedroom (FRIEND)",
-      "text": "Powolny, zmysłowy taniec w pustym studiu nagle przechodzi w gorączkową noc w klubie. Szybki montaż i nasycone kolory robią z tego mały wybuch energii.",
-      "embed": {
-        "p": "yt",
-        "id": "RsyyuwIL3j4"
-      },
-      "img": "https://admin.promonews.tv/sites/default/files/styles/bmvd_list/public/webform/Timeline%201_01_02_30_21.jpg?itok=xQOV-w_O",
-      "src": "https://www.promonews.tv/videos/2026/11/02/chloe-qisha-he-likes-boys-bedroom/96830",
-      "srcName": "Promonews"
-    },
-    {
-      "date": "2026-11-06",
-      "type": "news",
-      "id": "2026-11-06-trump-dmitriew",
-      "lang": "pl",
-      "title": "Trump po rozmowie z wysłannikiem Putina: porozumienie blisko",
-      "text": "Donald Trump przyjął w Białym Domu Kiriłła Dmitriewa i stwierdził, że ugoda między Rosją a Ukrainą jest bardzo bliska, choć nie zdradził szczegółów. Dzień wcześniej Melania Trump gościła przedstawicieli obu krajów, by podtrzymać rozejm, który pozwolił ewakuować blisko 800 cywilów z Oleszek.",
-      "src": "https://www.aljazeera.com/news/2026/11/6/trump-met-russian-envoy-after-he-appeared-with-melania-trump-and-ukrainians",
-      "srcName": "Al Jazeera"
-    },
-    {
-      "date": "2026-11-06",
-      "type": "photo",
-      "id": "2026-11-06-wm-01",
-      "title": "Uliczni muzykanci, Paryż",
-      "by": "Eugène Atget, 1898–99",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/4/41/Eug%C3%A8ne_Atget,_Street_Musicians,_1898%E2%80%9399.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Eug%C3%A8ne_Atget,_Street_Musicians,_1898%E2%80%9399.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-06",
-      "type": "article",
-      "id": "2026-11-06-curt-bloch-onderwater",
-      "lang": "en",
-      "title": "The Underground Cabaret of Curt Bloch",
-      "text": "Ukrywając się na strychu w okupowanej Holandii, Curt Bloch zrobił ręcznie 96 numerów satyrycznego pisma przeciw nazistom. Cały zbiór kolaży i wierszy można dziś przeczytać online.",
-      "src": "https://www.openculture.com/2026/11/the-man-who-risked-his-life-mocking-the-nazis-read-96-issues-of-his-underground-magazine.html",
-      "srcName": "Open Culture"
-    },
-    {
-      "date": "2026-11-06",
-      "type": "photo",
-      "id": "2026-11-06-wm-02",
-      "title": "Wiejski sklep przy gruntowej drodze, Karolina Północna",
-      "by": "Dorothea Lange, 1939",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/0/03/Dorothea_Lange,_Country_store_on_dirt_road,_Gordonton,_North_Carolina,_1939.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Dorothea_Lange,_Country_store_on_dirt_road,_Gordonton,_North_Carolina,_1939.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-06",
-      "type": "news",
-      "id": "2026-11-06-abw-szpiedzy-rosja",
-      "lang": "pl",
-      "title": "ABW rozbiła siatkę dostarczającą Rosji materiały wojskowe",
-      "text": "Zatrzymano sześć osób, w tym obywatelkę Rosji; czworo trafiło do aresztu z zarzutem szpiegostwa. Grupa miała przemycać do Rosji duże ilości materiałów do produkcji amunicji i uzbrojenia.",
-      "src": "https://tvn24.pl/olsztyn/zatrzymano-szesc-osob-podejrzanych-o-udzial-w-grupie-przestepczej-dzialajacej-przeciwko-polsce-st9323408",
-      "srcName": "TVN24"
-    },
-    {
-      "date": "2026-11-06",
-      "type": "photo",
-      "id": "2026-11-06-wm-03",
-      "title": "Automat na Ósmej Alei, Manhattan",
-      "by": "Berenice Abbott, 1936",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/3/36/Automat,_977_Eighth_Avenue,_Manhattan_(NYPL_b13668355-482752).jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Automat,_977_Eighth_Avenue,_Manhattan_(NYPL_b13668355-482752).jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-06",
-      "type": "video",
-      "id": "2026-11-06-jamiroquai-virtual-insanity",
-      "kind": "Teledysk · klasyka",
-      "title": "Jamiroquai – „Virtual Insanity”",
-      "by": "reż. Jonathan Glazer (Academy Films)",
-      "text": "Jay Kay tańczy w pokoju, w którym podłoga zdaje się płynąć – w rzeczywistości to ściany na kółkach przesuwała ekipa, bez żadnego CGI. Klip z 1996 roku zdobył cztery statuetki MTV VMA, w tym Video of the Year.",
-      "embed": {
-        "p": "yt",
-        "id": "4JkIs37a2JE"
-      },
-      "src": "https://en.wikipedia.org/wiki/Virtual_Insanity",
-      "srcName": "Wikipedia"
-    },
-    {
-      "date": "2026-11-06",
-      "type": "news",
-      "id": "2026-11-06-hegseth-impeachment",
-      "lang": "pl",
-      "title": "Hegseth nie ustępuje, Massie zapowiada impeachment",
-      "text": "Szef Pentagonu publicznie broni wojny z Iranem mimo porażki Republikanów w wyborach, a republikanin Thomas Massie chce złożyć projekt jego impeachmentu. Z Departamentu Sprawiedliwości odeszła Harmeet Dhillon.",
-      "src": "https://www.abc.net.au/news/2026-11-06/us-midterm-elections-2026-live-updates/107351586",
-      "srcName": "ABC News (Australia)"
-    },
-    {
-      "date": "2026-11-06",
-      "type": "article",
-      "id": "2026-11-06-esther-elia",
-      "lang": "en",
-      "title": "Esther Elia's Diasporic Deities",
-      "text": "Artystka asyryjsko-irlandzkiego pochodzenia łączy obrazy inspirowane dywanami, mozaiki i rzeźby z kafli, opowiadając o domu jako miejscu przechowywania kultury. Jej figury z łatwo dostępnych materiałów mają wędrować razem z diasporą.",
-      "src": "https://www.thisiscolossal.com/2026/11/esther-elia-assyrian-culture-tile-sculptures-paintings/",
-      "srcName": "Colossal"
-    },
-    {
-      "date": "2026-11-06",
-      "type": "photo",
-      "id": "2026-11-06-wm-04",
-      "title": "Gazeciarz śpiący na schodach, Jersey City",
-      "by": "Lewis Hine, 1912",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/7/72/Newsboy_asleep_on_stairs_with_papers,_Jersey_City,_New_Jersey_MET_DT221415.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Newsboy_asleep_on_stairs_with_papers,_Jersey_City,_New_Jersey_MET_DT221415.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-06",
-      "type": "news",
-      "id": "2026-11-06-psl-reset-konstytucyjny",
-      "lang": "pl",
-      "title": "PSL proponuje „reset konstytucyjny” Trybunału",
-      "text": "Według projektu Kosiniaka-Kamysza Zgromadzenie Narodowe mogłoby stwierdzić trwałą niezdolność TK do działania i wybrać cały nowy, 15-osobowy skład. Lider PSL zabiega o poparcie Konfederacji, a premier zapewnia, że wiedział o jego rozmowie z Mentzenem i ją zaakceptował.",
-      "src": "https://www.polsatnews.pl/wiadomosc/2026-11-05/kosiniak-kamysz-spotkal-sie-z-mentzenem-stanowcza-reakcja-tuska/",
-      "srcName": "Polsat News"
-    },
-    {
-      "date": "2026-11-06",
-      "type": "photo",
-      "id": "2026-11-06-wm-05",
-      "title": "Sprzedawca warzyw, Chinatown w San Francisco",
-      "by": "Arnold Genthe, ok. 1900",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/0/0c/The_vegetable_peddler,_Chinatown,_San_Francisco_LOC_agc.7a09129.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:The_vegetable_peddler,_Chinatown,_San_Francisco_LOC_agc.7a09129.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-06",
-      "type": "article",
-      "id": "2026-11-06-scorsese-39-filmow",
-      "lang": "en",
-      "title": "Scorsese's 39 Essential Foreign Films",
-      "text": "Lista filmów spoza USA, którą Martin Scorsese przygotował dla młodego filmowca: od neorealizmu po Fassbindera i Kurosawę. Ciekawe są też nieobecności, jak Bergman czy Fellini.",
-      "src": "https://www.openculture.com/2026/11/martin-scorsese-creates-a-list-of-39-essential-foreign-films-for-a-young-filmmaker.html",
-      "srcName": "Open Culture"
-    },
-    {
-      "date": "2026-11-06",
-      "type": "news",
-      "id": "2026-11-06-francja-protesty",
-      "lang": "pl",
-      "title": "Fala protestów we Francji, Wieża Eiffla zamknięta",
-      "text": "Setki tysięcy ludzi demonstrowały przeciw cięciom w budżecie na 2027 rok i za podwyżkami płac, a strajki objęły szkoły i kolej. W Paryżu doszło do starć z policją, która użyła gazu łzawiącego.",
-      "src": "https://tvn24.pl/swiat/protesty-we-francji-zamknieto-dla-odwiedzajacych-wieze-eiffla-st9324718",
-      "srcName": "TVN24"
-    },
-    {
-      "date": "2026-11-06",
-      "type": "video",
-      "id": "2026-11-06-massive-attack-voodoo",
-      "kind": "Teledysk · nagroda",
-      "title": "Massive Attack & Young Fathers – „Voodoo In My Blood”",
-      "by": "reż. Ringan Ledwidge (Rattling Stick)",
-      "text": "Ringan Ledwidge obsadził Rosamund Pike w niepokojącym, surrealistycznym klipie pełnym efektów od Electric Theatre Collective. W 2016 roku klip zdobył Srebrnego Lwa w Cannes (Entertainment Lions for Music) i był najczęściej nominowanym teledyskiem UK Music Video Awards.",
-      "embed": {
-        "p": "yt",
-        "id": "ElvLZMsYXlo"
-      },
-      "src": "https://lovethework.com/work-awards/entries/voodoo-in-my-blood-82823",
-      "srcName": "Cannes Lions"
-    },
-    {
-      "date": "2026-11-06",
-      "type": "photo",
-      "id": "2026-11-06-wm-06",
-      "title": "Rue des Marmousets przed przebudową Paryża",
-      "by": "Charles Marville, ok. 1853–70",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Charles_Marville,_Rue_des_Marmousets_de_la_rue_St._Landry,_ca._1853%E2%80%9370.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Charles_Marville,_Rue_des_Marmousets_de_la_rue_St._Landry,_ca._1853%E2%80%9370.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-06",
-      "type": "news",
-      "id": "2026-11-06-tusk-czeka-na-sms",
-      "lang": "pl",
-      "title": "Tusk czeka na zaproszenie od prezydenta",
-      "text": "Premier liczy na rozmowę w cztery oczy z Karolem Nawrockim jeszcze w tym tygodniu, by rozładować kryzys wokół TK. Kancelaria prezydenta poda szczegóły po jego powrocie ze szczytu Grupy Wyszehradzkiej na Słowacji.",
-      "src": "https://www.rp.pl/polityka/art45454001-spotkanie-nawrocki-tusk-ws-trybunalu-konstytucyjnego-premier-czekam-na-sms-od-prezydenta",
-      "srcName": "Rzeczpospolita"
-    },
-    {
-      "date": "2026-11-06",
-      "type": "article",
-      "id": "2026-11-06-accidental-collage",
-      "lang": "en",
-      "title": "Accidental Collage",
-      "text": "Publikacja o przypadkowych kolażach, które tworzą zdarte plakaty, resztki reklam i drobne druki ulotne. Dobra lekcja patrzenia na miasto jak na warstwową grafikę.",
-      "src": "https://www.itsnicethat.com/articles/dr-me-waiting-room-press-accidental-collage-advertising-publication-project-051126",
-      "srcName": "It's Nice That"
-    },
-    {
-      "date": "2026-11-06",
-      "type": "photo",
-      "id": "2026-11-06-wm-07",
-      "title": "Widok z okna galerii An American Place, Nowy Jork",
-      "by": "Alfred Stieglitz, 1931",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/From_My_Window_at_An_American_Place,_North_MET_DP223963.jpg/1280px-From_My_Window_at_An_American_Place,_North_MET_DP223963.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:From_My_Window_at_An_American_Place,_North_MET_DP223963.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-06",
-      "type": "news",
-      "id": "2026-11-06-hormuz-tankowiec",
-      "lang": "pl",
-      "title": "Kolejny tankowiec trafiony w Zatoce Perskiej",
-      "text": "Brytyjskie UKMTO poinformowało o statku trafionym dwoma pociskami na północ od Kataru, a Strażnicy Rewolucji meldują o tankowcach na minach. Katarscy mediatorzy czekają na odpowiedź USA i Iranu na nowy plan pokojowy.",
-      "src": "https://www.cbsnews.com/live-updates/iran-war-us-trump-midterms-strait-of-hormuz/",
-      "srcName": "CBS News"
-    },
-    {
-      "date": "2026-11-06",
-      "type": "photo",
-      "id": "2026-11-06-wm-08",
-      "title": "Bezdomne dzieci śpiące na ulicy, Nowy Jork",
-      "by": "Jacob Riis, ok. 1890",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/9/98/Sleeping,_homeless_children_-_Jacob_Riis.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Sleeping,_homeless_children_-_Jacob_Riis.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-06",
-      "type": "article",
-      "id": "2026-11-06-collins-obijiaku",
-      "lang": "en",
-      "title": "Collins Obijiaku's Tender Portraits",
-      "text": "Nigeryjski malarz portretuje ludzi ze swojej społeczności na płaskich, plamistych tłach, a bohaterowie patrzą prosto na widza. Część obrazów odwołuje się do renesansu i wspomnień z dzieciństwa w Kadunie.",
-      "src": "https://www.thisiscolossal.com/2026/11/collins-obijiaku-portraits-oil-paintings/",
-      "srcName": "Colossal"
-    },
-    {
-      "date": "2026-11-06",
-      "type": "video",
-      "id": "2026-11-06-chanel-no5-the-film",
-      "kind": "Film modowy",
-      "title": "CHANEL N°5 – „The Film” z Nicole Kidman",
-      "by": "reż. Baz Luhrmann",
-      "text": "Gwiazda ucieka przed fleszami i wskakuje do taksówki obcego mężczyzny – romans w duchu „Rzymskich wakacji”, z kostiumami Karla Lagerfelda. Kosztująca 33 mln dolarów reklama z 2004 roku to jeden z najsłynniejszych przykładów reklamy udającej kino.",
-      "embed": {
-        "p": "yt",
-        "id": "0hcaaKhGL00"
-      },
-      "dur": 180,
-      "src": "https://en.wikipedia.org/wiki/No._5_the_Film",
-      "srcName": "Wikipedia"
-    },
-    {
-      "date": "2026-11-06",
-      "type": "news",
-      "id": "2026-11-06-sondaz-opinia24",
-      "lang": "pl",
-      "title": "Sondaż Opinia24: KO traci, PiS zyskuje",
-      "text": "Koalicja Obywatelska prowadzi z wynikiem 31,8 proc., ale PiS urósł o niemal 3 punkty do 20,1 proc. Pod progiem znalazły się m.in. PSL, Polska 2050 i Rozwój Plus Morawieckiego.",
-      "src": "https://tvn24.pl/polska/najnowszy-sondaz-partyjny-prowadzi-ko-rosnie-poparcie-dla-pis-st9324761",
-      "srcName": "TVN24"
-    },
-    {
-      "date": "2026-11-06",
-      "type": "photo",
-      "id": "2026-11-06-wm-09",
-      "title": "Robotnik od plakatów, Londyn",
-      "by": "John Thomson, 1877",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/f/fd/The_Wall_Worker,_1877,_by_John_Thomson_and_Adolphe_Smith.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:The_Wall_Worker,_1877,_by_John_Thomson_and_Adolphe_Smith.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-06",
-      "type": "article",
-      "id": "2026-11-06-scheeren-galeria-korea",
-      "lang": "en",
-      "title": "Ole Scheeren's Winding Concrete Gallery",
-      "text": "Pracownia Ole Scheerena zaprojektowała w Korei Południowej galerię w formie krętej betonowej wstęgi, w której przestrzenie płynnie przechodzą jedna w drugą bez typowych progów.",
-      "src": "https://www.dezeen.com/2026/10/29/buro-ole-scheeren-suseong-continuum-gallery-south-korea/",
-      "srcName": "Dezeen"
-    },
-    {
-      "date": "2026-11-06",
-      "type": "photo",
-      "id": "2026-11-06-wm-10",
-      "title": "Szałasy bezrobotnych przy West Houston Street",
-      "by": "Berenice Abbott, 1935",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/5/59/Huts_and_unemployed,_West_Houston_and_Mercer_St.,_Manhattan_(NYPL_b13668355-482853).jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Huts_and_unemployed,_West_Houston_and_Mercer_St.,_Manhattan_(NYPL_b13668355-482853).jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-06",
-      "type": "news",
-      "id": "2026-11-06-ceny-paliw-spadek",
-      "lang": "pl",
-      "title": "Maksymalne ceny paliw w dół",
-      "text": "W piątek limit dla benzyny 95 spadł do 6,20 zł, a dla oleju napędowego do 7,91 zł za litr. Ceny są utrzymywane programem obniżonego VAT i akcyzy, który ma działać do końca roku.",
-      "src": "https://tvn24.pl/biznes/pieniadze/ceny-paliw-na-stacjach-6-listopada-2026-ile-kierowcy-zaplaca-za-pb95-pb98-oraz-on-st9323542",
-      "srcName": "TVN24"
-    },
-    {
-      "date": "2026-11-06",
-      "type": "photo",
-      "id": "2026-11-06-wm-11",
-      "title": "Witryna z gorsetami, Boulevard de Strasbourg",
-      "by": "Eugène Atget, 1912",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Eug%C3%A8ne_Atget,_Boulevard_de_Strasbourg_-_Getty_Museum.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Eug%C3%A8ne_Atget,_Boulevard_de_Strasbourg_-_Getty_Museum.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-06",
-      "type": "article",
-      "id": "2026-11-06-from-form-museumnacht",
-      "lang": "en",
-      "title": "Amsterdam Museum Night by From Form",
-      "text": "Kampania amsterdamskiej Nocy Muzeów czerpie z surrealizmu i XVII-wiecznych dioram, zamieniając dzieła w dziwne, teatralne sceny.",
-      "src": "https://www.itsnicethat.com/articles/from-form-amsterdam-museum-night-graphic-design-project-051126",
-      "srcName": "It's Nice That"
-    },
-    {
-      "date": "2026-11-06",
-      "type": "photo",
-      "id": "2026-11-06-wm-12",
-      "title": "Bezdomna rodzina wędrująca szosą US 99",
-      "by": "Dorothea Lange, 1939",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Homeless_family_of_seven,_walking_the_highway_from_Phoenix,_Arizona,_8b33132a.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Homeless_family_of_seven,_walking_the_highway_from_Phoenix,_Arizona,_8b33132a.jpg",
       "srcName": "Wikimedia Commons"
     }
   ]
