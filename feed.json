@@ -1,6 +1,376 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "items": [
+    {
+      "date": "2026-12-08",
+      "type": "video",
+      "id": "2026-12-08-slayyyter-nekromantik",
+      "kind": "Teledysk",
+      "title": "Slayyyter – „nekromantik!”",
+      "by": "reż. Slayyyter",
+      "text": "Slayyyter sama wyreżyserowała klip nakręcony na taśmie 16 mm w paryskim kabarecie La Nouvelle Eve. Pióra rewiowych tancerek, kurtyny i zamaskowane twarze tworzą duszny, kampowy spektakl.",
+      "embed": {
+        "p": "yt",
+        "id": "HChwSYA4NKo"
+      },
+      "dur": 209,
+      "img": "https://i.ytimg.com/vi/HChwSYA4NKo/maxresdefault.jpg",
+      "src": "https://socialitelife.com/weekly-music-video-roundup-december-4-2026/",
+      "srcName": "Socialite Life"
+    },
+    {
+      "date": "2026-12-08",
+      "type": "news",
+      "id": "2026-12-08-tusk-xi-pekin",
+      "lang": "pl",
+      "title": "Tusk spotyka się dziś z Xi Jinpingiem",
+      "text": "We wtorek premier rozmawia w Pekinie z przywódcą Chin i premierem Li Qiangiem; mają zostać podpisane umowy dwustronne. Głównym tematem jest handel – deficyt Polski w wymianie z Chinami sięgnął w 2025 roku niemal 55 mld euro.",
+      "src": "https://www.rmf24.pl/fakty/swiat/news-bukiet-wreczony-przez-dziewczynke-tak-donald-tusk-byl-witany,nIdn,1029279",
+      "srcName": "RMF24"
+    },
+    {
+      "date": "2026-12-08",
+      "type": "photo",
+      "id": "2026-12-08-wm-01",
+      "title": "Nowy Jork, niewidoma kobieta na ulicy",
+      "by": "Paul Strand, 1916",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/4/46/Blind_Woman.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Blind_Woman.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "date": "2026-12-08",
+      "type": "article",
+      "id": "2026-12-08-salcedo-dom-z-wlosow",
+      "lang": "en",
+      "title": "Dom utkany z ludzkich włosów",
+      "by": "Kate Mothes",
+      "text": "Doris Salcedo pokazuje w nowojorskim White Cube naturalnej wielkości zarys domu, który przez trzy lata splatała z ludzkich włosów i stalowego drutu. Prześwitująca, pozbawiona szkieletu konstrukcja mówi o utracie domu przez wysiedlenie, eksmisję i wojenne zniszczenia.",
+      "img": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/salcedo-4.jpg",
+      "src": "https://www.thisiscolossal.com/2026/12/doris-salcedo-hair-wire-house-installation/",
+      "srcName": "Colossal"
+    },
+    {
+      "date": "2026-12-08",
+      "type": "photo",
+      "id": "2026-12-08-wm-02",
+      "title": "Berlin, chłopcy ćwiczący stanie na rękach",
+      "by": "Heinrich Zille, ok. 1900",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/4/41/Zille,_Heinrich_-_Kinder_und_Kinderspielpl%C3%A4tze,_acht_Jungen_%C3%BCben_Handstand_(Zeno_Fotografie).jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Zille,_Heinrich_-_Kinder_und_Kinderspielpl%C3%A4tze,_acht_Jungen_%C3%BCben_Handstand_(Zeno_Fotografie).jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "date": "2026-12-08",
+      "type": "news",
+      "id": "2026-12-08-trump-shutdown-wojska",
+      "lang": "pl",
+      "title": "Trump grozi wycofaniem wojsk z Europy, jeśli dojdzie do shutdownu",
+      "text": "Prezydent USA napisał, że jeśli Demokraci doprowadzą do paraliżu rządu, Ameryka będzie musiała ściągnąć żołnierzy z Europy, Azji i Afryki oraz wstrzymać pomoc, także dla Ukrainy. Finansowanie administracji wygasa w sobotę 12 grudnia rano.",
+      "src": "https://tvn24.pl/biznes/ze-swiata/donald-trump-grozi-wycofaniem-sil-z-europy-i-calego-swiata-st9376863",
+      "srcName": "TVN24"
+    },
+    {
+      "date": "2026-12-08",
+      "type": "photo",
+      "id": "2026-12-08-wm-03",
+      "title": "Manhattan, budka z hot dogami przy West Street",
+      "by": "Berenice Abbott, 1936",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Hot_Dog_Stand,_West_St._and_North_Moore,_Manhattan_(NYPL_b13668355-1219152).jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Hot_Dog_Stand,_West_St._and_North_Moore,_Manhattan_(NYPL_b13668355-1219152).jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "date": "2026-12-08",
+      "type": "article",
+      "id": "2026-12-08-plaga-czytania",
+      "lang": "en",
+      "title": "Kiedy Europa bała się powieści",
+      "by": "Colin Marshall",
+      "text": "W XVIII wieku czytanie romansów uchodziło za groźny nałóg: Francja próbowała zakazać wydawania nowych powieści, a „Cierpienia młodego Wertera” wywołały prawdziwą modę i panikę. Autor widzi w tym zapowiedź późniejszych lęków przed telewizją i serialowymi maratonami.",
+      "img": "https://cdn8.openculture.com/2026/12/06122016/Screenshot-2026-12-06-at-12.31.36-PM-1024x657.png",
+      "src": "https://www.openculture.com/2026/12/when-a-reading-plague-swept-across-18th-century-europe.html",
+      "srcName": "Open Culture"
+    },
+    {
+      "date": "2026-12-08",
+      "type": "video",
+      "id": "2026-12-08-chanel-n5-the-one-that-i-want",
+      "kind": "Film modowy",
+      "title": "CHANEL – „N°5, the Film” z Gisele Bündchen",
+      "by": "reż. Baz Luhrmann",
+      "text": "Baz Luhrmann obsadził Gisele Bündchen jako surferkę, która rzuca sesję zdjęciową w Nowym Jorku dla fal w Fidżi i ukochanego (Michiel Huisman). To krótki, kinowy melodramat w stylu reżysera „Moulin Rouge!”, z coverem „You're the One That I Want” w wykonaniu Lo-Fanga.",
+      "embed": {
+        "p": "yt",
+        "id": "8asRWe5XNw8"
+      },
+      "dur": 196,
+      "img": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2014%2F10%2Fgisele-bundchen-surfs-in-new-chanel-no-5-film-directed-by-baz-luhrmann-0.jpg?cbr=1&q=90&w=1200&h=630&fit=crop",
+      "src": "https://hypebeast.com/2014/10/gisele-bundchen-surfs-in-new-chanel-no-5-film-directed-by-baz-luhrmann",
+      "srcName": "Hypebeast"
+    },
+    {
+      "date": "2026-12-08",
+      "type": "news",
+      "id": "2026-12-08-kierwinski-darczyncy",
+      "lang": "pl",
+      "title": "Kierwiński o darczyńcach swojej kampanii",
+      "text": "„Czarno na białym” ustaliło, że ponad dwie trzecie z ok. 724 tys. zł zebranych na kampanię szefa MSWiA w 2023 roku wpłaciło 113 osób powiązanych z firmami i instytucjami bliskimi jego partii. Minister twierdzi, że nie ma nic do ukrycia, a system finansowania jest legalny i jawny.",
+      "src": "https://tvn24.pl/polska/marcin-kierwinski-o-ustaleniach-czarno-na-bialym-nie-mam-tutaj-nic-do-ukrycia-st9375938",
+      "srcName": "TVN24"
+    },
+    {
+      "date": "2026-12-08",
+      "type": "photo",
+      "id": "2026-12-08-wm-04",
+      "title": "Paryż, rue des Marmousets na wyspie Cité",
+      "by": "Charles Marville, ok. 1853–70",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Charles_Marville,_Rue_des_Marmousets,_ca._1853%E2%80%9370.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Charles_Marville,_Rue_des_Marmousets,_ca._1853%E2%80%9370.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "date": "2026-12-08",
+      "type": "article",
+      "id": "2026-12-08-deniz-sabuncu",
+      "lang": "en",
+      "title": "Stambuł z lampą błyskową",
+      "by": "Paul Moore",
+      "text": "Turecki fotograf Deniz Sabuncu łapie uliczne sceny Stambułu z ostrym fleszem, przez co codzienność wygląda u niego lekko surrealistycznie. Kobieta celująca z broni okazuje się np. grać w nadmorskiej strzelnicy do balonów.",
+      "img": "https://m.itsnicethat.com/original_images/deniz-subuncu-photography-itsnicethat-4.jpg?class=w1440",
+      "src": "https://www.itsnicethat.com/articles/deniz-sabuncu-photography-discover-071226",
+      "srcName": "It's Nice That"
+    },
+    {
+      "date": "2026-12-08",
+      "type": "photo",
+      "id": "2026-12-08-wm-05",
+      "title": "Nowy Jork, nocleg w przepełnionej kamienicy przy Bayard Street",
+      "by": "Jacob Riis, ok. 1889",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Jacob_Riis,_Lodgers_in_a_Crowded_Bayard_Street_Tenement.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Jacob_Riis,_Lodgers_in_a_Crowded_Bayard_Street_Tenement.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "date": "2026-12-08",
+      "type": "news",
+      "id": "2026-12-08-nvidia-raport",
+      "lang": "pl",
+      "title": "Nvidia opóźnia raport, akcje mocno w dół",
+      "text": "Gigant chipowy przesunął publikację raportu kwartalnego i przyznał się do istotnych słabości kontroli wewnętrznej, a jego kurs spadł w poniedziałek o ok. 7 proc. Wewnętrzne śledztwo objęło też możliwe naruszenia amerykańskich zasad eksportu.",
+      "src": "https://www.parkiet.com/gospodarka-swiatowa/art45601031-akcje-nvidii-mocno-traca-inwestorzy-obawiaja-sie-o-przyszlosc-giganta",
+      "srcName": "Parkiet"
+    },
+    {
+      "date": "2026-12-08",
+      "type": "photo",
+      "id": "2026-12-08-wm-06",
+      "title": "Newark (Ohio), dwie czytające dziewczyny",
+      "by": "Clarence H. White, 1897",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/5/59/The_readers_(Letitia_Felix_and_Ada_Follett),_Newark,_Ohio_-_Clarence_H._White._LCCN2003653996.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:The_readers_(Letitia_Felix_and_Ada_Follett),_Newark,_Ohio_-_Clarence_H._White._LCCN2003653996.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "date": "2026-12-08",
+      "type": "article",
+      "id": "2026-12-08-nie-mam-czasu-na-nude",
+      "lang": "pl",
+      "title": "Ile kosztuje polski dokument",
+      "by": "Błażej Hrapkowicz",
+      "text": "Producentka Daria Maślona opowiada, jak przez lata składa się budżety filmów dokumentalnych, gdy telewizje odwracają się od autorskich projektów. Mówi też o etycznych granicach pracy z bohaterami i o kończonym filmie o Andrzeju Wajdzie.",
+      "src": "https://www.dwutygodnik.com/artykul/12803-nie-mam-czasu-na-nude.html",
+      "srcName": "Dwutygodnik"
+    },
+    {
+      "date": "2026-12-08",
+      "type": "video",
+      "id": "2026-12-08-godley-creme-cry",
+      "kind": "Teledysk · klasyka",
+      "title": "Godley & Creme – „Cry”",
+      "by": "reż. Godley & Creme (Kevin Godley i Lol Creme)",
+      "text": "Na pożegnanie zmarłego właśnie Kevina Godleya – jego najsłynniejszy klip z 1985 roku, w którym kolejne twarze płynnie przechodzą jedna w drugą dzięki analogowym przenikaniom. Ten efekt wyprzedził o lata cyfrowy morphing znany z „Black or White” Michaela Jacksona.",
+      "embed": {
+        "p": "yt",
+        "id": "6a_PRcVYX7g"
+      },
+      "dur": 241,
+      "img": "https://admin.promonews.tv/sites/default/files/styles/bmvd_list/public/Kevin%20Godley10.png?itok=8PgGW9AB",
+      "src": "https://www.promonews.tv/news/2026/12/07/kevin-godley-giant-british-music-videos-dies-81/97192",
+      "srcName": "Promonews"
+    },
+    {
+      "date": "2026-12-08",
+      "type": "news",
+      "id": "2026-12-08-nawrocki-kukula",
+      "lang": "pl",
+      "title": "Nawrocki rozmawiał z szefem MON i gen. Kukułą",
+      "text": "W Pałacu Prezydenckim omawiano obronę przestrzeni powietrznej, obecność wojsk USA w Polsce i strategię bezpieczeństwa narodowego. Spotkanie odbyło się po liście do NATO z prośbą o wzmocnienie wschodniej flanki.",
+      "src": "https://tvn24.pl/polska/spotkanie-karola-nawrockiego-z-wladyslawem-kosiniakiem-kamyszem-i-generalem-wladyslawem-kukula-st9375416",
+      "srcName": "TVN24"
+    },
+    {
+      "date": "2026-12-08",
+      "type": "photo",
+      "id": "2026-12-08-wm-07",
+      "title": "Londyn, drobni handlarze na Clapham Common",
+      "by": "John Thomson, 1877",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/7/73/Clapham_Common_Industries_(5844816649).jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Clapham_Common_Industries_(5844816649).jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "date": "2026-12-08",
+      "type": "article",
+      "id": "2026-12-08-ian-beck-swiatlo",
+      "lang": "en",
+      "title": "Światło na przedmieściach Londynu",
+      "by": "Grace Ebert",
+      "text": "Ian Beck przez dekady ilustrował książki dla dzieci, a po siedemdziesiątce zaczął malować domy, żywopłoty i ulice swojej okolicy nad Tamizą. Jego obrazy to cierpliwe studia zmieniającego się z porami roku światła.",
+      "img": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/beck-9.jpeg",
+      "src": "https://www.thisiscolossal.com/2026/12/ian-beck-paintings/",
+      "srcName": "Colossal"
+    },
+    {
+      "date": "2026-12-08",
+      "type": "photo",
+      "id": "2026-12-08-wm-08",
+      "title": "Paryż, rue de la Montagne-Sainte-Geneviève",
+      "by": "Eugène Atget, 1924",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Eug%C3%A8ne_Atget,_Rue_de_la_Montagne-Sainte-Genevi%C3%A8ve,_1924.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Eug%C3%A8ne_Atget,_Rue_de_la_Montagne-Sainte-Genevi%C3%A8ve,_1924.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "date": "2026-12-08",
+      "type": "news",
+      "id": "2026-12-08-schumer-odchodzi",
+      "lang": "pl",
+      "title": "Chuck Schumer nie wystartuje w 2028 roku",
+      "text": "76-letni lider Demokratów w Senacie USA ogłosił, że po pół wieku w polityce nie będzie ubiegał się o kolejną kadencję. Otwiera to walkę o przywództwo partii w Senacie i o mandat z Nowego Jorku.",
+      "src": "https://www.cbsnews.com/news/chuck-schumer-retiring-2028-senate-democrats/",
+      "srcName": "CBS News"
+    },
+    {
+      "date": "2026-12-08",
+      "type": "photo",
+      "id": "2026-12-08-wm-09",
+      "title": "Hampton (Wirginia), drukarze przy pracy w szkolnej drukarni",
+      "by": "Frances Benjamin Johnston, 1899",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/3/39/Pressmen_at_work_in_printing_shop,_Hampton_Institute,_Hampton,_Virginia_LCCN94502418.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Pressmen_at_work_in_printing_shop,_Hampton_Institute,_Hampton,_Virginia_LCCN94502418.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "date": "2026-12-08",
+      "type": "article",
+      "id": "2026-12-08-beverly-buchanan",
+      "lang": "en",
+      "title": "Beverly Buchanan i kwitnące ruiny",
+      "by": "Aruna D'Souza",
+      "text": "Recenzja wystawy w Andrew Edlin Gallery przypomina twórczość Beverly Buchanan, która wciąż bywa rozproszona i zbyt wąsko szufladkowana. Autorka zauważa, że Nowy Jork nadal nie doczekał się pełnej retrospektywy artystki.",
+      "img": "https://storage.ghost.io/c/51/f8/51f871d8-b6be-4a73-b958-0ca4fff0110a/content/images/size/w1200/2026/12/Buchanan-Installation-3.jpg",
+      "src": "https://hyperallergic.com/beverly-buchanan-made-ruins-bloom/",
+      "srcName": "Hyperallergic"
+    },
+    {
+      "date": "2026-12-08",
+      "type": "video",
+      "id": "2026-12-08-outkast-hey-ya",
+      "kind": "Teledysk · nagroda",
+      "title": "Outkast – „Hey Ya!”",
+      "by": "reż. Bryan Barber",
+      "text": "André 3000 gra wszystkich członków zespołu w zabawnym nawiązaniu do słynnego występu Beatlesów w programie Eda Sullivana. Klip zdobył w 2004 roku nagrodę MTV VMA za teledysk roku (oraz trzy inne statuetki) i był nominowany za najlepszą reżyserię.",
+      "embed": {
+        "p": "yt",
+        "id": "PWgvGjAhvIw"
+      },
+      "dur": 304,
+      "img": "https://i.ytimg.com/vi/PWgvGjAhvIw/maxresdefault.jpg",
+      "src": "https://en.wikipedia.org/wiki/2004_MTV_Video_Music_Awards",
+      "srcName": "Wikipedia"
+    },
+    {
+      "date": "2026-12-08",
+      "type": "news",
+      "id": "2026-12-08-ukraina-katalog-celow",
+      "lang": "pl",
+      "title": "Ukraina ma listę ponad 600 celów w Rosji",
+      "text": "Naczelny dowódca gen. Mychajło Drapaty poinformował, że armia przygotowała katalog obiektów do uderzeń dalekiego zasięgu, w tym 123 o kluczowym znaczeniu. Według niego sytuacja na froncie się stabilizuje, a w tym roku odzyskano ponad 1200 km kw.",
+      "src": "https://www.rmf24.pl/fakty/swiat/news-kijow-stworzyl-specjalny-katalog-celow-w-rosji-setki-obiekto,nIdn,1029228",
+      "srcName": "RMF24"
+    },
+    {
+      "date": "2026-12-08",
+      "type": "photo",
+      "id": "2026-12-08-wm-10",
+      "title": "Hrabstwo San Augustine (Teksas), dzieci przed wiejską szkołą",
+      "by": "Russell Lee, 1939",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/0/06/Rural_school_children,_San_Augustine_County,_Texas_(LOC_fsac.1a35425).jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Rural_school_children,_San_Augustine_County,_Texas_(LOC_fsac.1a35425).jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "date": "2026-12-08",
+      "type": "article",
+      "id": "2026-12-08-transkryminal",
+      "lang": "pl",
+      "title": "Kryminał, w którym ofiara wie, że zginie",
+      "by": "Adam Woźniak",
+      "text": "Recenzja powieści Daniela Ostermana „Dekompozycja Dolores J. Morgan”, chicagowskiej zagadki, która rozsadza zasady przyczynowości i zamienia mordercę w gwiazdę popkultury. Krytyk docenia język i pomysłowość, ale uważa, że nadmiar koncepcji osłabia książkę.",
+      "src": "https://www.dwutygodnik.com/artykul/12801-transkryminal.html",
+      "srcName": "Dwutygodnik"
+    },
+    {
+      "date": "2026-12-08",
+      "type": "photo",
+      "id": "2026-12-08-wm-11",
+      "title": "Manhattan, automat-bar przy Ósmej Alei",
+      "by": "Berenice Abbott, 1936",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/3/36/Automat,_977_Eighth_Avenue,_Manhattan_(NYPL_b13668355-482752).jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Automat,_977_Eighth_Avenue,_Manhattan_(NYPL_b13668355-482752).jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "date": "2026-12-08",
+      "type": "news",
+      "id": "2026-12-08-litwa-tranzyt-krolewiec",
+      "lang": "pl",
+      "title": "Litwa wyznacza Rosjanom trasy do Królewca",
+      "text": "Rosyjscy kierowcy jadący tranzytem do obwodu królewieckiego będą mogli korzystać tylko z wyznaczonych przejść i jednej drogi przez kraj. Za zjazd z trasy grozi grzywna, a nawet deportacja.",
+      "src": "https://www.rmf24.pl/fakty/swiat/news-tranzyt-do-krolewca-na-nowych-zasadach-litwa-wyznacza-rosjan,nIdn,1029212",
+      "srcName": "RMF24"
+    },
+    {
+      "date": "2026-12-08",
+      "type": "photo",
+      "id": "2026-12-08-wm-12",
+      "title": "Nowy Jork, śpiące bezdomne dzieci",
+      "by": "Jacob Riis, ok. 1890",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/9/98/Sleeping,_homeless_children_-_Jacob_Riis.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Sleeping,_homeless_children_-_Jacob_Riis.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "date": "2026-12-08",
+      "type": "news",
+      "id": "2026-12-08-zoltaczka-wzrost",
+      "lang": "pl",
+      "title": "Ponad dwa razy więcej zakażeń WZW A",
+      "text": "Do końca listopada GIS odnotował w Polsce 2131 przypadków żółtaczki pokarmowej wobec 874 rok wcześniej. Sanepid zaleca szczepienia przed wyjazdami m.in. do Egiptu, Maroka czy Azji Południowo-Wschodniej.",
+      "src": "https://www.rmf24.pl/fakty/polska/news-lawinowy-wzrost-zachorowan-na-zoltaczke-pokarmowa-skad-ten-s,nIdn,1029214",
+      "srcName": "RMF24"
+    },
+    {
+      "date": "2026-12-08",
+      "type": "news",
+      "id": "2026-12-08-ropa-ormuz",
+      "lang": "pl",
+      "title": "Ropa drożeje przez napięcia wokół Ormuzu",
+      "text": "Brent przekroczył 93 dolary za baryłkę po tym, jak siły USA kolejny raz w ciągu tygodnia zniszczyły irański dron próbujący stawiać miny w cieśninie. Od początku roku ropa podrożała o około połowę.",
+      "src": "https://tvn24.pl/biznes/pieniadze/ceny-ropy-naftowej-7-grudnia-2026-dzialania-wojenne-na-bliskim-wschodzie-budza-obawy-inwestorow-st9375464",
+      "srcName": "TVN24"
+    },
     {
       "date": "2026-12-07",
       "type": "video",
