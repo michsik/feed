@@ -1,6 +1,359 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "items": [
+    {
+      "date": "2026-12-09",
+      "type": "video",
+      "id": "2026-12-09-dc3-remember-me",
+      "kind": "Teledysk",
+      "title": "DC3 – „Remember Me (A Minute)”",
+      "by": "reż. Lou Escobar (Somesuch)",
+      "text": "DC3 rapuje prosto do kamery na ruchliwej londyńskiej ulicy, a przechodnie co chwilę wchodzą z nim w drobne interakcje. Filmowe kadry przeplatają się z nakładkami udającymi SMS-y.",
+      "embed": {
+        "p": "yt",
+        "id": "q-KDHCXYXgI"
+      },
+      "img": "https://admin.promonews.tv/sites/default/files/styles/bmvd_list/public/Screenshot%202026-12-08%20at%2010.15.47.png?itok=PaEWQkY_",
+      "src": "https://www.promonews.tv/videos/2026/12/08/dc3-remember-me-minute-lou-escobar/97202",
+      "srcName": "Promonews"
+    },
+    {
+      "date": "2026-12-09",
+      "type": "news",
+      "id": "2026-12-09-afd-premier-saksonia-anhalt",
+      "lang": "pl",
+      "title": "AfD po raz pierwszy rządzi niemieckim landem",
+      "text": "Parlament Saksonii-Anhaltu wybrał na premiera Ulricha Siegmunda z AfD – dostał 44 głosy, czyli o pięć więcej, niż ma jego klub. Tamtejszy oddział partii niemiecki kontrwywiad uznaje od 2023 roku za skrajnie prawicowy.",
+      "src": "https://tvn24.pl/swiat/niemcy-parlament-saksonii-anhaltu-wybral-premiera-to-ulrich-siegmund-z-afd-st9377931",
+      "srcName": "TVN24"
+    },
+    {
+      "date": "2026-12-09",
+      "type": "photo",
+      "id": "2026-12-09-wm-01",
+      "title": "Nowy Jork, gazeciarze o trzeciej nad ranem na Moście Brooklińskim",
+      "by": "Lewis Hine, 1908",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/3_A.M._Sunday,_February_23rd,_1908._Newsboys_selling_on_Brooklyn_Bridge._Harry_Ahrenpreiss,_30_Willet_Street._(Said_was_13_years_old)._Abe_Gramus._37_Division_Street._Witness_Fred_McMurray._LOC_nclc.03189.jpg/1280px-3_A.M._Sunday,_February_23rd,_1908._Newsboys_selling_on_Brooklyn_Bridge._Harry_Ahrenpreiss,_30_Willet_Street._(Said_was_13_years_old)._Abe_Gramus._37_Division_Street._Witness_Fred_McMurray._LOC_nclc.03189.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:3_A.M._Sunday,_February_23rd,_1908._Newsboys_selling_on_Brooklyn_Bridge._Harry_Ahrenpreiss,_30_Willet_Street._(Said_was_13_years_old)._Abe_Gramus._37_Division_Street._Witness_Fred_McMurray._LOC_nclc.03189.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "date": "2026-12-09",
+      "type": "article",
+      "id": "2026-12-09-frankenstein-1910",
+      "lang": "en",
+      "title": "Pierwszy filmowy Frankenstein odnowiony",
+      "by": "Josh Jones",
+      "text": "Trzynastominutowa adaptacja powieści Mary Shelley z 1910 roku, wyprodukowana przez wytwórnię Edisona, przetrwała w jednej kopii azotanowej. Biblioteka Kongresu ją odrestaurowała i udostępniła.",
+      "src": "https://www.openculture.com/2026/12/the-first-film-adaptation-of-mary-shelleys-frankenstein-restored.html",
+      "srcName": "Open Culture",
+      "img": "https://cdn8.openculture.com/2026/12/07231903/frankenstein-1910-1.jpg"
+    },
+    {
+      "date": "2026-12-09",
+      "type": "news",
+      "id": "2026-12-09-nawrocki-krol-karol",
+      "lang": "pl",
+      "title": "Nawrocki spotyka się dziś z królem Karolem III",
+      "text": "W środę prezydent zostanie przyjęty w Pałacu Buckingham; zapowiada rozmowę o hybrydowych działaniach Rosji i bezpieczeństwie NATO. Z premierem Andym Burnhamem tym razem się nie zobaczy.",
+      "src": "https://wydarzenia.interia.pl/zagranica/news-nawrocki-spotka-sie-z-krolem-wiemy-o-czym-chce-mowic-prezyde,nId,23584720",
+      "srcName": "Interia"
+    },
+    {
+      "date": "2026-12-09",
+      "type": "photo",
+      "id": "2026-12-09-wm-02",
+      "title": "Pittsburgh, most Wabash nad rzeką Monongahela",
+      "by": "Arthur Rothstein, 1938",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Wabash_Bridge_Pittsburgh_1938.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Wabash_Bridge_Pittsburgh_1938.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "date": "2026-12-09",
+      "type": "article",
+      "id": "2026-12-09-grzywnowicz-zacheta",
+      "lang": "pl",
+      "title": "Zapach granicy w Zachęcie",
+      "by": "Anna Pajęcka",
+      "text": "Karolina Grzywnowicz na swojej największej wystawie odtwarza m.in. woń drogi migrantów z pogranicza polsko-białoruskiego i pokazuje nagrania z fotopułapek z Puszczy Białowieskiej. Recenzja „Odwrażliwiania”, czynnego do 10 stycznia.",
+      "src": "https://www.dwutygodnik.com/artykul/12810-czapka-czapka-kapelusznik.html",
+      "srcName": "Dwutygodnik"
+    },
+    {
+      "date": "2026-12-09",
+      "type": "news",
+      "id": "2026-12-09-zurek-nawrocki-tk",
+      "lang": "pl",
+      "title": "Żurek odpowiada prezydentowi w sprawie sędziów TK",
+      "text": "Nawrocki stwierdził w TV Republika, że wybrani przez Sejm sędziowie Trybunału nie są sędziami i powinni zostać aresztowani. Minister sprawiedliwości odparł, że o aresztach decydują niezależne sądy, i zapytał, kiedy prezydent stawi się na przesłuchanie w prokuraturze.",
+      "src": "https://tvn24.pl/polska/waldemar-zurek-reaguje-na-slowa-karola-nawrockiego-o-sedziach-trybunalu-konstytucyjnego-st9377404",
+      "srcName": "TVN24"
+    },
+    {
+      "date": "2026-12-09",
+      "type": "video",
+      "id": "2026-12-09-valentino-vendetta",
+      "kind": "Film modowy",
+      "title": "Valentino Beauty – „Vendetta” z Dakotą Johnson i Alexandrem Skarsgårdem",
+      "by": "reż. Romain Gavras (dyr. kreatywny Alessandro Michele)",
+      "text": "Minutowa opowieść o uwodzeniu nakręcona na taśmie 35 mm: od napiętej gry w czerwonym modernistycznym wnętrzu po ucieczkę kabrioletem nad morze. Gavras buduje kampanię zapachu na napięciu między kontrolą a zatraceniem.",
+      "embed": {
+        "p": "yt",
+        "id": "jyLkh80TK8U"
+      },
+      "dur": 60,
+      "img": "https://theimpression.com/wp-content/uploads/2026/08/Valentino-Beauty-Vendetta-2026-Fashion-Ad-Campaign-The-Impression-002-scaled.jpg",
+      "src": "https://theimpression.com/?p=11986904",
+      "srcName": "The Impression"
+    },
+    {
+      "date": "2026-12-09",
+      "type": "photo",
+      "id": "2026-12-09-wm-03",
+      "title": "Londyn, uliczni sprzedawcy owoców morza",
+      "by": "John Thomson, 1877",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/a/a0/The_Sellers_of_Shell-fish_(6924988264).jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:The_Sellers_of_Shell-fish_(6924988264).jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "date": "2026-12-09",
+      "type": "news",
+      "id": "2026-12-09-tusk-xi-umowy",
+      "lang": "pl",
+      "title": "Po rozmowie z Xi: trzy umowy i lot do Szanghaju",
+      "text": "Tusk nazwał rozmowy w Pekinie obiecującymi; podpisano trzy porozumienia, m.in. o rolnictwie, a Polska ma dostać połączenie lotnicze Warszawa–Szanghaj. Premier prosił też Chiny o pomoc w odstraszaniu od użycia broni jądrowej.",
+      "src": "https://pl.euronews.com/2026/12/08/tusk-po-rozmowie-z-xi-jinpingiem-w-pekinie-potrzebujemy-nowych-decyzji",
+      "srcName": "Euronews"
+    },
+    {
+      "date": "2026-12-09",
+      "type": "photo",
+      "id": "2026-12-09-wm-04",
+      "title": "Dziewczyna z lustrem",
+      "by": "Clarence H. White, 1912",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Girl_with_Mirror_by_Clarence_H._White,_1912.jpg/1280px-Girl_with_Mirror_by_Clarence_H._White,_1912.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Girl_with_Mirror_by_Clarence_H._White,_1912.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "date": "2026-12-09",
+      "type": "article",
+      "id": "2026-12-09-day-without-art",
+      "lang": "en",
+      "title": "30 lat „Dnia bez sztuki”",
+      "by": "Grace Ebert",
+      "text": "Od 1989 roku muzea w Dzień Walki z AIDS zamykały sale albo zdejmowały obrazy ze ścian, by pokazać, jaką pustkę zostawia epidemia. Nowa książka Visual AIDS dokumentuje trzy dekady tej akcji.",
+      "src": "https://www.thisiscolossal.com/2026/12/visual-aids-day-without-art-book/",
+      "srcName": "Colossal"
+    },
+    {
+      "date": "2026-12-09",
+      "type": "news",
+      "id": "2026-12-09-sikorski-ambasadorowie",
+      "lang": "pl",
+      "title": "Prezydent odwołał Kumocha i Solocha, Sikorski dziękuje",
+      "text": "Nawrocki formalnie odwołał ambasadorów w Chinach i Rumunii, którzy wcześniej sami porzucili placówki. Szef MSZ poprosił o to samo dla 37 innych ambasadorów i przypomniał o 46 czekających nominacjach.",
+      "src": "https://www.polsatnews.pl/wiadomosc/2026-12-08/sikorski-podziekowal-nawrockiemu/",
+      "srcName": "Polsat News"
+    },
+    {
+      "date": "2026-12-09",
+      "type": "photo",
+      "id": "2026-12-09-wm-05",
+      "title": "San Francisco, handlarz warzyw w Chinatown",
+      "by": "Arnold Genthe, ok. 1896–1906",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/0/0c/The_vegetable_peddler,_Chinatown,_San_Francisco_LOC_agc.7a09129.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:The_vegetable_peddler,_Chinatown,_San_Francisco_LOC_agc.7a09129.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "date": "2026-12-09",
+      "type": "news",
+      "id": "2026-12-09-budzet-kancelarii-prezydenta",
+      "lang": "pl",
+      "title": "Koalicja chce obciąć budżet Kancelarii Prezydenta",
+      "text": "Według RMF FM senatorowie koalicji zgłoszą poprawkę zmniejszającą planowane na 2027 rok wydatki Kancelarii o 30–35 mln zł. Sejm odrzucił wcześniej propozycję Lewicy, by zabrać 100 mln zł.",
+      "src": "https://www.rmf24.pl/fakty/polityka/news-rzad-tnie-budzet-kancelarii-prezydenta-nie-zasluguje-na-taki,nIdn,1029440",
+      "srcName": "RMF24"
+    },
+    {
+      "date": "2026-12-09",
+      "type": "video",
+      "id": "2026-12-09-sinead-nothing-compares",
+      "kind": "Teledysk · klasyka",
+      "title": "Sinéad O'Connor – „Nothing Compares 2 U”",
+      "by": "reż. John Maybury",
+      "text": "Niemal cały klip to jedno zbliżenie twarzy piosenkarki, przez którą przechodzą smutek i gniew, przeplecione spacerem po paryskim Parc de Saint-Cloud. Łzy pod koniec były prawdziwe – O'Connor łączyła je z pamięcią o matce.",
+      "embed": {
+        "p": "yt",
+        "id": "0-EF60neguk"
+      },
+      "img": "https://i.ytimg.com/vi/0-EF60neguk/hqdefault.jpg",
+      "src": "https://en.wikipedia.org/wiki/Nothing_Compares_2_U",
+      "srcName": "Wikipedia"
+    },
+    {
+      "date": "2026-12-09",
+      "type": "article",
+      "id": "2026-12-09-benjamin-haszysz",
+      "lang": "en",
+      "title": "Walter Benjamin pod wpływem",
+      "by": "Colin Marshall",
+      "text": "Od 1927 roku filozof eksperymentował z opium, haszyszem i meskaliną, skrupulatnie notując wrażenia w „protokołach”. Teksty ukazały się dopiero długo po jego śmierci.",
+      "src": "https://www.openculture.com/2026/12/when-walter-benjamin-expanded-his-mind-with-opium-hashish-mescaline-1927-1935.html",
+      "srcName": "Open Culture"
+    },
+    {
+      "date": "2026-12-09",
+      "type": "photo",
+      "id": "2026-12-09-wm-06",
+      "title": "Cincinnati, gazeciarze w świetlicy swojego stowarzyszenia",
+      "by": "Lewis Hine, 1908",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/2/27/-29_Recreation._Newsboys%27_Protective_Association,_Cincinnati,_Ohio._Witness,_E._N._Clopper._LOC_nclc.03185.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:-29_Recreation._Newsboys%27_Protective_Association,_Cincinnati,_Ohio._Witness,_E._N._Clopper._LOC_nclc.03185.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "date": "2026-12-09",
+      "type": "news",
+      "id": "2026-12-09-zelenski-finlandia",
+      "lang": "pl",
+      "title": "Zełenski w Helsinkach o schronach dla Ukrainy",
+      "text": "Prezydent Ukrainy współprowadzi z fińskim premierem szczyt o budowie schronów i ochronie ludności cywilnej, spotka się też z Alexandrem Stubbem. Dzień wcześniej w Londynie ogłosił styczniową dostawę pocisków Storm Shadow.",
+      "src": "https://www.freemalaysiatoday.com/category/world/2026/12/08/zelensky-to-host-defence-summit-in-finland-on-tuesday",
+      "srcName": "AFP / Free Malaysia Today"
+    },
+    {
+      "date": "2026-12-09",
+      "type": "article",
+      "id": "2026-12-09-oma-yeonhoji",
+      "lang": "en",
+      "title": "Galeria, która otwiera się na jezioro",
+      "by": "Dezeen",
+      "text": "OMA zaprojektowało w Daegu galerię sztuki mediów z wygiętą podłogą i sufitem, które kadrują widok na dawny zbiornik wodny. W środku stanie szklany cylinder na immersyjne prace; budowa ma ruszyć w 2027 roku.",
+      "src": "https://www.dezeen.com/2026/12/07/yeonhoji-media-art-gallery-oma-south-korea/",
+      "srcName": "Dezeen"
+    },
+    {
+      "date": "2026-12-09",
+      "type": "photo",
+      "id": "2026-12-09-wm-07",
+      "title": "Savannah, witryna z portretami za grosik",
+      "by": "Walker Evans, 1936",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Penny_Picture_Display,_Savannah_MET_DP204586.jpg/1280px-Penny_Picture_Display,_Savannah_MET_DP204586.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Penny_Picture_Display,_Savannah_MET_DP204586.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "date": "2026-12-09",
+      "type": "news",
+      "id": "2026-12-09-pakistan-naloty-afganistan",
+      "lang": "pl",
+      "title": "Pakistan bombarduje cele w Afganistanie",
+      "text": "Islamabad twierdzi, że w nalotach w prowincji Nimruz zabił ponad trzydziestu bojowników powiązanych z atakiem na kopalnię Reko Diq, w którym zginęło osiem osób. Talibowie mówią o trzech zabitych funkcjonariuszach na posterunku.",
+      "src": "https://www.al-monitor.com/originals/2026/12/pakistan-says-it-killed-dozens-afghanistan-after-barrick-mine-attack",
+      "srcName": "Reuters / Al-Monitor"
+    },
+    {
+      "date": "2026-12-09",
+      "type": "photo",
+      "id": "2026-12-09-wm-08",
+      "title": "Gordonton (Karolina Północna), wiejski sklep przy polnej drodze",
+      "by": "Dorothea Lange, 1939",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/0/03/Dorothea_Lange,_Country_store_on_dirt_road,_Gordonton,_North_Carolina,_1939.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Dorothea_Lange,_Country_store_on_dirt_road,_Gordonton,_North_Carolina,_1939.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "date": "2026-12-09",
+      "type": "video",
+      "id": "2026-12-09-rem-losing-my-religion",
+      "kind": "Teledysk · nagroda",
+      "title": "R.E.M. – „Losing My Religion”",
+      "by": "reż. Tarsem Singh",
+      "text": "Na MTV Video Music Awards 1991 klip zdobył sześć statuetek, w tym za teledysk roku i reżyserię, a w 1992 roku Grammy za najlepszy krótki teledysk. Tarsem złożył go z onirycznych żywych obrazów inspirowanych Caravaggiem i opowiadaniem Márqueza o starcu ze skrzydłami.",
+      "embed": {
+        "p": "yt",
+        "id": "xwtdhWltSIg"
+      },
+      "img": "https://i.ytimg.com/vi/xwtdhWltSIg/hqdefault.jpg",
+      "src": "https://en.wikipedia.org/wiki/Losing_My_Religion",
+      "srcName": "Wikipedia"
+    },
+    {
+      "date": "2026-12-09",
+      "type": "news",
+      "id": "2026-12-09-onz-apel-37-mld",
+      "lang": "pl",
+      "title": "ONZ prosi o 37 mld dolarów pomocy na 2027 rok",
+      "text": "Agendy ONZ i partnerzy chcą dotrzeć z pomocą do 148 mln ludzi w 41 krajach – o 13 mln więcej niż w tym roku. Apel jest o 4 mld dolarów większy niż przed rokiem.",
+      "src": "https://news.am/en/news/1079558",
+      "srcName": "NEWS.am"
+    },
+    {
+      "date": "2026-12-09",
+      "type": "article",
+      "id": "2026-12-09-rita-lundqvist",
+      "lang": "en",
+      "title": "Ciche zagadki Rity Lundqvist",
+      "by": "Mána Taylor",
+      "text": "Szwedzka malarka pokazuje w Nowym Jorku małe obrazy na deskach w szarościach i brązach, na których nic się nie dzieje, choć wszystko coś zapowiada. Krótka recenzja wystawy w Tanya Bonakdar Gallery.",
+      "src": "https://hyperallergic.com/rita-lundqvists-quiet-mysteries/",
+      "srcName": "Hyperallergic"
+    },
+    {
+      "date": "2026-12-09",
+      "type": "photo",
+      "id": "2026-12-09-wm-09",
+      "title": "Nowy Jork, widok z okna galerii An American Place",
+      "by": "Alfred Stieglitz, 1931",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/From_My_Window_at_An_American_Place,_North_MET_DP223963.jpg/1280px-From_My_Window_at_An_American_Place,_North_MET_DP223963.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:From_My_Window_at_An_American_Place,_North_MET_DP223963.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "date": "2026-12-09",
+      "type": "news",
+      "id": "2026-12-09-nyt-pozywa-spacexai",
+      "lang": "pl",
+      "title": "„New York Times” pozywa sztuczną inteligencję Muska",
+      "text": "Gazeta zarzuca SpaceXAI, że wytrenowała chatbota Grok na jej chronionych prawem autorskim tekstach. To kolejny taki pozew NYT po sprawach przeciw OpenAI, Microsoftowi i Perplexity.",
+      "src": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+      "srcName": "TechCrunch"
+    },
+    {
+      "date": "2026-12-09",
+      "type": "article",
+      "id": "2026-12-09-rss-polaczenie-bezposrednie",
+      "lang": "pl",
+      "title": "Wróćmy do RSS",
+      "by": "Maciej Jakubowiak",
+      "text": "Felieton o prostym, darmowym formacie, który pozwala śledzić strony bez pośrednictwa platform społecznościowych. Autor widzi w jego powrocie wybór między otwartym internetem a siecią należącą do kilku firm.",
+      "src": "https://www.dwutygodnik.com/felieton/12811-polaczenie-bezposrednie.html",
+      "srcName": "Dwutygodnik"
+    },
+    {
+      "date": "2026-12-09",
+      "type": "photo",
+      "id": "2026-12-09-wm-10",
+      "title": "Clarksdale (Missisipi), plantacja King and Anderson",
+      "by": "Marion Post Wolcott, 1939–1940",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/3/34/King_and_Anderson_Plantation,_Clarksdale,_Mississippi_Delta,..._(3109744359).jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:King_and_Anderson_Plantation,_Clarksdale,_Mississippi_Delta,..._(3109744359).jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "date": "2026-12-09",
+      "type": "news",
+      "id": "2026-12-09-frank-miller-nie-zyje",
+      "lang": "pl",
+      "title": "Nie żyje Frank Miller",
+      "text": "Autor „Sin City”, „300” i „Powrotu Mrocznego Rycerza” zmarł w szpitalu w Nowym Jorku w wieku 69 lat. Jego komiksy na nowo zdefiniowały Batmana i Daredevila.",
+      "src": "https://tvn24.pl/kultura-i-styl/frank-miller-nie-zyje-slynny-tworca-komiksow-mial-69-lat-st9378649",
+      "srcName": "TVN24"
+    },
     {
       "date": "2026-12-08",
       "type": "video",
