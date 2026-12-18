@@ -1,6 +1,373 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "items": [
+    {
+      "id": "2026-12-18-keli-holiday-love-was-a-stranger",
+      "date": "2026-12-18",
+      "type": "video",
+      "kind": "Teledysk",
+      "title": "Keli Holiday – „Love Was A Stranger” (Director's Cut)",
+      "by": "reż. Isaac Brown",
+      "text": "Solowy projekt Adama Hyde'a z Peking Duk: wędrówka przez zaśnieżone wzgórza, palące zakonnice, zapaśnicy i strzelanina, w której bohater ląduje na linii ognia. Prowokacyjny, czarno-humorystyczny portret australijskiej kultury.",
+      "embed": {
+        "p": "yt",
+        "id": "iRINYDqqjH8"
+      },
+      "img": "https://admin.promonews.tv/sites/default/files/styles/bmvd_list/public/Keli%20Holiday%20Love%20Is%20A%20Stranger%201.jpg?itok=ynhP_RxX",
+      "src": "https://www.promonews.tv/videos/2026/12/17/keli-holiday-love-was-stranger-director%E2%80%99s-cut-isaac-brown/97282",
+      "srcName": "Promonews"
+    },
+    {
+      "id": "2026-12-18-cyberatak-orlen",
+      "date": "2026-12-18",
+      "type": "news",
+      "lang": "pl",
+      "title": "Cyberatak na Orlen",
+      "text": "Atak hakerski odciął rafinerię w Płocku od systemów IT, wstrzymał handel gazem na giełdzie i zablokował płatności kartą na części stacji, także na Litwie i w Czechach. Rafinerie pracują normalnie, a spółka wskazuje, że atak przyszedł najpewniej ze Wschodu.",
+      "src": "https://www.insurancejournal.com/news/international/2026/12/17/896290.htm",
+      "srcName": "Insurance Journal (Reuters)"
+    },
+    {
+      "id": "2026-12-18-wm-01",
+      "date": "2026-12-18",
+      "type": "photo",
+      "title": "Przydrożny stragan pod Birmingham w Alabamie",
+      "by": "Walker Evans, 1936",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Roadside_stand_near_Birmingham,_Alabama.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Roadside_stand_near_Birmingham,_Alabama.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "id": "2026-12-18-nan-goldin-billboardy",
+      "date": "2026-12-18",
+      "type": "article",
+      "lang": "en",
+      "title": "Nan Goldin na billboardach w dziewięciu miastach",
+      "by": "Grace Ebert",
+      "text": "Intymne fotografie Goldin wiszą do stycznia nad ulicami Londynu, Manchesteru czy Edynburga. Akcja towarzyszy jej wystawie w Hayward Gallery.",
+      "src": "https://www.thisiscolossal.com/2026/12/nan-goldin-photo-billboards/",
+      "srcName": "Colossal",
+      "img": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/goldin-5.jpg"
+    },
+    {
+      "id": "2026-12-18-weto-epstein-odrzucone",
+      "date": "2026-12-18",
+      "type": "news",
+      "lang": "pl",
+      "title": "Kongres odrzucił weto Trumpa w sprawie akt Epsteina",
+      "text": "Izba Reprezentantów (415:5), a potem Senat (98:1) przegłosowały ustawę mimo prezydenckiego weta. Ofiary, kongresmeni i prokuratorzy stanowi będą mogli pozywać Departament Sprawiedliwości o zatajone dokumenty.",
+      "src": "https://abcnews.com/Politics/trump-vetoes-2nd-epstein-files-transparency-act/story?id=138991561",
+      "srcName": "ABC News"
+    },
+    {
+      "id": "2026-12-18-wm-02",
+      "date": "2026-12-18",
+      "type": "photo",
+      "title": "Róg ulicy w Nowym Orleanie",
+      "by": "Walker Evans, 1935",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/b/be/Walker_Evans_New_Orleans_street_corner_B.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Walker_Evans_New_Orleans_street_corner_B.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "id": "2026-12-18-owsiak-odchodzi",
+      "date": "2026-12-18",
+      "type": "news",
+      "lang": "pl",
+      "title": "Jerzy Owsiak rezygnuje z kierowania WOŚP",
+      "text": "Po 35 latach Owsiak ogłosił, że przestaje szefować Orkiestrze, zapewniając, że fundacja będzie działać dalej. Decyzja zapadła po fali hejtu po śmierci kobiety skazanej za wpis wymierzony w niego.",
+      "src": "https://www.polsatnews.pl/wiadomosc/2026-12-17/jerzy-owsiak-rezygnuje-z-kierowania-wielka-orkiestra-swiatecznej-pomocy/",
+      "srcName": "Polsat News"
+    },
+    {
+      "id": "2026-12-18-wm-03",
+      "date": "2026-12-18",
+      "type": "photo",
+      "title": "Waszyngton, chińska pralnia Johnniego Lew w poniedziałkowy poranek",
+      "by": "Gordon Parks, 1942",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/8/80/Washington,_D.C._Johnnie_Lew's_Chinese_laundry_on_Monday_morning.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Washington,_D.C._Johnnie_Lew's_Chinese_laundry_on_Monday_morning.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "id": "2026-12-18-nowe-banknoty-euro",
+      "date": "2026-12-18",
+      "type": "article",
+      "lang": "en",
+      "title": "Nowe banknoty euro: gmachy i ptaki",
+      "by": "Jennifer Hahn",
+      "text": "EBC pokazał projekt nowych banknotów, na których europejskie budynki instytucji zestawiono z rodzimymi ptakami i ich siedliskami. Do obiegu trafią dopiero na początku lat 30.",
+      "src": "https://www.dezeen.com/2026/12/15/euro-banknote-redesign/",
+      "srcName": "Dezeen",
+      "img": "https://static-2026.dezeen.com/uploads/2026/12/euro-banknotes-2026_dezeen_2364_col_6.jpg"
+    },
+    {
+      "id": "2026-12-18-nirvana-heart-shaped-box",
+      "date": "2026-12-18",
+      "type": "video",
+      "kind": "Teledysk · klasyka",
+      "title": "Nirvana – „Heart-Shaped Box”",
+      "by": "reż. Anton Corbijn",
+      "text": "Szpitalne łóżko, krzyż obsiadły przez kruki, makowe pole i gigantyczne serce – scenariusz napisał w dużej mierze Cobain, a Corbijn ręcznie podkolorował każdą klatkę. Klip zdobył w 1994 r. dwie statuetki MTV VMA.",
+      "embed": {
+        "p": "yt",
+        "id": "n6P0SitRwy8"
+      },
+      "img": "https://i.ytimg.com/vi/n6P0SitRwy8/hqdefault.jpg",
+      "src": "https://en.wikipedia.org/wiki/Heart-Shaped_Box",
+      "srcName": "Wikipedia"
+    },
+    {
+      "id": "2026-12-18-ebc-podwyzka",
+      "date": "2026-12-18",
+      "type": "news",
+      "lang": "pl",
+      "title": "EBC znów podnosi stopy",
+      "text": "Europejski Bank Centralny podniósł stopy o 0,25 pkt proc. – stopa depozytowa wyniesie 2,75%. Powodem jest przedłużający się szok energetyczny; inflacja w strefie euro ma wrócić do celu dopiero w 2029 r.",
+      "src": "https://euperspectives.eu/2026/12/higher-prices-dearer-loans-ecb-raises-key-rate-to-2-75-per-cent/",
+      "srcName": "EU Perspectives"
+    },
+    {
+      "id": "2026-12-18-wm-04",
+      "date": "2026-12-18",
+      "type": "photo",
+      "title": "Waszyngton, uczennica liceum Woodrowa Wilsona",
+      "by": "Esther Bubley, 1943",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Esther_Bubley,_A_student_at_Woodrow_Wilson_High_School,_Washington_DC,_1943.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Esther_Bubley,_A_student_at_Woodrow_Wilson_High_School,_Washington_DC,_1943.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "id": "2026-12-18-maravilla-katedra",
+      "date": "2026-12-18",
+      "type": "article",
+      "lang": "en",
+      "title": "Uzdrawiające rzeźby w nowojorskiej katedrze",
+      "by": "Grace Ebert",
+      "text": "Guadalupe Maravilla wypełnił salę katedry św. Jana niemal setką nowych rzeźb i autobusem do kąpieli dźwiękowych. Co tydzień prowadzi tam sesje, a przy okazji zbierane są dary dla potrzebujących.",
+      "src": "https://www.thisiscolossal.com/2026/12/guadalupe-maravilla-consejos-de-las-estrellas/",
+      "srcName": "Colossal",
+      "img": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/maravilla-2.jpg"
+    },
+    {
+      "id": "2026-12-18-tiktok-kara",
+      "date": "2026-12-18",
+      "type": "news",
+      "lang": "pl",
+      "title": "Rekordowa kara dla TikToka",
+      "text": "Komisja Europejska nałożyła na platformę 1,91 mld euro grzywny za uzależniający projekt aplikacji i nakazała m.in. wyłączenie nieskończonego przewijania oraz nocnego dostępu dla dzieci. TikTok zapowiada odwołanie do sądu.",
+      "src": "https://www.euronews.com/2026/12/17/eu-fines-tiktok-191-billion-and-orders-overhaul-of-addictive-features",
+      "srcName": "Euronews"
+    },
+    {
+      "id": "2026-12-18-wm-05",
+      "date": "2026-12-18",
+      "type": "photo",
+      "title": "Krople deszczu",
+      "by": "Clarence H. White, 1903",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/4/46/Clarence_H._White_(1871-1925)-_Drops_of_rain_(1903).jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Clarence_H._White_(1871-1925)-_Drops_of_rain_(1903).jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "id": "2026-12-18-wm-06",
+      "date": "2026-12-18",
+      "type": "photo",
+      "title": "Wiosna",
+      "by": "Clarence H. White, ok. 1898",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Clarence_H_White-Spring.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Clarence_H_White-Spring.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "id": "2026-12-18-rozejm-terminy",
+      "date": "2026-12-18",
+      "type": "news",
+      "lang": "pl",
+      "title": "Kreml podał terminy świątecznych rozejmów",
+      "text": "Rosja ma wstrzymać ostrzał w trzech dwudniowych oknach: na Boże Narodzenie, Nowy Rok i prawosławne święta. Pieskow zastrzegł, że przerwa nie obejmie Morza Czarnego.",
+      "src": "https://www.polsatnews.pl/wiadomosc/2026-12-17/rosja-wyklucza-rozejm-na-morzu-czarnym-kreml-zabral-glos/",
+      "srcName": "Polsat News"
+    },
+    {
+      "id": "2026-12-18-taniec-z-gwiazdami",
+      "date": "2026-12-18",
+      "type": "article",
+      "lang": "pl",
+      "title": "Fenomen „Tańca z gwiazdami”",
+      "by": "Stanisław Bryś, Bogna Goślińska",
+      "text": "Esej o tym, jak od 2005 r. telewizyjny show rozbudził w Polsce modę na taniec towarzyski. Autorzy rozbierają też jego logikę rywalizacji i romanse zamieniane w widowisko.",
+      "src": "https://www.dwutygodnik.com/artykul/12808-utrzymac-drame.html",
+      "srcName": "Dwutygodnik"
+    },
+    {
+      "id": "2026-12-18-kendrick-lamar-alright",
+      "date": "2026-12-18",
+      "type": "video",
+      "kind": "Teledysk · nagroda",
+      "title": "Kendrick Lamar – „Alright”",
+      "by": "reż. Colin Tilley i The Little Homies",
+      "text": "Czarno-biały, niemal siedmiominutowy film: Kendrick lata nad Kalifornią, a w finale pada od strzału policjanta. Nagroda MTV VMA 2015 za najlepszą reżyserię (siedem nominacji) i nominacja do Grammy za najlepszy teledysk.",
+      "embed": {
+        "p": "yt",
+        "id": "Z-48u_uWMHY"
+      },
+      "img": "https://i.ytimg.com/vi/Z-48u_uWMHY/hqdefault.jpg",
+      "src": "https://en.wikipedia.org/wiki/Alright_(Kendrick_Lamar_song)",
+      "srcName": "Wikipedia"
+    },
+    {
+      "id": "2026-12-18-ukraina-klastry",
+      "date": "2026-12-18",
+      "type": "news",
+      "lang": "pl",
+      "title": "Ukraina otwiera ostatnie rozdziały rozmów z UE",
+      "text": "Wszystkie 27 państw zgodziło się na otwarcie dwóch ostatnich klastrów negocjacyjnych – o zielonej transformacji oraz o rolnictwie i spójności – dla Ukrainy i Mołdawii. Formalne otwarcie zaplanowano na 18 grudnia.",
+      "src": "https://hromadske.ua/en/europa/276136-eu-agrees-to-open-final-two-accession-negotiating-clusters-for-ukraine-and-moldova",
+      "srcName": "Hromadske"
+    },
+    {
+      "id": "2026-12-18-wm-07",
+      "date": "2026-12-18",
+      "type": "photo",
+      "title": "Berlin, Kleine Alexanderstraße przy koszarach Aleksandra",
+      "by": "Heinrich Zille, ok. 1900",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/6/64/Zille,_Heinrich_-_Berlin_%E2%80%93_Stra%C3%9Fen_und_Stra%C3%9Fenszenen,_an_der_Alexander-Kaserne,_Berlin,_Kleine_Alexanderstra%C3%9Fe_nach_S%C3%BCden_(Zeno_Fotografie).jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Zille,_Heinrich_-_Berlin_%E2%80%93_Stra%C3%9Fen_und_Stra%C3%9Fenszenen,_an_der_Alexander-Kaserne,_Berlin,_Kleine_Alexanderstra%C3%9Fe_nach_S%C3%BCden_(Zeno_Fotografie).jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "id": "2026-12-18-najlepsze-ruchome-obrazy-2026",
+      "date": "2026-12-18",
+      "type": "article",
+      "lang": "en",
+      "title": "25 najlepszych tekstów o ruchomym obrazie 2026",
+      "by": "It's Nice That",
+      "text": "Podsumowanie roku w filmie, animacji i teledyskach – od zdjęć do „Heated Rivalry” po ręcznie budowany świat klipu Olivii Rodrigo. Dobra lista do nadrobienia w święta.",
+      "src": "https://www.itsnicethat.com/features/review-of-the-year-2026-top-25-moving-image-141226",
+      "srcName": "It's Nice That",
+      "img": "https://m.itsnicethat.com/original_images/meta_images-03.png?class=w1440"
+    },
+    {
+      "id": "2026-12-18-zurek-tk",
+      "date": "2026-12-18",
+      "type": "news",
+      "lang": "pl",
+      "title": "Pierwszy wniosek Żurka do Trybunału",
+      "text": "Prokurator generalny chce, by TK zbadał przepis wymagający zgody prezydenta na powołanie i odwołanie zastępców prokuratora generalnego. Regulację wprowadzono pod koniec rządów PiS.",
+      "src": "https://tvn24.pl/polska/ujawniamy-kolejne-ruchy-ws-trybunalu-konstytucyjnego-st9392248",
+      "srcName": "TVN24"
+    },
+    {
+      "id": "2026-12-18-wm-08",
+      "date": "2026-12-18",
+      "type": "photo",
+      "title": "Berlin, mury w zaułku Krögel",
+      "by": "Heinrich Zille, ok. 1900",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Zille,_Heinrich_-_Kr%C3%B6gel_und_Altberliner_H%C3%B6fe,_Mauern_in_der_Kr%C3%B6gelgasse_(1)_(Zeno_Fotografie).jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Zille,_Heinrich_-_Kr%C3%B6gel_und_Altberliner_H%C3%B6fe,_Mauern_in_der_Kr%C3%B6gelgasse_(1)_(Zeno_Fotografie).jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "id": "2026-12-18-wm-09",
+      "date": "2026-12-18",
+      "type": "photo",
+      "title": "Pie Town w Nowym Meksyku, osadnicy Faro i Doris Caudill",
+      "by": "Russell Lee, 1940",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/4/45/Faro_and_Doris_Caudill,_homesteaders._Pie_Town,_New_Mexico,_October_1940.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Faro_and_Doris_Caudill,_homesteaders._Pie_Town,_New_Mexico,_October_1940.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "id": "2026-12-18-rpp-leszczyna-piatkowski",
+      "date": "2026-12-18",
+      "type": "news",
+      "lang": "pl",
+      "title": "Leszczyna i Piątkowski w RPP",
+      "text": "Senat powołał do Rady Polityki Pieniężnej posłankę KO Izabelę Leszczynę i ekonomistę Marcina Piątkowskiego zgłoszonego przez Lewicę. Zastąpią członków, którzy przeszli do zarządu NBP.",
+      "src": "https://wiadomosci.onet.pl/kraj/izabela-leszczyna-ma-nowa-funkcje-senat-zdecydowal/sp590g7",
+      "srcName": "Onet"
+    },
+    {
+      "id": "2026-12-18-chanel-n5-kidman",
+      "date": "2026-12-18",
+      "type": "video",
+      "kind": "Film modowy",
+      "title": "CHANEL – „N°5, the Film” z Nicole Kidman",
+      "by": "reż. Baz Luhrmann (zdjęcia Mandy Walker)",
+      "text": "Gwiazda ucieka przed fleszami przez Times Square i chowa się u mężczyzny, który jej nie rozpoznaje. Trzyminutowa superprodukcja z 2004 r., kostiumy Karla Lagerfelda, w tle „Clair de lune”.",
+      "embed": {
+        "p": "yt",
+        "id": "0hcaaKhGL00"
+      },
+      "img": "https://i.ytimg.com/vi/0hcaaKhGL00/hqdefault.jpg",
+      "src": "https://en.wikipedia.org/wiki/No._5_the_Film",
+      "srcName": "Wikipedia",
+      "dur": 180
+    },
+    {
+      "id": "2026-12-18-ksiazki-o-sztuce-2026",
+      "date": "2026-12-18",
+      "type": "article",
+      "lang": "en",
+      "title": "25 najlepszych książek o sztuce 2026",
+      "by": "Hyperallergic",
+      "text": "Redakcja wybrała katalogi, biografie, wspomnienia i poezję roku – m.in. książkę Ai Weiweia o cenzurze i długo wyczekiwaną biografię Anni Albers.",
+      "src": "https://hyperallergic.com/the-25-best-art-books-of-2026/",
+      "srcName": "Hyperallergic",
+      "img": "https://storage.ghost.io/c/51/f8/51f871d8-b6be-4a73-b958-0ca4fff0110a/content/images/size/w1200/2026/12/Untitled-Design--10--1.jpg"
+    },
+    {
+      "id": "2026-12-18-riazan-drony",
+      "date": "2026-12-18",
+      "type": "news",
+      "lang": "pl",
+      "title": "Ukraińskie drony nad Riazaniem",
+      "text": "W nocy zaatakowano m.in. okolice rafinerii i podstację zasilającą kolej w Riazaniu; gubernator mówi o pożarze w zakładzie przemysłowym. Rosyjskie MON twierdzi, że zestrzeliło ponad 400 dronów.",
+      "src": "https://www.polsatnews.pl/wiadomosc/2026-12-17/potezny-atak-ukrainy-rosjanie-mowia-o-atakach-na-dziesiatki-miejscowosci/",
+      "srcName": "Polsat News"
+    },
+    {
+      "id": "2026-12-18-wm-10",
+      "date": "2026-12-18",
+      "type": "photo",
+      "title": "San Antonio, sprzedaż fasoli i tortilli na ulicy",
+      "by": "Russell Lee, 1939",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/9/99/Selling_baked_beans_and_tortillas.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Selling_baked_beans_and_tortillas.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "id": "2026-12-18-teatr-prawa-performatywnego",
+      "date": "2026-12-18",
+      "type": "article",
+      "lang": "pl",
+      "title": "Teatr, który tłumaczy prawo",
+      "by": "Katarzyna Kowalewska",
+      "text": "Rozmowa z twórcami Instytutu Prawa Performatywnego, którzy na scenie rozkładają na części sprawy takie jak katastrofa na Odrze. Pytanie brzmi: czy teatr może pełnić rolę społecznego oskarżyciela?",
+      "src": "https://www.dwutygodnik.com/artykul/12824-po-nitce-do-klebka.html",
+      "srcName": "Dwutygodnik"
+    },
+    {
+      "id": "2026-12-18-wm-11",
+      "date": "2026-12-18",
+      "type": "photo",
+      "title": "San Francisco, Sacramento Street w dniu trzęsienia ziemi",
+      "by": "Arnold Genthe, 1906",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/7/79/Quake.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Quake.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "id": "2026-12-18-wm-12",
+      "date": "2026-12-18",
+      "type": "photo",
+      "title": "Nowy Jork, Mulberry Bend",
+      "by": "Jacob Riis, ok. 1890",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Mulberry_Bend,_New_York.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Mulberry_Bend,_New_York.jpg",
+      "srcName": "Wikimedia Commons"
+    },
     {
       "id": "2026-12-17-lambrini-girls-abortion",
       "date": "2026-12-17",
@@ -10686,373 +11053,6 @@
       "img": "https://storage.ghost.io/c/51/f8/51f871d8-b6be-4a73-b958-0ca4fff0110a/content/images/size/w1200/2026/11/IMG_2420-1.jpg",
       "src": "https://hyperallergic.com/martin-puryears-liberatory-violence/",
       "srcName": "Hyperallergic"
-    },
-    {
-      "date": "2026-11-17",
-      "type": "video",
-      "id": "2026-11-17-the-weeknd-hong-kong",
-      "kind": "Teledysk",
-      "title": "The Weeknd – „Hong Kong”",
-      "by": "reż. Evan Larsen",
-      "text": "Nocny Hongkong – Mong Kok, neony, wzgórza wyspy – staje się scenografią melancholijnej przejażdżki z modelką Ming Xi w roli głównej. Larsen, który sam też zmontował klip, filmuje miasto z nostalgią za epoką cantopopu, do której odwołuje się sampel z „Monsoon” Faye Wong.",
-      "embed": {
-        "p": "yt",
-        "id": "hX9S94XsySk"
-      },
-      "img": "https://thesource.com/wp-content/uploads/2026/11/image-7-1.jpg",
-      "src": "https://thesource.com/2026/11/13/the-weeknd-hong-kong-video-china-streaming-records/",
-      "srcName": "The Source"
-    },
-    {
-      "date": "2026-11-17",
-      "type": "news",
-      "id": "2026-11-17-wotum-nieufnosci-jurek",
-      "lang": "pl",
-      "title": "Sejm głosuje dziś nad wotum nieufności wobec rządu Tuska",
-      "text": "Wniosek klubu Rozwój Plus, poparty m.in. przez posłów Konfederacji, zakłada odwołanie gabinetu Donalda Tuska i powołanie Marka Jurka na premiera. Debata rusza we wtorek o 15:00, a głosowanie zaplanowano po 16:45.",
-      "src": "https://niezalezna.pl/polityka/sejm-bedzie-glosowal-wotum-nieufnosci-proponuja-nowego-premiera/584273",
-      "srcName": "Niezalezna.pl"
-    },
-    {
-      "date": "2026-11-17",
-      "type": "photo",
-      "id": "2026-11-17-wm-01",
-      "title": "Róg rue de Seine i rue de l'Échaudé, Paryż",
-      "by": "Eugène Atget, 1924",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Eug%C3%A8ne_Atget,_Corner_of_the_rue_de_Seine_and_the_rue_de_l%27Echaud%C3%A9_-_Getty_Museum.jpg/1280px-Eug%C3%A8ne_Atget,_Corner_of_the_rue_de_Seine_and_the_rue_de_l%27Echaud%C3%A9_-_Getty_Museum.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Eug%C3%A8ne_Atget,_Corner_of_the_rue_de_Seine_and_the_rue_de_l%27Echaud%C3%A9_-_Getty_Museum.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-17",
-      "type": "article",
-      "id": "2026-11-17-pokolenie-q",
-      "lang": "pl",
-      "title": "Pokolenie Q – queerowa sztuka młodych",
-      "by": "Paweł Leszkowicz",
-      "text": "Leszkowicz twierdzi, że sztuka queerowa przeszła w Polsce z marginesu do głównego nurtu, choć sukcesowi artystycznemu wciąż nie towarzyszy polityczny. Pisze o czworgu twórców – od Inez Dapszus po Karola Prochackiego – którzy sięgają po pogańskie mity, aktywistyczne flagi i krytykę nacjonalizmu.",
-      "img": "https://magazynszum.pl/wp-content/uploads/2026/11/dobro-you-will-never-walk-alone-for.katarzyna-szenajch-1365x2048.jpg",
-      "src": "https://magazynszum.pl/pokolenie-q-najnowsza-polska-sztuka-queerowa/",
-      "srcName": "Magazyn SZUM"
-    },
-    {
-      "date": "2026-11-17",
-      "type": "photo",
-      "id": "2026-11-17-wm-02",
-      "title": "Place Saint-Médard, Paryż",
-      "by": "Eugène Atget, 1898–1900",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Eug%C3%A8ne_Atget,_Place_Saint-M%C3%A9dard,_1898-1900_-_Getty_Museum.jpg/1280px-Eug%C3%A8ne_Atget,_Place_Saint-M%C3%A9dard,_1898-1900_-_Getty_Museum.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Eug%C3%A8ne_Atget,_Place_Saint-M%C3%A9dard,_1898-1900_-_Getty_Museum.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-17",
-      "type": "news",
-      "id": "2026-11-17-tk-immunitet-swieczkowski",
-      "lang": "pl",
-      "title": "Sędziowie TK mają zdecydować o immunitecie Święczkowskiego",
-      "text": "Zgromadzenie zwołane przez Annę Korwin-Piotrowską zajmie się wnioskami prokuratury o uchylenie immunitetu i zgodę na zatrzymanie prezesa TK. Pełnomocnik Święczkowskiego ostrzegł policję i służby, że takie zatrzymanie byłoby bezprawne.",
-      "src": "https://wiadomosci.wp.pl/ciezki-i-umyslny-czyn-pilne-pismo-do-sluzb-ws-swieczkowskiego-7351623376975872a",
-      "srcName": "WP Wiadomości"
-    },
-    {
-      "date": "2026-11-17",
-      "type": "photo",
-      "id": "2026-11-17-wm-03",
-      "title": "Widok z okna hotelu Shelton, Nowy Jork",
-      "by": "Alfred Stieglitz, 1931",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/From_My_Window_at_the_Shelton,_North_MET_DP232990.jpg/1280px-From_My_Window_at_the_Shelton,_North_MET_DP232990.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:From_My_Window_at_the_Shelton,_North_MET_DP232990.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-17",
-      "type": "news",
-      "id": "2026-11-17-ukraina-most-krymski-drony",
-      "lang": "pl",
-      "title": "Rekordowy atak dronów na Rosję, uszkodzony Most Krymski",
-      "text": "Ukraina przeprowadziła największy w tej wojnie nocny nalot dronów na Rosję, a ruch na moście przez Cieśninę Kerczeńską został ograniczony. Rosyjski resort obrony twierdzi, że zestrzelił ponad 1300 maszyn, z czego około 600 leciało w stronę Moskwy.",
-      "src": "https://www.rmf24.pl/fakty/swiat/news-uderzenie-w-symbol-putina-most-krymski-z-ograniczonym-ruchem,nIdn,1026241",
-      "srcName": "RMF24"
-    },
-    {
-      "date": "2026-11-17",
-      "type": "article",
-      "id": "2026-11-17-tradwife-yesteryear",
-      "lang": "pl",
-      "title": "Tradwife przeniesiona do 1855 roku",
-      "by": "Agata Sikora",
-      "text": "Agata Sikora recenzuje „Yesteryear” Caro Claire Burke – bestseller o instagramowej tradwife z farmy w Idaho, która nagle budzi się w XIX wieku. Powieść jest słabo napisana, ale stanowi ciekawy pretekst do namysłu nad inscenizowaną kobiecością, sharentingiem i zmęczeniem późnym kapitalizmem.",
-      "img": "https://dwutygodnik-storage.s3.eu-central-1.amazonaws.com/prod/public/media/uploads/1793808649815-IMG7969.jpeg",
-      "src": "https://www.dwutygodnik.com/artykul/12749-farma-inscenizowanego-zycia.html",
-      "srcName": "Dwutygodnik"
-    },
-    {
-      "date": "2026-11-17",
-      "type": "video",
-      "id": "2026-11-17-chanel-coco-mademoiselle-gracie-abrams",
-      "kind": "Film modowy",
-      "title": "CHANEL Coco Mademoiselle Crush Absolu – „Gracie Abrams lighting up a Parisian café”",
-      "by": "reż. Joe Wright",
-      "text": "Gracie Abrams ucieka przed paparazzi przez Paryż i wpada do kawiarni, gdzie zamienia przypadkowych gości w taneczny zespół do „Young Hearts Run Free”. Joe Wright i choreograf Sidi Larbi Cherkaoui robią z reklamy perfum dwuipółminutowy musical w jednym oddechu.",
-      "embed": {
-        "p": "yt",
-        "id": "FrIQkBTTjog"
-      },
-      "dur": 146,
-      "img": "https://cdn.mos.cms.futurecdn.net/KizaNcUPJQCxAT6VEjLoqd-1100-80.png",
-      "src": "https://www.wallpaper.com/fashion-beauty/fragrance/gracie-abrams-chanel-coco-mademoiselle-crush-absolu-film",
-      "srcName": "Wallpaper*"
-    },
-    {
-      "date": "2026-11-17",
-      "type": "news",
-      "id": "2026-11-17-iran-brudna-bomba-waszyngton",
-      "lang": "pl",
-      "title": "Wywiad USA: Iran rozważa atak brudną bombą w Waszyngtonie",
-      "text": "Według amerykańskich urzędników Teheran przygotowuje warianty uderzenia bronią radiologiczną lub chemiczną w czołowych członków administracji Trumpa. Biały Dom zapewnia, że nie ma wiarygodnego zagrożenia, a sam atak nie jest uznawany za bliski.",
-      "src": "https://www.wishtv.com/news/politics/us-intel-finds-iran-planning-to-potentially-detonate-a-dirty-bomb-in-dc/",
-      "srcName": "WISH-TV / CNN"
-    },
-    {
-      "date": "2026-11-17",
-      "type": "photo",
-      "id": "2026-11-17-wm-04",
-      "title": "Drewniany dom, Charleston",
-      "by": "Walker Evans, 1936",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Frame_house_Charleston_Walker_Evans.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Frame_house_Charleston_Walker_Evans.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-17",
-      "type": "article",
-      "id": "2026-11-17-paris-photo-2026",
-      "lang": "en",
-      "title": "Najciekawsze zdjęcia z Paris Photo 2026",
-      "by": "Emily Dinsdale",
-      "text": "W Grand Palais ruszyły targi Paris Photo z 246 wystawcami z 38 krajów. Dazed wybiera perełki: od podglądanych przez okno łazienki nocnych klubów Merry Alpern po Masahisę Fukase i baśniową serię Viviane Sassen.",
-      "img": "https://images-prod.dazeddigital.com/1200/0-0-3000-2000/azure/dazed-prod/1450/9/1459300.jpg",
-      "src": "https://www.dazeddigital.com/art-photography/article/71342/1/paris-photo-art-fair-photography-2026-highlights-guide-grand-palais",
-      "srcName": "Dazed"
-    },
-    {
-      "date": "2026-11-17",
-      "type": "photo",
-      "id": "2026-11-17-wm-05",
-      "title": "Chłopcy-posłańcy na Broadwayu, Nowy Jork",
-      "by": "Lewis Hine, 1910",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/8/83/Typical_A.D.T._Boys._Broadway_near_40th_St.,_N.Y._LOC_nclc.03687.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Typical_A.D.T._Boys._Broadway_near_40th_St.,_N.Y._LOC_nclc.03687.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-17",
-      "type": "news",
-      "id": "2026-11-17-belweder-rozmowy-tk",
-      "lang": "pl",
-      "title": "Rozmowy o Trybunale w Belwederze bez KO i Lewicy",
-      "text": "Szef Kancelarii Prezydenta Zbigniew Bogucki spotkał się z przedstawicielami m.in. PSL, Polski 2050, PiS i Konfederacji w sprawie kryzysu w TK. Kolejna runda rozmów odbędzie się w środę.",
-      "src": "https://www.polsatnews.pl/wiadomosc/2026-11-16/spotkanie-ws-tk-szef-kancelarii-prezydenta-wskazal-sukces/",
-      "srcName": "Polsat News"
-    },
-    {
-      "date": "2026-11-17",
-      "type": "photo",
-      "id": "2026-11-17-wm-06",
-      "title": "Chłopiec-posłaniec telegrafu, Waco",
-      "by": "Lewis Hine, 1913",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Lewis_W._Hine_(American_-_(Messenger_Boy_for_Mackay_Telegraph_Company,_Waco,_Texas)_-_Google_Art_Project.jpg/1280px-Lewis_W._Hine_(American_-_(Messenger_Boy_for_Mackay_Telegraph_Company,_Waco,_Texas)_-_Google_Art_Project.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Lewis_W._Hine_(American_-_(Messenger_Boy_for_Mackay_Telegraph_Company,_Waco,_Texas)_-_Google_Art_Project.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-17",
-      "type": "news",
-      "id": "2026-11-17-ue-rozmowy-z-rosja-przedwczesne",
-      "lang": "pl",
-      "title": "Szefowie dyplomacji UE: rozmowy z Rosją o bezpieczeństwie przed rozejmem są przedwczesne",
-      "text": "Ministrowie podkreślali, że najpierw musi zostać zawarte zawieszenie broni w Ukrainie, a europejski zespół negocjacyjny tworzą m.in. Polska, Niemcy, Francja, Włochy i Wielka Brytania. UE przygotowuje też kolejny pakiet sankcji i nowe wpisy na listy za cyberataki oraz sabotaż.",
-      "src": "https://theprint.in/world/holding-talks-with-russia-on-europes-security-now-would-be-premature-eu-ministers-say/3100053/",
-      "srcName": "ThePrint / Reuters"
-    },
-    {
-      "date": "2026-11-17",
-      "type": "article",
-      "id": "2026-11-17-italian-star-wars-knockoffs",
-      "lang": "en",
-      "title": "Tanie włoskie podróbki „Gwiezdnych wojen”",
-      "by": "Colin Marshall",
-      "text": "Po sukcesie „Gwiezdnych wojen” włoskie studia, wprawione w spaghetti westernach, rzuciły się do kręcenia własnych kosmicznych oper – jak „StarCrash” z Davidem Hasselhoffem. Efekty specjalne za grosze nie mogły jednak konkurować z widowiskiem, którego publiczność zaczęła już oczekiwać.",
-      "img": "https://cdn8.openculture.com/2026/11/15222110/starwarscashin-1024x576.jpg",
-      "src": "https://www.openculture.com/2026/11/behold-the-gloriously-cheap-1970s-italian-knockoffs-inspired-by-star-wars.html",
-      "srcName": "Open Culture"
-    },
-    {
-      "date": "2026-11-17",
-      "type": "video",
-      "id": "2026-11-17-madonna-vogue",
-      "kind": "Teledysk · klasyka",
-      "title": "Madonna – „Vogue”",
-      "by": "reż. David Fincher (Propaganda Films)",
-      "text": "Czarno-biały klip nakręcony w dwa dni w Burbank w 1990 roku przenosi voguing z nowojorskich balów do estetyki hollywoodzkich portretów Horsta P. Horsta i George'a Hurrella. Fincher dostał za niego statuetkę MTV VMA za najlepszą reżyserię, a wideo zdobyło też nagrody za montaż i zdjęcia.",
-      "embed": {
-        "p": "yt",
-        "id": "GuJQSAiODqI"
-      },
-      "src": "https://en.wikipedia.org/wiki/Vogue_(song)",
-      "srcName": "Wikipedia"
-    },
-    {
-      "date": "2026-11-17",
-      "type": "news",
-      "id": "2026-11-17-trump-kim-shenzhen",
-      "lang": "pl",
-      "title": "Trump nie wyklucza spotkania z Kim Dzong Unem w Chinach",
-      "text": "Prezydent USA powiedział, że Xi Jinping może zaprosić przywódcę Korei Północnej do Shenzhen podczas szczytu APEC. W czwartek Trump ma się tam spotkać z Xi i Putinem.",
-      "src": "https://www.koreatimes.co.kr/world/20261117/trump-says-he-may-meet-with-kim-jong-un-while-in-china",
-      "srcName": "The Korea Times"
-    },
-    {
-      "date": "2026-11-17",
-      "type": "photo",
-      "id": "2026-11-17-wm-07",
-      "title": "Targ rybny przy Fulton Street, Manhattan",
-      "by": "Berenice Abbott, 1936",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/d/df/Fulton_Street_Fish_Market,_Manhattan_(NYPL_b13668355-482810).jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Fulton_Street_Fish_Market,_Manhattan_(NYPL_b13668355-482810).jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-17",
-      "type": "article",
-      "id": "2026-11-17-botanical-artists",
-      "lang": "en",
-      "title": "Ilustracja botaniczna jako lament nad tym, co tracimy",
-      "by": "Amy Levine-Kennedy",
-      "text": "W nowojorskim Society of Illustrators pokazano 50 nagrodzonych prac Amerykańskiego Stowarzyszenia Artystów Botanicznych. Drobiazgowe portrety roślin zachwycają, ale w czasach kryzysu klimatycznego oglądanie ich boli.",
-      "img": "https://storage.ghost.io/c/51/f8/51f871d8-b6be-4a73-b958-0ca4fff0110a/content/images/size/w1200/2026/11/x-herron_white-violets.jpg",
-      "src": "https://hyperallergic.com/botanical-artists-show-us-what-we-stand-to-lose/",
-      "srcName": "Hyperallergic"
-    },
-    {
-      "date": "2026-11-17",
-      "type": "photo",
-      "id": "2026-11-17-wm-08",
-      "title": "Tramwaj na West 23rd Street, Manhattan",
-      "by": "Berenice Abbott, 1936",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/e/eb/23rd_Street_Surface_Car,_West_23rd_Street,_Manhattan_(NYPL_b13668355-482557).jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:23rd_Street_Surface_Car,_West_23rd_Street,_Manhattan_(NYPL_b13668355-482557).jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-17",
-      "type": "news",
-      "id": "2026-11-17-abw-neonazisci-nastolatkowie",
-      "lang": "pl",
-      "title": "ABW zatrzymała trzech nastolatków powiązanych z neonazistami",
-      "text": "Licealiści z Wielkopolski i Kujaw mieli należeć do międzynarodowej grupy o charakterze terrorystycznym i planować wysadzenie domu znajomej osoby. Dwóch 17-latków trafiło do aresztu, a 16-latek do schroniska dla nieletnich.",
-      "src": "https://www.rmf24.pl/fakty/polska/news-abw-zatrzymalo-trzech-nastolatkow-planowali-atak,nIdn,1026250",
-      "srcName": "RMF24"
-    },
-    {
-      "date": "2026-11-17",
-      "type": "photo",
-      "id": "2026-11-17-wm-09",
-      "title": "Bezdomna matka z dzieckiem, Brawley",
-      "by": "Dorothea Lange, 1939",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Dorothea_Lange,_Homeless_mother_and_child_near_Brawley,_California,_1939.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Dorothea_Lange,_Homeless_mother_and_child_near_Brawley,_California,_1939.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-17",
-      "type": "news",
-      "id": "2026-11-17-iran-bahrajn-rubio",
-      "lang": "pl",
-      "title": "Rubio potępia irańskie ataki na Bahrajn",
-      "text": "Sekretarz stanu USA rozmawiał z szefem dyplomacji Bahrajnu po tym, jak tamtejsza obrona przechwyciła irańskie drony wymierzone w amerykański radar. Manama zażądała na forum ONZ natychmiastowego wstrzymania ataków.",
-      "src": "https://www.iranintl.com/en/202611173870",
-      "srcName": "Iran International"
-    },
-    {
-      "date": "2026-11-17",
-      "type": "article",
-      "id": "2026-11-17-sacred-ordinary-birmingham",
-      "lang": "en",
-      "title": "Świecące budki telefoniczne opowiadają historię praw obywatelskich",
-      "by": "Kate Mothes",
-      "text": "Studio 1504 rozstawiło w dzielnicy praw obywatelskich w Birmingham stare telewizory, skrzynki pocztowe i budki telefoniczne, które wieczorami ożywają i opowiadają historię miejsca. To odpowiedź na usuwanie federalnych tablic informacyjnych – zwiedzanie zaczyna się od SMS-a.",
-      "img": "https://www.thisiscolossal.com/wp-content/uploads/2026/11/sacred-ordinary-2.jpg",
-      "src": "https://www.thisiscolossal.com/2026/11/the-sacred-ordinary-1504-birmingham-civil-rights/",
-      "srcName": "Colossal"
-    },
-    {
-      "date": "2026-11-17",
-      "type": "video",
-      "id": "2026-11-17-ezra-collective-only-love",
-      "kind": "Teledysk · nagroda",
-      "title": "Ezra Collective feat. Pa Salieu – „Only Love”",
-      "by": "reż. Ebeneza Blanche (SMUGGLER)",
-      "text": "Dzień z życia młodego sprzedawcy wody w Lagos, złożony z winiet o przodkach, kulturze i wspólnocie, sfilmowanych na granicy dokumentu i malarskiego kadru. Klip zdobył nagrodę za najlepszą korekcję barwną (Best Colour Grading) na UK Music Video Awards 2026.",
-      "embed": {
-        "p": "yt",
-        "id": "3ziixar3gqI"
-      },
-      "img": "https://admin.promonews.tv/sites/default/files/styles/bmvd_list/public/Ezra%20Collective%20ft%20Pa%20Salieu%20%27Only%20Love%27%20by%20Ebeneza%20Blanche.png?itok=oCrQI4Lb",
-      "src": "https://www.promonews.tv/videos/2026/06/18/ezra-collective-ft-pa-salieu-only-love-ebeneza-blanche/95346",
-      "srcName": "Promonews"
-    },
-    {
-      "date": "2026-11-17",
-      "type": "news",
-      "id": "2026-11-17-l4-zmiany-od-stycznia",
-      "lang": "pl",
-      "title": "Od stycznia zwolnienie lekarskie tylko z jednego tytułu",
-      "text": "Od 2027 roku osoby pracujące w kilku miejscach dostaną L4 tylko dla wybranego zatrudnienia i będą musiały wskazać je płatnikowi zasiłku. Zmiana ma pozwolić np. przerwać pracę na etacie, a kontynuować lżejsze zlecenie.",
-      "src": "https://www.rmf24.pl/fakty/ekonomia/news-od-stycznia-rewolucja-w-wystawianiu-l4-zmiany-dla-osob-zatru,nIdn,1026240",
-      "srcName": "RMF24"
-    },
-    {
-      "date": "2026-11-17",
-      "type": "photo",
-      "id": "2026-11-17-wm-10",
-      "title": "Święto 4 lipca, wyspa St. Helena",
-      "by": "Marion Post Wolcott, 1939",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/2/29/A_Fourth_of_July_celebration._St._Helena_Island,_South_Carolina,_1939.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:A_Fourth_of_July_celebration._St._Helena_Island,_South_Carolina,_1939.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-17",
-      "type": "article",
-      "id": "2026-11-17-hoka-marni",
-      "lang": "en",
-      "title": "HOKA i Marni przerabiają biegowego klasyka",
-      "text": "Marni po raz drugi bierze na warsztat but HOKA – model Clifton 11 dostaje kraciastą wkładkę, metaliczne sznurówki i trójwymiarowy nadruk z silikonu. To przykład, jak techniczne obuwie sportowe staje się obiektem modowym.",
-      "img": "https://images-prod.dazeddigital.com/1200/0-837-2127-1418/azure/dazed-prod/1450/9/1459348.jpg",
-      "src": "https://www.dazeddigital.com/fashion/article/71347/1/hoka-and-marnis-latest-collaboration-gives-the-running-shoe-a-new-identity",
-      "srcName": "Dazed"
-    },
-    {
-      "date": "2026-11-17",
-      "type": "photo",
-      "id": "2026-11-17-wm-11",
-      "title": "Ulica w Corozal, Portoryko",
-      "by": "Jack Delano, 1941",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Jack_Delano_-_Corozal,_Puerto_Rico.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Jack_Delano_-_Corozal,_Puerto_Rico.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-17",
-      "type": "photo",
-      "id": "2026-11-17-wm-12",
-      "title": "Klasa szkolna, Waszyngton",
-      "by": "Frances Benjamin Johnston, 1899",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Classroom_with_students_and_teacher,_Washington,_D.C._LCCN2001703720.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Classroom_with_students_and_teacher,_Washington,_D.C._LCCN2001703720.jpg",
-      "srcName": "Wikimedia Commons"
     }
   ]
 }
