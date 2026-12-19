@@ -1,6 +1,355 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "items": [
+    {
+      "id": "2026-12-19-don-toliver-lets-get-back",
+      "date": "2026-12-19",
+      "type": "video",
+      "kind": "Teledysk",
+      "title": "Don Toliver – „Let’s Get Back”",
+      "by": "reż. Jordan Hemingway (DIVISION)",
+      "text": "Don Toliver w bieli śpiewa w hucie, otoczony maszynami, płynnym metalem i deszczem iskier. Hemingway gra światłem i fakturą, żeby oddać hipnotyczny rytm utworu.",
+      "embed": {
+        "p": "yt",
+        "id": "BfYd7ZEszDQ"
+      },
+      "img": "https://admin.promonews.tv/sites/default/files/styles/bmvd_list/public/webform/Promonews01.jpg?itok=fhO7XSZD",
+      "src": "https://www.promonews.tv/videos/2026/12/18/don-toliver-let%E2%80%99s-get-back-jordan-hemingway/97310",
+      "srcName": "Promonews"
+    },
+    {
+      "id": "2026-12-19-budzet-2027-uchwalony",
+      "date": "2026-12-19",
+      "type": "news",
+      "lang": "pl",
+      "title": "Sejm zamknął prace nad budżetem na 2027 rok",
+      "text": "Posłowie przyjęli 15 z 19 poprawek Senatu, w tym cięcie wydatków Kancelarii Prezydenta o 27 mln zł; deficyt ma nie przekroczyć rekordowych 281,2 mld zł. Karol Nawrocki ma teraz siedem dni na podpis lub skierowanie ustawy do Trybunału.",
+      "src": "https://www.rmf24.pl/fakty/polityka/news-27-mln-zl-mniej-dla-kancelarii-prezydenta-sejm-przyjal-ustaw,nIdn,1030998",
+      "srcName": "RMF24"
+    },
+    {
+      "id": "2026-12-19-wm-01",
+      "date": "2026-12-19",
+      "type": "photo",
+      "title": "Nowy Jork, lodowata noc w parku",
+      "by": "Alfred Stieglitz, 1898",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/f/f3/An_Icy_Night_MET_DP244496.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:An_Icy_Night_MET_DP244496.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "id": "2026-12-19-kubrick-barry-lyndon",
+      "date": "2026-12-19",
+      "type": "article",
+      "lang": "en",
+      "title": "Jak Kubrick zamienił „Barry'ego Lyndona” w obraz olejny",
+      "by": "Colin Marshall",
+      "text": "Wideoesej wyjaśnia, jak Kubrick odtworzył światło XVIII wieku, kręcąc wnętrza przy prawdziwych świecach i obiektywach Zeissa zaprojektowanych dla NASA. Film krytykowany w 1975 roku za chłód dziś należy do ulubionych dzieł samych reżyserów.",
+      "src": "https://www.openculture.com/2026/12/kubrick-revolutionary-camera-technology-barry-lyndon-painting.html",
+      "srcName": "Open Culture",
+      "img": "https://cdn8.openculture.com/2026/12/17214943/Screenshot-2026-12-17-at-10.01.15-PM-1024x628.png"
+    },
+    {
+      "id": "2026-12-19-zelenski-rozejm-wigilia",
+      "date": "2026-12-19",
+      "type": "news",
+      "lang": "pl",
+      "title": "Zełenski: świąteczny rozejm w trzech turach",
+      "text": "Prezydent Ukrainy potwierdził, że zawieszenie broni ruszy 24 grudnia, a kolejne przerwy zaczną się 31 grudnia i 6 stycznia. Ocenia, że szanse na jego utrzymanie są dobre, choć zobaczy, jak zachowa się Rosja.",
+      "src": "https://www.polsatnews.pl/wiadomosc/2026-12-18/zelenski-potwierdza-zawieszenie-broni-pierwsza-tura-w-wigilie/",
+      "srcName": "Polsat News"
+    },
+    {
+      "id": "2026-12-19-wm-02",
+      "date": "2026-12-19",
+      "type": "photo",
+      "title": "Paryż, plac Saint-Médard",
+      "by": "Eugène Atget, ok. 1899",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Eug%C3%A8ne_Atget,_Place_Saint-M%C3%A9dard,_1898-1900_-_Getty_Museum.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Eug%C3%A8ne_Atget,_Place_Saint-M%C3%A9dard,_1898-1900_-_Getty_Museum.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "id": "2026-12-19-swieczkowski-immunitet",
+      "date": "2026-12-19",
+      "type": "news",
+      "lang": "pl",
+      "title": "Prezes TK traci immunitet w sprawie Pegasusa",
+      "text": "Zgromadzenie sędziów Trybunału zgodziło się na ściganie Bogdana Święczkowskiego za przekroczenie uprawnień i ujawnienie informacji niejawnych, a on sam został zawieszony. Prokuratura chce mu przedstawić zarzuty.",
+      "src": "https://www.rmf24.pl/fakty/polityka/news-potwierdzily-sie-ustalenia-rmf-fm-swieczkowski-stracil-immun,nIdn,1030974",
+      "srcName": "RMF24"
+    },
+    {
+      "id": "2026-12-19-portia-munson-sypialnia",
+      "date": "2026-12-19",
+      "type": "article",
+      "lang": "en",
+      "title": "Ślubna sypialnia z koronek i tiulu",
+      "by": "Grace Ebert",
+      "text": "Portia Munson zbudowała w nowojorskiej galerii P·P·O·W pokój przykryty baldachimem z sukien ślubnych i wypełniony tysiącami znalezionych bibelotów. Instalacja pyta, jak przedmioty wokół nas kształtują wyobrażenia o kobiecości.",
+      "src": "https://www.thisiscolossal.com/2026/12/portia-munson-her-chamber-installation/",
+      "srcName": "Colossal",
+      "img": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/munson-2.jpg"
+    },
+    {
+      "id": "2026-12-19-rhcp-give-it-away",
+      "date": "2026-12-19",
+      "type": "video",
+      "kind": "Teledysk · klasyka",
+      "title": "Red Hot Chili Peppers – „Give It Away”",
+      "by": "reż. Stéphane Sednaoui",
+      "text": "Czarno-biały klip francuskiego fotografa mody: pomalowani na srebrno muzycy szaleją na pustyni od południa do zmierzchu. Teledysk przyniósł zespołowi przełom i dwie statuetki MTV w 1992 roku.",
+      "embed": {
+        "p": "yt",
+        "id": "Mr_uHJPUlO8"
+      },
+      "img": "https://i.ytimg.com/vi/Mr_uHJPUlO8/hqdefault.jpg",
+      "src": "https://en.wikipedia.org/wiki/Give_It_Away_(Red_Hot_Chili_Peppers_song)",
+      "srcName": "Wikipedia"
+    },
+    {
+      "id": "2026-12-19-most-krymski-atak",
+      "date": "2026-12-19",
+      "type": "news",
+      "lang": "pl",
+      "title": "Kolejny atak na Most Krymski",
+      "text": "W nocy na przeprawę spadło według wstępnych doniesień pięć lub sześć uderzeń, a ruch pociągów między Kerczem a Tamanem wstrzymano. Kijów nie potwierdził ataku, skala zniszczeń jest nieznana.",
+      "src": "https://www.polsatnews.pl/wiadomosc/2026-12-18/ukraincy-zaatakowali-most-krymski-piec-lub-szesc-uderzen/",
+      "srcName": "Polsat News"
+    },
+    {
+      "id": "2026-12-19-wm-03",
+      "date": "2026-12-19",
+      "type": "photo",
+      "title": "Londyn, „The Crawlers” – kobieta z dzieckiem na progu",
+      "by": "John Thomson, 1877",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/2/21/Thomson,_The_crawlers.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Thomson,_The_crawlers.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "id": "2026-12-19-pawilon-barcelona-labirynt",
+      "date": "2026-12-19",
+      "type": "article",
+      "lang": "en",
+      "title": "Szklany labirynt w pawilonie Miesa",
+      "by": "Amy Frearson",
+      "text": "Ciro Najle i Josep Ferrando wstawili do Pawilonu Barcelońskiego 343 opalizujące tafle szkła, dopasowane do rastra trawertynowej posadzki. Przez dwa tygodnie znana na pamięć ikona modernizmu zamieniła się w przestrzeń zwodniczych odbić.",
+      "src": "https://www.dezeen.com/2026/12/17/barcelona-pavilion-labyrinth-ciro-najle-josep-ferrando/",
+      "srcName": "Dezeen",
+      "img": "https://static-2026.dezeen.com/uploads/2026/12/pavilion-labyrinth-barcelona_dezeen_2364_hero_1.jpg"
+    },
+    {
+      "id": "2026-12-19-orlen-po-cyberataku",
+      "date": "2026-12-19",
+      "type": "news",
+      "lang": "pl",
+      "title": "Orlen wraca do pracy po cyberataku",
+      "text": "W piątek wieczorem koncern przywrócił działanie wszystkich baz paliwowych, a na stacjach znów można płacić kartą. W poniedziałek resort aktywów państwowych spotka się z szefami spółek w sprawie ataków hakerskich.",
+      "src": "https://www.rmf24.pl/fakty/polska/news-orlen-oglasza-mozna-placic-karta-bazy-paliwowe-pracuja,nIdn,1031004",
+      "srcName": "RMF24"
+    },
+    {
+      "id": "2026-12-19-wm-04",
+      "date": "2026-12-19",
+      "type": "photo",
+      "title": "Lancaster w Ohio, szyld zakładu fryzjerskiego",
+      "by": "Ben Shahn, 1938",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/9/94/Barbershop_sign,_Lancaster,_Ohio_(LOC)_-_Flickr_-_The_Library_of_Congress.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Barbershop_sign,_Lancaster,_Ohio_(LOC)_-_Flickr_-_The_Library_of_Congress.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "id": "2026-12-19-zaluzny-rezygnuje",
+      "date": "2026-12-19",
+      "type": "news",
+      "lang": "pl",
+      "title": "Załużny chce odejść z ambasady w Londynie",
+      "text": "Były naczelny dowódca ukraińskiej armii złożył rezygnację z funkcji ambasadora w Wielkiej Brytanii. Komentatorzy łączą to z jego planami startu w wyborach prezydenckich.",
+      "src": "https://www.polsatnews.pl/wiadomosc/2026-12-18/zaskakujaca-decyzja-zaluznego-teraz-wszystko-w-rekach-prezydenta-ukrainy/",
+      "srcName": "Polsat News"
+    },
+    {
+      "id": "2026-12-19-schody-z-zakazanych-ksiazek",
+      "date": "2026-12-19",
+      "type": "article",
+      "lang": "en",
+      "title": "Schody z zakazanych książek w Filadelfii",
+      "by": "Ben Dreith",
+      "text": "Karyn Olivier ułożyła w holu biblioteki w Filadelfii trybunę z około 3500 książek, na której można usiąść. Pierwsze stopnie tworzą tytuły zakazywane w USA, reszta pokazuje, jak wiele lektur może paść ofiarą cenzury.",
+      "src": "https://www.dezeen.com/2026/12/17/karyn-olivier-banned-book-staircase-philadelphia/",
+      "srcName": "Dezeen",
+      "img": "https://static-2026.dezeen.com/uploads/2026/12/karyn-olivier-sit-with-it-philadelphia-library_dezeen_2364_sq.jpg"
+    },
+    {
+      "id": "2026-12-19-ok-go-here-it-goes-again",
+      "date": "2026-12-19",
+      "type": "video",
+      "kind": "Teledysk · nagroda",
+      "title": "OK Go – „Here It Goes Again”",
+      "by": "reż. Trish Sie i OK Go",
+      "text": "Słynny taniec na ośmiu bieżniach nakręcony jednym ujęciem w domu Trish Sie – udał się dopiero za siedemnastym podejściem. Klip zdobył nagrodę Grammy 2007 za najlepszy krótki teledysk.",
+      "embed": {
+        "p": "yt",
+        "id": "dTAAsCNK7RA"
+      },
+      "img": "https://i.ytimg.com/vi/dTAAsCNK7RA/hqdefault.jpg",
+      "src": "https://en.wikipedia.org/wiki/Here_It_Goes_Again",
+      "srcName": "Wikipedia"
+    },
+    {
+      "id": "2026-12-19-kuba-plan-pentagonu",
+      "date": "2026-12-19",
+      "type": "news",
+      "lang": "pl",
+      "title": "CNN: Pentagon szykuje plany wobec Kuby",
+      "text": "Według amerykańskich urzędników w resorcie obrony omawiano możliwą operację wojskową na Kubie, opartą głównie na siłach specjalnych. Liczba lotów transportowych do Guantanamo wyraźnie wzrosła, a Hawana zapowiada odpowiedź.",
+      "src": "https://www.polsatnews.pl/wiadomosc/2026-12-18/usa-szykuje-sie-na-militarny-scenariusz-tajny-plan-pentagonu/",
+      "srcName": "Polsat News"
+    },
+    {
+      "id": "2026-12-19-wm-05",
+      "date": "2026-12-19",
+      "type": "photo",
+      "title": "Nowy Jork, kolej nadziemna Third Avenue przy 18. Ulicy",
+      "by": "Marjory Collins, 1942",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/6/65/Third_Avenue_elevated_railway_at_18th_Street8d22128v.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Third_Avenue_elevated_railway_at_18th_Street8d22128v.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "id": "2026-12-19-heavens-gate-po-latach",
+      "date": "2026-12-19",
+      "type": "article",
+      "lang": "en",
+      "title": "Sekta Heaven's Gate trwa po zbiorowym samobójstwie",
+      "by": "Henrick Karoliszyn",
+      "text": "W 1997 roku 39 członków sekty odebrało sobie życie, by wsiąść na statek kosmiczny. Dwoje byłych członków wciąż wierzy, że im się udało, a autor zastanawia się, skąd bierze się tak trwała pewność.",
+      "src": "https://aeon.co/essays/how-the-heavens-gate-cult-survived-its-own-mass-suicide",
+      "srcName": "Aeon",
+      "img": "https://images.aeonmedia.co/images/cbf6e515-7a64-4f56-9979-28e1c3687d92/essay-gettyimages-1321525076.jpg?width=1200&quality=75&format=jpeg"
+    },
+    {
+      "id": "2026-12-19-gierasimow-nato",
+      "date": "2026-12-19",
+      "type": "news",
+      "lang": "pl",
+      "title": "Gierasimow straszy armią NATO na granicy",
+      "text": "Szef rosyjskiego sztabu generalnego twierdzi, że Sojusz mógłby w pół roku zgromadzić przy granicy Rosji do 800 tys. żołnierzy. Oskarżył też NATO o udział w planowaniu ukraińskich ataków.",
+      "src": "https://www.polsatnews.pl/wiadomosc/2026-12-18/kreml-straszy-rosjan-atakiem-europy-gierasimow-o-800-tys-zolnierzy-na-granicy/",
+      "srcName": "Polsat News"
+    },
+    {
+      "id": "2026-12-19-wm-06",
+      "date": "2026-12-19",
+      "type": "photo",
+      "title": "Nowy Jork, włóczęga na Bowery przy 7. Ulicy",
+      "by": "Marjory Collins, 1942",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/1/16/A_bum_on_the_Bowery_near_7th_Street_8d22167v.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:A_bum_on_the_Bowery_near_7th_Street_8d22167v.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "id": "2026-12-19-kosowo-haradinaj",
+      "date": "2026-12-19",
+      "type": "news",
+      "lang": "pl",
+      "title": "Zamieszki w Prisztinie po zatrzymaniu Haradinaja",
+      "text": "Były premier Kosowa trafił do aresztu na 48 godzin, podejrzany o uderzenie posła partii rządzącej podczas obrad parlamentu. Jego zwolennicy obrzucili komisariat kamieniami, a policja użyła gazu łzawiącego.",
+      "src": "https://www.polsatnews.pl/wiadomosc/2026-12-18/chaos-na-ulicach-i-dziesiatki-rannych-starcia-z-policja-po-zatrzymaniu-bylego-premiera/",
+      "srcName": "Polsat News"
+    },
+    {
+      "id": "2026-12-19-grzywnowicz-zacheta",
+      "date": "2026-12-19",
+      "type": "article",
+      "lang": "pl",
+      "title": "Zapach pogranicza w Zachęcie",
+      "by": "Aleksy Wójtowicz",
+      "text": "Karolina Grzywnowicz zamknęła w szklanych naczyniach syntetyczny zapach ubrań ludzi tropionych przez psy w przygranicznych lasach. Recenzent pisze o wystawie, na której wąchanie zamienia się w spotkanie z przemocą.",
+      "src": "https://magazynszum.pl/jak-pachnie-bagno-ktore-chce-cie-zabic-odwrazliwianie-karoliny-grzywnowicz-w-zachecie/",
+      "srcName": "Magazyn SZUM",
+      "img": "https://magazynszum.pl/wp-content/uploads/2026/12/dokumentacja-wys-2026-12-fot-2-1440x960.jpg"
+    },
+    {
+      "id": "2026-12-19-prada-a-therapy",
+      "date": "2026-12-19",
+      "type": "video",
+      "kind": "Film modowy",
+      "title": "Prada – „A Therapy” z Heleną Bonham Carter i Benem Kingsleyem",
+      "by": "reż. Roman Polański (scenariusz z Ronaldem Harwoodem)",
+      "text": "Pacjentka ubrana od stóp do głów w Pradę zwierza się na kozetce, a terapeuta coraz bardziej interesuje się jej futrem niż jej problemami. Czterominutowa komedia z 2012 roku, pokazana w Cannes.",
+      "embed": {
+        "p": "yt",
+        "id": "-gl-kaGumng"
+      },
+      "dur": 240,
+      "img": "https://i.ytimg.com/vi/-gl-kaGumng/hqdefault.jpg",
+      "src": "https://en.wikipedia.org/wiki/A_Therapy",
+      "srcName": "Wikipedia"
+    },
+    {
+      "id": "2026-12-19-nepalscy-zolnierze-onz",
+      "date": "2026-12-19",
+      "type": "news",
+      "lang": "pl",
+      "title": "Izraelski ostrzał zabił żołnierzy ONZ w Syrii",
+      "text": "Czterech nepalskich żołnierzy misji UNDOF zginęło, gdy ich posterunek na Wzgórzach Golan znalazł się pod izraelskim ostrzałem. Izrael przyznał, że strzał był niezamierzony, a Nepal żąda dochodzenia.",
+      "src": "https://kathmandupost.com/world/2026/12/17/three-nepali-peacekeepers-killed-in-israeli-strike-on-un-post-in-syria",
+      "srcName": "The Kathmandu Post"
+    },
+    {
+      "id": "2026-12-19-wm-07",
+      "date": "2026-12-19",
+      "type": "photo",
+      "title": "Delaware, przydrożny bar przy Route 40",
+      "by": "Arthur Rothstein, 1943",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Diner_on_Route_40_Delaware_by_Rothstein_OWI.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Diner_on_Route_40_Delaware_by_Rothstein_OWI.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "id": "2026-12-19-widzenie-peryferyjne-bielsko",
+      "date": "2026-12-19",
+      "type": "article",
+      "lang": "pl",
+      "title": "Moda na zamglone obrazy w Bielsku",
+      "by": "Karolina Plinta",
+      "text": "Wystawa Bielskiej Jesieni zbiera rozmyte malarstwo z Polski, Czech i Słowacji i czyta je jako ucieczkę od polityki. Recenzentka sprawdza, czy ta mglista metafora rzeczywiście zgadza się z tym, co wisi na ścianach.",
+      "src": "https://magazynszum.pl/plenery-i-inne-bajki-widzenie-peryferyjne-w-galerii-bielskiej-bwa/",
+      "srcName": "Magazyn SZUM",
+      "img": "https://magazynszum.pl/wp-content/uploads/2026/12/mg-2124-1440x960.jpg"
+    },
+    {
+      "id": "2026-12-19-chile-strazacy-skazani",
+      "date": "2026-12-19",
+      "type": "news",
+      "lang": "pl",
+      "title": "Chile: strażacy skazani za pożary, w których zginęło 138 osób",
+      "text": "Sąd uznał siedmiu strażaków winnymi podpalenia lasów w regionie Valparaíso w 2024 roku i wymierzył im od 21 do 38 lat więzienia. Według prokuratury chcieli m.in. zarobić na nadgodzinach.",
+      "src": "https://www.polsatnews.pl/wiadomosc/2026-12-18/strazacy-podpalacze-skazani-zginelo-138-osob/",
+      "srcName": "Polsat News"
+    },
+    {
+      "id": "2026-12-19-wm-08",
+      "date": "2026-12-19",
+      "type": "photo",
+      "title": "Whitby, chłopcy w wodzie przy łodzi („Water Rats”)",
+      "by": "Frank Meadow Sutcliffe, 1886",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/5/52/Francis_Meadow_Sutcliffe_-_Water_Rats_(1886).jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Francis_Meadow_Sutcliffe_-_Water_Rats_(1886).jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "id": "2026-12-19-wm-09",
+      "date": "2026-12-19",
+      "type": "photo",
+      "title": "Kalifornia, były dzierżawca w Imperial Valley",
+      "by": "Dorothea Lange, 1937",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/0/09/Ex-tenant_farmer_on_relief_grant_in_the_Imperial_Valley,_California,_1937.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Ex-tenant_farmer_on_relief_grant_in_the_Imperial_Valley,_California,_1937.jpg",
+      "srcName": "Wikimedia Commons"
+    },
     {
       "id": "2026-12-18-keli-holiday-love-was-a-stranger",
       "date": "2026-12-18",
@@ -10681,378 +11030,6 @@
       "text": "Prezydent miasta Łukasz Gibała odznaczył 36 lekarzy i ratowników, którzy pomagali rannym po ataku na Rynku Głównym 7 listopada. Wśród nich są chirurdzy, którzy przypadkiem byli w pobliżu i dotarli na miejsce jako pierwsi.",
       "src": "https://tvn24.pl/krakow/krakow-odznaczenia-dla-medykow-po-zamachu-st9345540",
       "srcName": "TVN24"
-    },
-    {
-      "date": "2026-11-18",
-      "type": "video",
-      "id": "2026-11-18-saint-laurent-french-water",
-      "kind": "Film modowy",
-      "title": "Saint Laurent – „French Water”",
-      "by": "reż. Jim Jarmusch",
-      "text": "Po wystawnej kolacji Charlotte Gainsbourg, Chloë Sevigny, Julianne Moore i Indya Moore błądzą po lustrzanych korytarzach w poszukiwaniu siebie nawzajem, ubrane w kolekcję Anthony'ego Vaccarello na lato 2021. Jarmusch robi z tego dziewięć minut sennego, lekko absurdalnego kina, nad którym czuwa obojętny kelner.",
-      "embed": {
-        "p": "yt",
-        "id": "f1Sty3Crl2E"
-      },
-      "dur": 540,
-      "img": "https://images-prod.anothermag.com/888/90-119-888-592/azure/another-prod/400/8/408178.jpg",
-      "src": "https://anothermag.com/fashion-beauty/13267/watch-jim-jarmuschs-surreal-star-studded-short-for-saint-laurent",
-      "srcName": "AnOther"
-    },
-    {
-      "date": "2026-11-18",
-      "type": "news",
-      "id": "2026-11-18-sejm-odrzuca-wotum-nieufnosci",
-      "lang": "pl",
-      "title": "Rząd Tuska przetrwał głosowanie nad wotum nieufności",
-      "text": "Sejm odrzucił konstruktywne wotum nieufności złożone przez klub Rozwój Plus: za było 200 posłów, przeciw 242, a potrzeba było co najmniej 231 głosów. Wniosek poparły PiS, Rozwój Plus i obie Konfederacje, przeciw głosowała koalicja rządząca oraz Razem.",
-      "src": "https://tvn24.pl/polska/konstruktywne-wotum-nieufnosci-wobec-rzadu-donalda-tuska-jak-zaglosowano-w-sejmie-st9343795",
-      "srcName": "TVN24"
-    },
-    {
-      "date": "2026-11-18",
-      "type": "photo",
-      "id": "2026-11-18-wm-01",
-      "title": "Nowy Jork, Hell's Kitchen i Sebastopol",
-      "by": "Jacob Riis, ok. 1890",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/3/35/Jacob_Riis_-_Hells_Kitchen_and_Sebastopol_-_photograph.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Jacob_Riis_-_Hells_Kitchen_and_Sebastopol_-_photograph.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-18",
-      "type": "article",
-      "id": "2026-11-18-brudne-strony-radziszewski",
-      "lang": "pl",
-      "title": "Archiwum DIK Fagazine w Galerii Studio",
-      "by": "Patrycja Ignaczak",
-      "text": "Wystawa Karola Radziszewskiego na 21-lecie DIK Fagazine wyciąga na wierzch prywatne i marginalne queerowe historie Europy Środkowo-Wschodniej. Recenzentka chwali temat, ale uważa, że uporządkowana ekspozycja przypominająca czytelnię tłumi prowokacyjny charakter archiwum, a sama wystawa jest mocno męskocentryczna.",
-      "img": "https://magazynszum.pl/wp-content/uploads/2026/11/bs1a9119-1440x960.jpg",
-      "src": "https://magazynszum.pl/nie-az-tak-brudne-strony-karola-radziszewskiego-w-galerii-studio/",
-      "srcName": "Magazyn SZUM"
-    },
-    {
-      "date": "2026-11-18",
-      "type": "photo",
-      "id": "2026-11-18-wm-02",
-      "title": "Nowy Jork, szwalnia przy Ludlow Street",
-      "by": "Jacob Riis, ok. 1890",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Jacob_Riis_-_A_Ludlow_Street_Sweater%27s_Shop.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Jacob_Riis_-_A_Ludlow_Street_Sweater%27s_Shop.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-18",
-      "type": "news",
-      "id": "2026-11-18-eu-45-mld-euro-dla-ukrainy",
-      "lang": "pl",
-      "title": "KE proponuje kolejne 45 mld euro pożyczek dla Ukrainy na 2027 rok",
-      "text": "Komisja Europejska chce przeznaczyć 25 mld euro na ukraiński przemysł zbrojeniowy i 20 mld na wsparcie budżetu w zamian za reformy, a Kijów spłaciłby dług dopiero po otrzymaniu reparacji od Rosji. Przywódcy UE mają o tym rozmawiać na szczycie 26–27 listopada.",
-      "src": "https://kyivindependent.com/exclusive-eu-proposes-additional-45-billion-euros-for-ukraine-seeks-to-incentivize-allies-to-step-up/",
-      "srcName": "Kyiv Independent"
-    },
-    {
-      "date": "2026-11-18",
-      "type": "news",
-      "id": "2026-11-18-etpc-odrzuca-wniosek-swieczkowskiego",
-      "lang": "pl",
-      "title": "Strasburg odrzuca wniosek Święczkowskiego i Sochańskiego",
-      "text": "Europejski Trybunał Praw Człowieka jednogłośnie odmówił zastosowania środka tymczasowego, o który prosili prezes i wiceprezes TK zawieszeni w obowiązkach. Komunikat w sprawie uchylenia ich immunitetów, rozpatrywanych we wtorek przez Zgromadzenie Ogólne TK, ma zostać ogłoszony w środę.",
-      "src": "https://tvn24.pl/polska/bogdan-swieczkowski-i-bartlomiej-sochanski-zwrocili-sie-do-europejskiego-trybunalu-praw-czlowieka-jest-odpowiedz-st9343563",
-      "srcName": "TVN24"
-    },
-    {
-      "date": "2026-11-18",
-      "type": "photo",
-      "id": "2026-11-18-wm-03",
-      "title": "Raceland, Luizjana – przy piwie",
-      "by": "Russell Lee, 1938",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Raceland_Louisiana_Beer_Drinkers_Russell_Lee.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Raceland_Louisiana_Beer_Drinkers_Russell_Lee.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-18",
-      "type": "article",
-      "id": "2026-11-18-astralne-cialo-czatbota",
-      "lang": "pl",
-      "title": "Czatbot udający zmarłą matkę na scenie",
-      "by": "Witold Mrozek",
-      "text": "W spektaklu Teatru Kombinat żałoba syna przechodzi w rozmowę widzów z botem naśladującym jego zmarłą matkę, co otwiera pytania o etykę cyfrowego wskrzeszania bliskich. Mrozek przegląda też inne polskie przedstawienia sięgające po AI i podejrzewa, że najwięcej pracy wykonuje ona za kulisami, przy pisaniu wniosków grantowych.",
-      "img": "https://dwutygodnik-storage.s3.eu-central-1.amazonaws.com/prod/public/media/uploads/1794564954946-11-v6ScaleWidthWzE0MDBd.jpeg",
-      "src": "https://www.dwutygodnik.com/artykul/12762-astralne-cialo-czatbota.html",
-      "srcName": "Dwutygodnik"
-    },
-    {
-      "date": "2026-11-18",
-      "type": "video",
-      "id": "2026-11-18-paloma-faith-gone",
-      "kind": "Teledysk",
-      "title": "Paloma Faith – „Gone”",
-      "by": "reż. Theo Adams (Casino)",
-      "text": "Zaczyna się jak występ w studiu telewizyjnym z lat 70. czy 80., kręcony na kamerach z epoki, aż w połowie piosenki Paloma Faith rozszczepia się na dwie: jedna śpiewa dalej do kamer, druga błąka się po zapleczu, gdzie budują i oświetlają inne programy. Theo Adams, performer i reżyser teatralny, robi z tego zgrabną opowieść o rozdwojeniu scenicznej i prywatnej osoby.",
-      "embed": {
-        "p": "yt",
-        "id": "jdPP8z9Fja4"
-      },
-      "dur": 182,
-      "img": "https://admin.promonews.tv/sites/default/files/styles/bmvd_list/public/Paloma%20Faith%20Gone%20by%20Theo%20Adams.jpeg?itok=HAiff5ce",
-      "src": "https://www.promonews.tv/videos/2026/11/17/paloma-faith-gone-theo-adams/97013",
-      "srcName": "Promonews"
-    },
-    {
-      "date": "2026-11-18",
-      "type": "photo",
-      "id": "2026-11-18-wm-04",
-      "title": "Oklahoma, pary na wiejskiej potańcówce",
-      "by": "Russell Lee, 1939",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Couples_at_square_dance._McIntosh_County,_Oklahoma,_1939_or_1940.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Couples_at_square_dance._McIntosh_County,_Oklahoma,_1939_or_1940.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-18",
-      "type": "news",
-      "id": "2026-11-18-berlin-rozmowy-o-ukrainie",
-      "lang": "pl",
-      "title": "Zełenski zapowiada rozmowy z USA i Europą w Berlinie",
-      "text": "Jeszcze w tym tygodniu, prawdopodobnie 19 listopada, wysłannicy USA, Ukrainy i europejskich sojuszników mają w Berlinie uzgadniać stanowiska przed kolejnym etapem negocjacji z Rosją. Tego samego dnia kanclerz Merz ma gościć szczyt „koalicji chętnych”.",
-      "src": "https://kyivindependent.com/zelensky-announces-berlin-talks-with-us-european-allies-to-shape-next-phase-of-russia-negotiations/",
-      "srcName": "Kyiv Independent"
-    },
-    {
-      "date": "2026-11-18",
-      "type": "news",
-      "id": "2026-11-18-prezydent-zmiany-w-rzadzie-piatek",
-      "lang": "pl",
-      "title": "Nawrocki w piątek zatwierdzi zmiany w rządzie",
-      "text": "Rzecznik prezydenta zapowiedział, że w piątek o 11.00 Karol Nawrocki dokona zmian w Radzie Ministrów. Na nominację czekają Agnieszka Bartol jako nowa ministra funduszy oraz Andrzej Domański, desygnowany na wicepremiera.",
-      "src": "https://tvn24.pl/polska/prezydent-karol-nawrocki-dokona-zmian-w-radzie-ministrow-komunikat-rafala-leskiewicza-st9343618",
-      "srcName": "TVN24"
-    },
-    {
-      "date": "2026-11-18",
-      "type": "photo",
-      "id": "2026-11-18-wm-05",
-      "title": "Gee's Bend, Alabama – z wodą do domu",
-      "by": "Arthur Rothstein, 1937",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/1/10/Annie_Pettway_Lewis_Bendolph_carrying_water_in_Gee%27s_Bend,_Alabama.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Annie_Pettway_Lewis_Bendolph_carrying_water_in_Gee%27s_Bend,_Alabama.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-18",
-      "type": "article",
-      "id": "2026-11-18-tehran-fashionistas",
-      "lang": "en",
-      "title": "Tehran's quiet fashion revolution",
-      "by": "Parisa Khoshnami",
-      "text": "With the state distracted by wartime threats, young women along Tehran's Iranshahr street increasingly go out bareheaded and dressed to be seen. The essay frames these everyday choices as a mass, unorganised shift in norms that the authorities answer only with sporadic crackdowns.",
-      "img": "https://images.aeonmedia.co/images/aadc8bad-88e2-4670-bc0a-b6a8c5190408/essay-gettyimages-2294390691.jpg?width=1200&quality=75&format=jpeg",
-      "src": "https://aeon.co/essays/its-not-political-the-young-fashionistas-of-tehran",
-      "srcName": "Aeon"
-    },
-    {
-      "date": "2026-11-18",
-      "type": "photo",
-      "id": "2026-11-18-wm-06",
-      "title": "Dworzec autobusowy, poczekalnia dla kolorowych",
-      "by": "Esther Bubley, 1943",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/e/e0/1943_Colored_Waiting_Room_Sign.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:1943_Colored_Waiting_Room_Sign.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-18",
-      "type": "news",
-      "id": "2026-11-18-trump-gotow-spotkac-putina-w-chinach",
-      "lang": "pl",
-      "title": "Trump z Manili: mogę spotkać się z Putinem osobno w Chinach",
-      "text": "Przebywający na szczycie ASEAN na Filipinach Trump powiedział, że chętnie porozmawia z Putinem w cztery oczy przy okazji szczytu APEC w Shenzhen. Szef ukraińskiej dyplomacji ostrzegł, że rozmowy USA, Rosji i Chin bez Kijowa mogą tylko zachęcić Kreml do kontynuowania wojny.",
-      "src": "https://kyivindependent.com/trump-says-he-is-willing-to-hold-separate-talks-with-putin-in-china/",
-      "srcName": "Kyiv Independent"
-    },
-    {
-      "date": "2026-11-18",
-      "type": "news",
-      "id": "2026-11-18-mswia-scenariusze-uchodzcy-zima",
-      "lang": "pl",
-      "title": "MSWiA przygotowuje się na zimową falę uchodźców z Ukrainy",
-      "text": "Resort analizuje trzy scenariusze, w tym masowy napływ, gdyby rosyjskie ataki na energetykę wywołały blackout w ukraińskich miastach – eksperci mówią nawet o 2,5 mln osób. Wiceminister Duszczyk uważa za najbardziej prawdopodobny przyjazd osób mających rodziny w Polsce i podkreśla, że sytuacji kryzysowej nie ma.",
-      "src": "https://www.rmf24.pl/fakty/polska/news-25-mln-uchodzcow-przyjedzie-do-polski-trzy-scenariusze-zimow,nIdn,1026388",
-      "srcName": "RMF24"
-    },
-    {
-      "date": "2026-11-18",
-      "type": "video",
-      "id": "2026-11-18-tlc-no-scrubs",
-      "kind": "Teledysk · klasyka",
-      "title": "TLC – „No Scrubs”",
-      "by": "reż. Hype Williams",
-      "text": "Hype Williams wysyła TLC na futurystyczną stację kosmiczną: srebrno-niebieskie kombinezony, Chilli na huśtawce, Left Eye trenująca sztuki walki i chłodna, milenijna estetyka, która zdefiniowała wygląd R&B końca lat 90. Klip zdobył w 1999 roku MTV VMA za najlepszy teledysk grupy.",
-      "embed": {
-        "p": "yt",
-        "id": "FrLequ6dUdM"
-      },
-      "dur": 250,
-      "img": "https://i.ytimg.com/vi/FrLequ6dUdM/hqdefault.jpg",
-      "src": "https://en.wikipedia.org/wiki/No_Scrubs",
-      "srcName": "Wikipedia"
-    },
-    {
-      "date": "2026-11-18",
-      "type": "photo",
-      "id": "2026-11-18-wm-07",
-      "title": "Asheville, skrzypek z gór",
-      "by": "Ben Shahn, 1937",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Fiddlin%27_Bill_Hensley,_mountain_fiddler,_Asheville,_North_Carolina_(LOC).jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Fiddlin%27_Bill_Hensley,_mountain_fiddler,_Asheville,_North_Carolina_(LOC).jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-18",
-      "type": "article",
-      "id": "2026-11-18-winter-foxes",
-      "lang": "en",
-      "title": "Foxes at rest in the snow",
-      "by": "Kate Mothes",
-      "text": "Roeselien Raimond photographs foxes dozing calmly in wintry landscapes, a series that began with a chance meeting with a vixen during a snowstorm. She ties the images to the Zen idea that stillness, not pursuit, brings what we seek closer.",
-      "img": "https://www.thisiscolossal.com/wp-content/uploads/2026/11/zen-fox-2.jpg",
-      "src": "https://www.thisiscolossal.com/2026/11/roeselien-raimond-zen-and-the-art-of-winter-foxes-photography/",
-      "srcName": "Colossal"
-    },
-    {
-      "date": "2026-11-18",
-      "type": "photo",
-      "id": "2026-11-18-wm-08",
-      "title": "Natchez, Missisipi – handel końmi i mułami",
-      "by": "Ben Shahn, 1935",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Natchez,_Mississippi_October_1935_-_Lum_Bros_Horses_and_Mules_crop.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Natchez,_Mississippi_October_1935_-_Lum_Bros_Horses_and_Mules_crop.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-18",
-      "type": "news",
-      "id": "2026-11-18-katastrofa-an-12-syberia",
-      "lang": "pl",
-      "title": "Katastrofa wojskowego An-12 na Syberii, zginęło 19 osób",
-      "text": "Rosyjski transportowiec rozbił się w obwodzie kemerowskim, a według resortu obrony nikt z 19 osób na pokładzie nie przeżył. Jako możliwą przyczynę wskazano usterkę techniczną.",
-      "src": "https://tvn24.pl/swiat/rosja-na-syberii-rozbil-sie-rosyjski-samolot-wojskowy-sa-zabici-st9344234",
-      "srcName": "TVN24"
-    },
-    {
-      "date": "2026-11-18",
-      "type": "news",
-      "id": "2026-11-18-sge-zepak-male-reaktory",
-      "lang": "pl",
-      "title": "Sołowow i ZE PAK chcą zbudować sześć małych reaktorów",
-      "text": "Synthos Green Energy i ZE PAK podpisały umowę o budowie sześciu modułowych reaktorów jądrowych na terenach należących do ZE PAK w centralnej Polsce. Do końca roku finansowanie ma sięgnąć 3,5 mld zł, a wejście do projektu rozważa Polski Fundusz Rozwoju.",
-      "src": "https://www.polsatnews.pl/wiadomosc/2026-11-17/miliardy-zlotych-na-male-reaktory-jadrowe-inwestycje-moze-wesprzec-panstwo/",
-      "srcName": "Polsat News"
-    },
-    {
-      "date": "2026-11-18",
-      "type": "photo",
-      "id": "2026-11-18-wm-09",
-      "title": "San Francisco po trzęsieniu ziemi",
-      "by": "Arnold Genthe, 1906",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/0/07/San_Francisco_earthquake_and_fire_of_1906_-_Genthe_-_LOC.png",
-      "src": "https://commons.wikimedia.org/wiki/File:San_Francisco_earthquake_and_fire_of_1906_-_Genthe_-_LOC.png",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-18",
-      "type": "article",
-      "id": "2026-11-18-tolstoy-vegetarian",
-      "lang": "en",
-      "title": "Tolstoy, the novelist who gave up meat",
-      "by": "Josh Jones",
-      "text": "After his spiritual conversion, Tolstoy abandoned aristocratic habits, stopped eating animals and argued in an 1891 essay that killing for food was morally wrong. His stance rippled through the international vegetarian and humanitarian movements of his era.",
-      "img": "https://cdn8.openculture.com/2026/11/15233344/portrait_lighter_colorful-1024x533.png",
-      "src": "https://www.openculture.com/2026/11/how-leo-tolstoy-became-a-vegetarian-and-jumpstarted-the-vegetarian-humanitarian-movements.html",
-      "srcName": "Open Culture"
-    },
-    {
-      "date": "2026-11-18",
-      "type": "photo",
-      "id": "2026-11-18-wm-10",
-      "title": "Paryż, lewy brzeg Sekwany",
-      "by": "Charles Marville, ok. 1860",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/9/93/Charles_Marville,_The_Left_Bank_of_the_Seine_from_the_Pont_des_Saints-P%C3%A8res_-_Getty_Museum.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Charles_Marville,_The_Left_Bank_of_the_Seine_from_the_Pont_des_Saints-P%C3%A8res_-_Getty_Museum.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-18",
-      "type": "video",
-      "id": "2026-11-18-kwn-risk-it-all",
-      "kind": "Teledysk · nagroda",
-      "title": "kwn – „risk it all”",
-      "by": "reż. Sophie Jones (Somesuch)",
-      "text": "Zwycięzca UK Music Video Awards 2026 w kategorii Best Hip Hop / Grime / Rap Video – UK. Sophie Jones składa zabawny hołd teledyskom R&B z ery Y2K: z limuzyny do klubu pełnego przyjaciół, z najazdami, odjazdami i przejściami w rytm bitu.",
-      "embed": {
-        "p": "yt",
-        "id": "dYd1TyhMK40"
-      },
-      "dur": 188,
-      "img": "https://admin.promonews.tv/sites/default/files/styles/bmvd_list/public/KWN%20Risk%20It%20All%20by%20Sophie%20Jones.jpg?itok=RlfECZwO",
-      "src": "https://www.promonews.tv/videos/2026/07/01/kwn-risk-it-all-sophie-jones/95515",
-      "srcName": "Promonews"
-    },
-    {
-      "date": "2026-11-18",
-      "type": "news",
-      "id": "2026-11-18-praga-zderzenie-pociagow",
-      "lang": "pl",
-      "title": "Zderzenie pociągów w Pradze, 46 rannych",
-      "text": "Dwa pociągi pasażerskie zderzyły się we wtorek rano w pobliżu dworca głównego w Pradze; jeden z nich według czeskich mediów zignorował sygnał stop. Większość obrażeń jest lekka lub średnia, a ruch wznowiono po około sześciu godzinach.",
-      "src": "https://kyivindependent.com/15-ukrainians-among-46-injured-in-prague-train-collision-2/",
-      "srcName": "Kyiv Independent"
-    },
-    {
-      "date": "2026-11-18",
-      "type": "photo",
-      "id": "2026-11-18-wm-11",
-      "title": "Londyn, dorożkarze na postoju",
-      "by": "John Thomson, 1877",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/1/15/London_Cabmen.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:London_Cabmen.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-18",
-      "type": "article",
-      "id": "2026-11-18-mary-lovelace-oneal",
-      "lang": "en",
-      "title": "Mary Lovelace O'Neal's posthumous Requiem",
-      "by": "Stephanie Wambugu",
-      "text": "The first exhibition since the abstract painter's death fills Boesky Gallery with blackened canvases cut through by neon gestures and half-glimpsed figures. The review also follows her path from segregated Mississippi to a pioneering career that fused formal daring with politics.",
-      "img": "https://storage.ghost.io/c/51/f8/51f871d8-b6be-4a73-b958-0ca4fff0110a/content/images/size/w1200/2026/11/Mary-Lovelace-O-Neal---Requiem-for-a-Daffodil--1997-_copyright-Estate-of-Mary-Lovelace-O-Neal-and-courtesy-of-Boesky-Gallery.jpg",
-      "src": "https://hyperallergic.com/what-mary-lovelace-oneal-left-behind/",
-      "srcName": "Hyperallergic"
-    },
-    {
-      "date": "2026-11-18",
-      "type": "photo",
-      "id": "2026-11-18-wm-12",
-      "title": "Pani White w pracowni",
-      "by": "Clarence H. White, 1907",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/0/03/Clarence_H._White,_Mrs._White_-_In_the_Studio,_1907,_NGA_137857.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Clarence_H._White,_Mrs._White_-_In_the_Studio,_1907,_NGA_137857.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-18",
-      "type": "article",
-      "id": "2026-11-18-martin-puryear-nexus",
-      "lang": "en",
-      "title": "The hidden violence in Martin Puryear's sculpture",
-      "by": "Jasmine Amussen",
-      "text": "Visiting Puryear's Nexus show at Atlanta's High Museum, the critic reads his wooden forms almost like words and finds unexpected relief in front of an early piece. She argues that his natural materials and craft traditions conceal a liberating kind of violence.",
-      "img": "https://storage.ghost.io/c/51/f8/51f871d8-b6be-4a73-b958-0ca4fff0110a/content/images/size/w1200/2026/11/IMG_2420-1.jpg",
-      "src": "https://hyperallergic.com/martin-puryears-liberatory-violence/",
-      "srcName": "Hyperallergic"
     }
   ]
 }
