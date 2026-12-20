@@ -1,6 +1,345 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "items": [
+    {
+      "id": "2026-12-20-saint-laurent-french-water",
+      "date": "2026-12-20",
+      "type": "video",
+      "kind": "Film modowy",
+      "title": "Saint Laurent – „French Water” z Charlotte Gainsbourg i Julianne Moore",
+      "by": "reż. Jim Jarmusch",
+      "text": "Ostatni goście kolacji krążą wśród luster, zmieniają stroje i mijają się w równoległych wersjach tego samego wieczoru, a wszystko obserwuje kelner. Jarmusch nakręcił ten senny kryminał dla kolekcji Saint Laurent na lato 2021, z Chloë Sevigny i Indyą Moore w obsadzie.",
+      "embed": {
+        "p": "yt",
+        "id": "f1Sty3Crl2E"
+      },
+      "dur": 540,
+      "img": "https://www.nowness.com/media/r0ihudvi/french-water-saint-laurent-summer-21-jim-jarmusch.jpg",
+      "src": "https://www.nowness.com/films/french-water-saint-laurent-summer-21-jim-jarmusch/",
+      "srcName": "NOWNESS"
+    },
+    {
+      "id": "2026-12-20-ormuz-plonace-tankowce",
+      "date": "2026-12-20",
+      "type": "news",
+      "lang": "pl",
+      "title": "Płonące tankowce w cieśninie Ormuz",
+      "text": "Irańska Gwardia Rewolucyjna twierdzi, że cztery tankowce zapaliły się po przeładunku ropy z innych statków; wcześniej irańska telewizja mówiła o dwóch jednostkach, które weszły na miny poza wyznaczonym szlakiem. Reuters nie zdołał potwierdzić tych informacji.",
+      "src": "https://www.polsatnews.pl/wiadomosc/2026-12-19/ogien-w-ciesnienie-ormuz-plona-cztery-tankowce/",
+      "srcName": "Polsat News"
+    },
+    {
+      "id": "2026-12-20-wm-01",
+      "date": "2026-12-20",
+      "type": "photo",
+      "title": "Eldorado (Illinois), kino Grand",
+      "by": "Arthur Rothstein, 1939",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Eldorado_IL_Grand_1939.jpg/1280px-Eldorado_IL_Grand_1939.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Eldorado_IL_Grand_1939.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "id": "2026-12-20-mike-leigh-dwutygodnik",
+      "date": "2026-12-20",
+      "type": "article",
+      "lang": "pl",
+      "title": "Mike Leigh żegna się z kinem",
+      "text": "Karolina Kosińska przy okazji powrotu na ekrany „Sekretów i kłamstw” przygląda się całej drodze twórczej Mike'a Leigh, który zapowiedział, że „Tender Loving Care” będzie jego ostatnim filmem. Tekst opisuje jego społeczny realizm i metodę pracy, w której scenariusz rodzi się z długich improwizacji z aktorami.",
+      "src": "https://www.dwutygodnik.com/artykul/12842-cala-zlozonosc-swiata.html",
+      "srcName": "Dwutygodnik"
+    },
+    {
+      "id": "2026-12-20-protesty-tel-awiw",
+      "date": "2026-12-20",
+      "type": "news",
+      "lang": "pl",
+      "title": "Największy protest przeciw rządowi Eisenkota",
+      "text": "Ponad 8 tys. osób demonstrowało w Tel Awiwie, blokując drogę i tory; w starciach rannych zostało 29 policjantów, a ponad 20 osób zatrzymano. Benjamin Netanjahu zapowiedział w nagraniu dalsze protesty aż do upadku gabinetu.",
+      "src": "https://polsatnews.pl/wiadomosc/2026-12-20/gwaltowne-zamieszki-w-tel-awiwie-netanjahu-zapowiada-dalsze-protesty",
+      "srcName": "Polsat News"
+    },
+    {
+      "id": "2026-12-20-wm-02",
+      "date": "2026-12-20",
+      "type": "photo",
+      "title": "Woodstock (Vermont), centrum miasteczka w śnieżną noc",
+      "by": "Marion Post Wolcott, 1940",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/3/30/Center_of_town._Woodstock,_Vermont._%22Snowy_night%22_LOC_3549665666.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Center_of_town._Woodstock,_Vermont._%22Snowy_night%22_LOC_3549665666.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "id": "2026-12-20-wm-03",
+      "date": "2026-12-20",
+      "type": "photo",
+      "title": "Londyn, dorożkarze na postoju",
+      "by": "John Thomson, 1877",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/1/15/London_Cabmen.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:London_Cabmen.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "id": "2026-12-20-zaporoze-ataki",
+      "date": "2026-12-20",
+      "type": "news",
+      "lang": "pl",
+      "title": "Cztery rosyjskie ataki na Zaporoże w jeden dzień",
+      "text": "W sobotnich nalotach zginęły trzy osoby, a co najmniej dziesięć zostało rannych; trafiony został m.in. wieżowiec mieszkalny. Do pierwszego z trzech świątecznych rozejmów zostało kilka dni.",
+      "src": "https://www.polsatnews.pl/wiadomosc/2026-12-19/koszmarna-sobota-w-zaporozu-rosjanie-atakowali-przez-caly-dzien-sa-ofiary/",
+      "srcName": "Polsat News"
+    },
+    {
+      "id": "2026-12-20-gruppa-szum",
+      "date": "2026-12-20",
+      "type": "article",
+      "lang": "pl",
+      "title": "Gruppa: buntownicy z czasów stanu wojennego",
+      "text": "Borysław Czyżak w eseju opartym na swojej nowej książce opowiada, jak młodzi artyści skupieni wokół Gruppy odpowiedzieli na stan wojenny absurdem i prowokacją. Bohaterami są m.in. Marek Sobczyk, Ryszard Woźniak i Ewa Piechowska, a w tle — pierwsze wystawy w Warszawie i Lublinie oraz walka z cenzurą.",
+      "src": "https://magazynszum.pl/gruppa-buntownicy-sztuki/",
+      "srcName": "Magazyn SZUM",
+      "img": "https://magazynszum.pl/wp-content/uploads/2026/12/1.03-1440x1455.jpg"
+    },
+    {
+      "id": "2026-12-20-wm-04",
+      "date": "2026-12-20",
+      "type": "photo",
+      "title": "Rome (Georgia), segregacyjny szyld na dworcu Greyhound",
+      "by": "Esther Bubley, 1943",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/1943_Colored_Waiting_Room_Sign.jpg/1280px-1943_Colored_Waiting_Room_Sign.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:1943_Colored_Waiting_Room_Sign.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "id": "2026-12-20-michelle-kash-messin-around",
+      "date": "2026-12-20",
+      "type": "video",
+      "kind": "Teledysk",
+      "title": "Michelle Kash – „Messin Around”",
+      "by": "reż. Amabelle Morning i Sophia Terranova",
+      "text": "Klip zaczyna się jak kaseta z aerobikiem z lat 80., a potem zamienia w coraz bardziej zażarty trening z chłopakiem. Reżyserki bawią się estetyką ejtisowego popu, a Morning odpowiada też za stylizacje.",
+      "embed": {
+        "p": "yt",
+        "id": "TAKJKz431Ik"
+      },
+      "img": "https://admin.promonews.tv/sites/default/files/styles/bmvd_list/public/TAKJKz431Ik.jpg?itok=0p-dNRCp",
+      "src": "https://www.promonews.tv/videos/2026/12/15/michelle-kash-messin-around-amabelle-morning-sophia-terranova/97264",
+      "srcName": "Promonews"
+    },
+    {
+      "id": "2026-12-20-sondaz-bloki",
+      "date": "2026-12-20",
+      "type": "news",
+      "lang": "pl",
+      "title": "Sondaż: koalicja minimalnie przed blokiem prawicy",
+      "text": "W badaniu Pollstera dla „Super Expressu” wspólna lista obecnej koalicji dostała 48,4 proc., a zjednoczona prawica 44,1 proc.; Razem – 7,5 proc. Inne grudniowe sondaże (IBRiS, CBOS) wypadają dla rządu gorzej.",
+      "src": "https://rp.pl/polityka/art45661311-koalicja-rzadzaca-przez-prawica-sondaz-ujawnia-poparcie-dla-hipotetycznych-blokow",
+      "srcName": "Rzeczpospolita"
+    },
+    {
+      "id": "2026-12-20-wm-05",
+      "date": "2026-12-20",
+      "type": "photo",
+      "title": "Charleston (Karolina Południowa), drewniany dom",
+      "by": "Walker Evans, 1936",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Frame_house_Charleston_Walker_Evans.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Frame_house_Charleston_Walker_Evans.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "id": "2026-12-20-dezeen-best-designs-2026",
+      "date": "2026-12-20",
+      "type": "article",
+      "lang": "en",
+      "title": "Najlepsze projekty 2026 roku według Dezeen",
+      "text": "Redaktorzy Dezeen wybrali swoje ulubione projekty mijającego roku — od dmuchanego fotela IKEA na stalowej ramie po klockową replikę Sagrada Família. Na liście jest też samonaprawiająca się sukienka z żywej grzybni i elektryczny Jaguar Type 01.",
+      "src": "https://www.dezeen.com/2026/12/17/best-designs-2026-review/",
+      "srcName": "Dezeen",
+      "img": "https://static-2026.dezeen.com/uploads/2026/04/ikea-inflatable-chair-milan-design-week-ps-collection_dezeen_2364_col_4.jpg"
+    },
+    {
+      "id": "2026-12-20-mfw-rady-dla-polski",
+      "date": "2026-12-20",
+      "type": "news",
+      "lang": "pl",
+      "title": "MFW: Polska potrzebuje ostrej korekty finansów",
+      "text": "Fundusz szacuje, że deficyt trzeci rok z rzędu przekroczy 6 proc. PKB, i zaleca dostosowanie warte 5,5 proc. PKB. Wśród rad są zrównanie wieku emerytalnego na 65 latach i uzależnienie części świadczeń rodzinnych od dochodu.",
+      "src": "https://www.rp.pl/gospodarka/art45656071-mfw-wskazuje-co-polska-powinna-zmienic-chodzi-o-budzet-emerytury-i-banki",
+      "srcName": "Rzeczpospolita"
+    },
+    {
+      "id": "2026-12-20-wm-06",
+      "date": "2026-12-20",
+      "type": "photo",
+      "title": "Nowy Jork, szwalnia nakładcza przy Ludlow Street",
+      "by": "Jacob Riis, ok. 1889",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Jacob_Riis_-_A_Ludlow_Street_Sweater%27s_Shop.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Jacob_Riis_-_A_Ludlow_Street_Sweater%27s_Shop.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "id": "2026-12-20-francja-protesty",
+      "date": "2026-12-20",
+      "type": "news",
+      "lang": "pl",
+      "title": "Kolejny weekend protestów we Francji",
+      "text": "Przeciw drożyźnie protestowało w sobotę ok. 73 tys. osób, mniej niż na wcześniejszych manifestacjach; zatrzymano kilkaset uczestników. Część butików w Paryżu zabiła witryny deskami przed świątecznymi zakupami.",
+      "src": "https://www.rmf24.pl/fakty/swiat/news-francja-znow-protestuje-tysiace-osob-na-ulicach-setki-zatrzy,nIdn,1031088",
+      "srcName": "RMF24"
+    },
+    {
+      "id": "2026-12-20-dazed-outfits-2026",
+      "date": "2026-12-20",
+      "type": "article",
+      "lang": "en",
+      "title": "26 stylizacji, które zdefiniowały 2026 rok",
+      "text": "Dazed uszeregował najważniejsze modowe momenty roku z czerwonych dywanów, tras promocyjnych i ulicy. Na szczycie znalazła się Zendaya w archiwalnym Alexandrze McQueenie na premierze „Diuny: Części trzeciej”, tuż za nią Bob Dylan w kurtce Fursac i bluzie z kapturem w Watykanie.",
+      "src": "https://www.dazeddigital.com/fashion/article/71533/1/the-26-most-important-outfits-of-2026-zendaya-bob-dylan-harry-styles-best-looks",
+      "srcName": "Dazed",
+      "img": "https://images-prod.dazeddigital.com/1200/323-16-1596-1064/azure/dazed-prod/1460/1/1461648.jpg"
+    },
+    {
+      "id": "2026-12-20-wm-07",
+      "date": "2026-12-20",
+      "type": "photo",
+      "title": "Londyn, Tower Bridge nad Tamizą",
+      "by": "Alvin Langdon Coburn, ok. 1909",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Coburn_The_Tower_bridge2.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Coburn_The_Tower_bridge2.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "id": "2026-12-20-bjork-all-is-full-of-love",
+      "date": "2026-12-20",
+      "type": "video",
+      "kind": "Teledysk · klasyka",
+      "title": "Björk – „All Is Full of Love”",
+      "by": "reż. Chris Cunningham",
+      "text": "W sterylnej białej sali mechaniczne ramiona składają robota o twarzy Björk, który spotyka drugiego takiego samego androida i oba zaczynają się czule obejmować. Klip z 1999 roku zgarnął dwie statuetki MTV VMA i do dziś jest wzorem chłodnego, intymnego science fiction.",
+      "embed": {
+        "p": "yt",
+        "id": "k9YZW7XGON0"
+      },
+      "src": "https://en.wikipedia.org/wiki/All_Is_Full_of_Love",
+      "srcName": "Wikipedia"
+    },
+    {
+      "id": "2026-12-20-japonia-stopy",
+      "date": "2026-12-20",
+      "type": "news",
+      "lang": "pl",
+      "title": "Bank Japonii podnosi stopy do poziomu sprzed 30 lat",
+      "text": "Stopa wzrosła o 25 pkt bazowych, do 1,5 proc., przy głosach 7 do 2; bank wskazuje na inflację napędzaną słabym jenem i drogą energią. Dzień wcześniej stopy podniósł też EBC.",
+      "src": "https://www.rp.pl/gospodarka/art45656351-stopy-procentowe-w-japonii-ida-w-gore-tak-wysokie-nie-byly-od-30-lat",
+      "srcName": "Rzeczpospolita"
+    },
+    {
+      "id": "2026-12-20-wm-08",
+      "date": "2026-12-20",
+      "type": "photo",
+      "title": "Pensylwania, tunel Rays Hill na autostradzie nocą",
+      "by": "Arthur Rothstein, 1942",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Rays_Hill_Tunnel_at_night_1942.jpg/1280px-Rays_Hill_Tunnel_at_night_1942.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Rays_Hill_Tunnel_at_night_1942.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "id": "2026-12-20-quanta-nature-rhyme",
+      "date": "2026-12-20",
+      "type": "article",
+      "lang": "en",
+      "title": "Dlaczego prawa natury się rymują?",
+      "text": "Natalie Wolchover zastanawia się, czemu odległe działy fizyki — grawitacja i elektrostatyka czy nadprzewodnictwo i mechanizm Higgsa — opisują te same w formie równania. Odpowiedzią okazuje się mieszanka matematycznego przypadku, abstrakcji w modelowaniu i ograniczonego zestawu prostych równań, po które sięgamy.",
+      "src": "https://www.quantamagazine.org/why-does-nature-rhyme-20261218/",
+      "srcName": "Quanta Magazine",
+      "img": "https://www.quantamagazine.org/wp-content/uploads/2026/12/QualiaNatureRhymes-crSebastienFeraut-Social.jpg"
+    },
+    {
+      "id": "2026-12-20-rosja-koszt-wojny",
+      "date": "2026-12-20",
+      "type": "news",
+      "lang": "pl",
+      "title": "Wojna kosztuje Rosję 110 mln zł na godzinę",
+      "text": "Według wyliczeń Reutersa wydatki wojskowe Rosji w 2026 roku sięgną ok. 8 proc. PKB, czyli blisko 40 proc. budżetu federalnego. W przyszłym roku mogą pochłonąć jeszcze większą część wydatków państwa.",
+      "src": "https://www.rp.pl/gospodarka/art45658071-110-mln-zl-na-godzine-tyle-kosztuje-rosje-wojna-putina-wydatki-wojskowe-bija-rekordy",
+      "srcName": "Rzeczpospolita"
+    },
+    {
+      "id": "2026-12-20-wm-09",
+      "date": "2026-12-20",
+      "type": "photo",
+      "title": "Yanceyville (Karolina Północna), sobotnie popołudnie w miasteczku",
+      "by": "Marion Post Wolcott, 1939",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Saturday_afternoon,_Yanceyville,_Caswell_County,_North_Carolina_(1939).jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Saturday_afternoon,_Yanceyville,_Caswell_County,_North_Carolina_(1939).jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "id": "2026-12-20-johnny-cash-gods-gonna-cut-you-down",
+      "date": "2026-12-20",
+      "type": "video",
+      "kind": "Teledysk · nagroda",
+      "title": "Johnny Cash – „God’s Gonna Cut You Down”",
+      "by": "reż. Tony Kaye",
+      "text": "Pośmiertny klip do nagrania Casha to czarno-biała galeria kilkudziesięciu gwiazd, które w hołdzie artyście kolejno pojawiają się przed kamerą. W 2008 roku dostał nagrodę Grammy za najlepszy krótki teledysk.",
+      "embed": {
+        "p": "yt",
+        "id": "eJlN9jdQFSc"
+      },
+      "src": "https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Johnny_Cash",
+      "srcName": "Wikipedia"
+    },
+    {
+      "id": "2026-12-20-kowno-balony",
+      "date": "2026-12-20",
+      "type": "news",
+      "lang": "pl",
+      "title": "Balony przemytników uderzyły w samolot w Kownie",
+      "text": "Dwa balony z ok. 3 tys. paczek papierosów trafiły w nocy w zaparkowany samolot Ryanaira; maszyna nie ucierpiała. Lotnisko nie ma radaru zdolnego wykrywać takie obiekty.",
+      "src": "https://www.polsatnews.pl/wiadomosc/2026-12-19/balony-przemytnikow-uderzyly-w-samolot-w-srodku-3-tys-paczek-papierosow/",
+      "srcName": "Polsat News"
+    },
+    {
+      "id": "2026-12-20-its-nice-that-graphic-design-2026",
+      "date": "2026-12-20",
+      "type": "article",
+      "lang": "en",
+      "title": "Rok w projektowaniu graficznym: 25 hitów It's Nice That",
+      "text": "Serwis podsumował najchętniej czytane teksty o grafice w 2026 roku, w których dominowały czołówki filmowe i serialowe, kroje dla klubów piłkarskich oraz lokalne sceny projektowe. Numerem jeden był gotycki krój Davida Rudnicka stworzony dla Arsenalu.",
+      "src": "https://www.itsnicethat.com/features/review-of-the-year-2026-top-25-graphic-design-141226",
+      "srcName": "It's Nice That",
+      "img": "https://m.itsnicethat.com/original_images/meta_images-02.png?class=w1440"
+    },
+    {
+      "id": "2026-12-20-wm-10",
+      "date": "2026-12-20",
+      "type": "photo",
+      "title": "Londyn, naprawiacze parasoli i sprzedawcy piwa imbirowego",
+      "by": "John Thomson, 1877",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/4/47/%22Mush-Fakers%22_and_Ginger-Beer_Makers_(6795271398).jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:%22Mush-Fakers%22_and_Ginger-Beer_Makers_(6795271398).jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "id": "2026-12-20-straczynski-nie-zyje",
+      "date": "2026-12-20",
+      "type": "news",
+      "lang": "pl",
+      "title": "Nie żyje sędzia Maciej Strączyński",
+      "text": "Były prezes stowarzyszenia sędziów Iustitia (2010–2016) i wieloletni prezes Sądu Okręgowego w Szczecinie zmarł w wieku 64 lat. Od wypadku na lotnisku w Los Angeles w 2025 roku przechodził długie leczenie.",
+      "src": "https://www.polsatnews.pl/wiadomosc/2026-12-19/nie-zyje-sedzia-maciej-straczynski-przez-lata-kierowal-iustitia/",
+      "srcName": "Polsat News"
+    },
+    {
+      "id": "2026-12-20-hyperallergic-pigeons",
+      "date": "2026-12-20",
+      "type": "article",
+      "lang": "en",
+      "title": "Gołębie nas oceniają — nowojorskie migawki Hyperallergic",
+      "text": "Redaktor naczelny Hakim Bishara składa tygodniowy list z drobnych nowojorskich scen: świątecznej rozmowy o klasowości świata sztuki, szopki bożonarodzeniowej i gołębi na wiadukcie. To także przewodnik po redakcyjnych podsumowaniach roku, w tym liście najlepszych wystaw i najbardziej politycznych dzieł.",
+      "src": "https://hyperallergic.com/the-pigeons-are-judging-you/",
+      "srcName": "Hyperallergic",
+      "img": "https://storage.ghost.io/c/51/f8/51f871d8-b6be-4a73-b958-0ca4fff0110a/content/images/size/w1200/2026/12/IMG_7061.JPG"
+    },
     {
       "id": "2026-12-19-don-toliver-lets-get-back",
       "date": "2026-12-19",
@@ -10672,364 +11011,6 @@
       "img": "https://admin.promonews.tv/sites/default/files/styles/bmvd_list/public/Kendrick%20Lamar%20Not%20Like%20Us%202_0.png?itok=zcrw774v",
       "src": "https://www.promonews.tv/news/2025/02/03/2025-grammys-kendrick-lamars-not-us-wins-best-music-video/89914",
       "srcName": "Promonews"
-    },
-    {
-      "date": "2026-11-19",
-      "type": "video",
-      "id": "2026-11-19-qotsa-from-the-cliff",
-      "kind": "Teledysk",
-      "title": "Queens Of The Stone Age – „From The Cliff”",
-      "by": "reż. Nathalia Pizarro",
-      "text": "Josh Homme i Kaiman Kazazian grają kochanków ukrytych w kalifornijskiej kryjówce, aż na jaw wychodzi mroczny sekret. Pizarro, która napisała scenariusz razem z Homme'em, zamienia klip w kryminalną nowelę rodem z pulpy – dużo poważniejszą niż pozostałe wideo z płyty „Perfecth”.",
-      "embed": {
-        "p": "yt",
-        "id": "mCzCi6gaVB4"
-      },
-      "img": "https://admin.promonews.tv/sites/default/files/styles/bmvd_list/public/Queens%20Of%20The%20Stone%20Age%20%27From%20The%20Cliff%27%20by%20Nathalia%20Pizarro.png?itok=B9E9Ynxq",
-      "src": "https://www.promonews.tv/videos/2026/11/18/queens-stone-age-cliff-nathalia-pizarro/96980",
-      "srcName": "Promonews"
-    },
-    {
-      "date": "2026-11-19",
-      "type": "news",
-      "id": "2026-11-19-trump-xi-putin-shenzhen",
-      "lang": "pl",
-      "title": "Trump, Xi i Putin rozmawiają dziś w Shenzhen",
-      "text": "Przy okazji szczytu APEC w Chinach przywódcy USA, Chin i Rosji odbywają pierwsze w historii spotkanie w takim składzie. Dzień wcześniej Trump i Putin przywitali się serdecznie na bankiecie, a Kreml zapowiada wspólne oświadczenie po rozmowach.",
-      "src": "https://tvn24.pl/swiat/spotkanie-donalda-trumpa-i-wladimira-putina-na-szczycie-w-shenzhen-w-chinach-st9345127",
-      "srcName": "TVN24"
-    },
-    {
-      "date": "2026-11-19",
-      "type": "photo",
-      "id": "2026-11-19-wm-01",
-      "title": "Berlin, podwórze w Scheunenviertel",
-      "by": "Heinrich Zille, ok. 1900",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Heinrich_Zille_Hof_im_Scheunenviertel.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Heinrich_Zille_Hof_im_Scheunenviertel.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-19",
-      "type": "article",
-      "id": "2026-11-19-kurosawa-directing-genius",
-      "lang": "en",
-      "title": "What made Kurosawa a director's director",
-      "by": "Colin Marshall",
-      "text": "A look at why Akira Kurosawa is revered abroad yet seen as oddly Western at home, and how his Shakespeare adaptations and near-total control of every stage of production shaped modern cinema. The piece argues he managed to be both accessible and complex.",
-      "src": "https://www.openculture.com/2026/11/the-directing-genius-of-akira-kurosawa-explained.html",
-      "srcName": "Open Culture",
-      "img": "https://cdn8.openculture.com/2026/11/17222023/akria.jpeg"
-    },
-    {
-      "date": "2026-11-19",
-      "type": "news",
-      "id": "2026-11-19-immunitet-swieczkowski-sochanski",
-      "lang": "pl",
-      "title": "Sędziowie TK zgodzili się uchylić immunitet Święczkowskiemu",
-      "text": "Zgromadzenie Ogólne Sędziów Trybunału poparło wnioski o pociągnięcie do odpowiedzialności karnej prezesa Bogdana Święczkowskiego i wiceprezesa Bartłomieja Sochańskiego. Nie zgodziło się jednak na zatrzymanie ani areszt prezesa.",
-      "src": "https://tvn24.pl/polska/spor-o-tk-jest-decyzja-w-sprawie-immunitetu-bogdana-swieczkowskiego-st9345777",
-      "srcName": "TVN24"
-    },
-    {
-      "date": "2026-11-19",
-      "type": "photo",
-      "id": "2026-11-19-wm-02",
-      "title": "Belzoni, Missisipi – wędkowanie w strumieniu przy plantacjach bawełny",
-      "by": "Marion Post Wolcott, 1939",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/a/ac/African_Americans_fishing_in_creek_near_cotton_plantations._Belzoni,_Mississippi,_October_1939.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:African_Americans_fishing_in_creek_near_cotton_plantations._Belzoni,_Mississippi,_October_1939.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-19",
-      "type": "article",
-      "id": "2026-11-19-listopad-1976-ameryka",
-      "lang": "pl",
-      "title": "Listopad 1976: trzy tygodnie, które zmieniły amerykańskie kino",
-      "by": "Jacek Dziduszko",
-      "text": "W ciągu niespełna miesiąca do kin w USA weszły „Sieć”, „Carrie”, „Rocky” i „Atak na posterunek 13”. Autor sprawdza, co te filmy mówiły o pękającej Ameryce i dlaczego trzy z nich trafiły do National Film Registry.",
-      "src": "https://www.dwutygodnik.com/artykul/12763-listopad-w-ktorym-pekla-ameryka.html",
-      "srcName": "Dwutygodnik"
-    },
-    {
-      "date": "2026-11-19",
-      "type": "photo",
-      "id": "2026-11-19-wm-03",
-      "title": "Manhattan, budy z ostrygami przy South Street i Pike Slip",
-      "by": "Berenice Abbott, 1937",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/3/35/Oyster_Houses,_South_Street_and_Pike_Slip,_Manhattan_(NYPL_b13668355-482643).jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Oyster_Houses,_South_Street_and_Pike_Slip,_Manhattan_(NYPL_b13668355-482643).jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-19",
-      "type": "video",
-      "id": "2026-11-19-miu-miu-the-door",
-      "kind": "Film modowy",
-      "title": "Miu Miu Women's Tales – „The Door”",
-      "by": "reż. Ava DuVernay",
-      "text": "Gabrielle Union gra kobietę pogrążoną w smutku, do której drzwi kolejno pukają przyjaciółki – m.in. Alfre Woodard, Adepero Oduye i Goapele – każda z czymś od siebie. Dziewięciominutowy film z serii Women's Tales (2013) obywa się bez dialogów, opowiada gestem, światłem i ubraniami Miu Miu.",
-      "embed": {
-        "p": "yt",
-        "id": "CNM0ha87eU0"
-      },
-      "dur": 540,
-      "img": "https://i.ytimg.com/vi/CNM0ha87eU0/hqdefault.jpg",
-      "src": "https://www.huffpost.com/entry/gabrielle-union-miu-miu-the-door_n_2664312",
-      "srcName": "HuffPost"
-    },
-    {
-      "date": "2026-11-19",
-      "type": "news",
-      "id": "2026-11-19-weto-vat-napoje",
-      "lang": "pl",
-      "title": "Prezydent zawetował wyższy VAT na napoje energetyczne",
-      "text": "Karol Nawrocki zablokował podniesienie stawki do 23 proc. na część napojów z sokiem, w tym energetyki i bezalkoholowe piwa. Ustawa miała dać budżetowi prawie 1,3 mld zł w przyszłym roku; prezydent przekonuje, że uderzyłaby w sadowników.",
-      "src": "https://tvn24.pl/biznes/z-kraju/vat-na-napoje-energetyczne-jest-decyzja-prezydenta-karola-nawrockiego-st9345899",
-      "srcName": "TVN24"
-    },
-    {
-      "date": "2026-11-19",
-      "type": "photo",
-      "id": "2026-11-19-wm-04",
-      "title": "Szosa do Los Angeles – „Następnym razem jedź pociągiem”",
-      "by": "Dorothea Lange, 1937",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/8/81/LangeNextTimeTryTheTrain.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:LangeNextTimeTryTheTrain.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-19",
-      "type": "article",
-      "id": "2026-11-19-olivia-reavey-distention",
-      "lang": "en",
-      "title": "Olivia Reavey's torn silver prints",
-      "by": "Bryan Martin",
-      "text": "Reavey cuts her black-and-white gelatin prints into ragged shapes and pins them unframed to the wall, half-hiding bodies behind objects. The reviewer finds that tone and form end up more seductive than the erotic subject itself.",
-      "src": "https://hyperallergic.com/olivia-reaveys-impromptu-sensuality/",
-      "srcName": "Hyperallergic",
-      "img": "https://storage.ghost.io/c/51/f8/51f871d8-b6be-4a73-b958-0ca4fff0110a/content/images/size/w1200/2026/11/IMG_2153.jpg"
-    },
-    {
-      "date": "2026-11-19",
-      "type": "news",
-      "id": "2026-11-19-mts-wyrok-rohingja",
-      "lang": "pl",
-      "title": "Trybunał w Hadze wyda dziś wyrok w sprawie ludobójstwa Rohingjów",
-      "text": "Międzynarodowy Trybunał Sprawiedliwości rozstrzygnie skargę Gambii, która oskarża Mjanmę o złamanie konwencji o ludobójstwie podczas czystek w 2017 roku. Wyrok jest ostateczny, ale jego wyegzekwowanie zależeć będzie od Rady Bezpieczeństwa ONZ.",
-      "src": "https://www.aljazeera.com/news/2026/11/18/icj-to-rule-on-rohingya-genocide-case-what-to-expect",
-      "srcName": "Al Jazeera"
-    },
-    {
-      "date": "2026-11-19",
-      "type": "photo",
-      "id": "2026-11-19-wm-05",
-      "title": "Balkon przy rue Saint-André-des-Arts, Paryż",
-      "by": "Eugène Atget, 1899",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Atget_-_Balcon_rue_St_Andr%C3%A9_des_Arts_juin_1899,_btv1b105192023.jpeg",
-      "src": "https://commons.wikimedia.org/wiki/File:Atget_-_Balcon_rue_St_Andr%C3%A9_des_Arts_juin_1899,_btv1b105192023.jpeg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-19",
-      "type": "article",
-      "id": "2026-11-19-interwoven-basketry",
-      "lang": "en",
-      "title": "Baskets made of pipe cleaners, steel and emergency blankets",
-      "by": "Kate Mothes",
-      "text": "A Miami group show curated by Dee Clements treats basketry as an open art form rather than a fixed craft, gathering nearly two dozen artists. Materials range from clay and paper to wire and foil blankets.",
-      "src": "https://www.thisiscolossal.com/2026/11/interwoven-basketry-as-expanded-practice-craft-exhibition/",
-      "srcName": "Colossal",
-      "img": "https://www.thisiscolossal.com/wp-content/uploads/2026/11/basketry-9-e1794842263977.jpg"
-    },
-    {
-      "date": "2026-11-19",
-      "type": "photo",
-      "id": "2026-11-19-wm-06",
-      "title": "Pociąg towarowy Chicago and North Western w drodze do Clinton (Iowa)",
-      "by": "Jack Delano, ok. 1943",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Jack_Delano_-_Freight_train_operations_on_the_Chicago_and_Northwestern_Railroad_between_Chicago_and_Northwestern_Railroad_between_Chicago_and_Clinton,_Iowa.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Jack_Delano_-_Freight_train_operations_on_the_Chicago_and_Northwestern_Railroad_between_Chicago_and_Northwestern_Railroad_between_Chicago_and_Clinton,_Iowa.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-19",
-      "type": "video",
-      "id": "2026-11-19-david-bowie-the-stars-are-out-tonight",
-      "kind": "Teledysk · klasyka",
-      "title": "David Bowie – „The Stars (Are Out Tonight)”",
-      "by": "reż. Floria Sigismondi",
-      "text": "Bowie i Tilda Swinton jako spokojne małżeństwo z przedmieścia, któremu życie rozsadzają dwie androgyniczne gwiazdy – Andreja Pejić i Saskia de Brauw. Sigismondi z 2013 roku robi z tego niepokojącą satyrę na kult sławy, w której młodszy Bowie zagląda przez okno.",
-      "embed": {
-        "p": "yt",
-        "id": "gH7dMBcg-gE"
-      },
-      "img": "https://i.ytimg.com/vi/gH7dMBcg-gE/hqdefault.jpg",
-      "src": "https://en.wikipedia.org/wiki/The_Stars_(Are_Out_Tonight)",
-      "srcName": "Wikipedia"
-    },
-    {
-      "date": "2026-11-19",
-      "type": "news",
-      "id": "2026-11-19-projekt-tk-kancelaria",
-      "lang": "pl",
-      "title": "Wspólny projekt ustawy o TK z Pałacu Prezydenckiego",
-      "text": "Po spotkaniu w kancelarii prezydenta z udziałem m.in. PiS, PSL, Polski 2050 i Razem minister Zbigniew Bogucki zapowiedział jeden projekt rozwiązania sporu o Trybunał. Przedstawiciele KO i Lewicy po raz kolejny nie przyszli na rozmowy.",
-      "src": "https://tvn24.pl/polska/spotkanie-w-kancelarii-prezydenta-karola-nawrockiego-w-sprawie-trybunalu-konstytucyjnego-st9345998",
-      "srcName": "TVN24"
-    },
-    {
-      "date": "2026-11-19",
-      "type": "photo",
-      "id": "2026-11-19-wm-07",
-      "title": "Albanka na Ellis Island",
-      "by": "Lewis Hine, 1905",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/6/63/Portret_van_een_vrouw_,_een_immigrante_op_Ellis_Island_Immigrant_woman_on_Ellis_Island,_1905-1906_Albanian_Woman,_Ellis_Island,_RP-F-F17784.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Portret_van_een_vrouw_,_een_immigrante_op_Ellis_Island_Immigrant_woman_on_Ellis_Island,_1905-1906_Albanian_Woman,_Ellis_Island,_RP-F-F17784.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-19",
-      "type": "article",
-      "id": "2026-11-19-renoir-girls-cahen-danvers",
-      "lang": "en",
-      "title": "The sisters behind Renoir's Pink and Blue",
-      "by": "Eurídice Arratia",
-      "text": "A review of Catherine Ostler's book that starts from Renoir's 1881 portrait of Alice and Elisabeth Cahen d'Anvers and follows their wealthy Jewish family through the Dreyfus era. The story ends in the Holocaust, which claimed some of the family.",
-      "src": "https://hyperallergic.com/the-jewish-sisters-in-renoirs-pink-and-blue/",
-      "srcName": "Hyperallergic",
-      "img": "https://storage.ghost.io/c/51/f8/51f871d8-b6be-4a73-b958-0ca4fff0110a/content/images/size/w1200/2026/11/Pink-and-Blue_History-and-Art-Collection_Alamy-2.jpg"
-    },
-    {
-      "date": "2026-11-19",
-      "type": "news",
-      "id": "2026-11-19-witkoff-kushner-ostatnia-szansa",
-      "lang": "pl",
-      "title": "Wysłannicy Trumpa: to może być ostatnia szansa na porozumienie",
-      "text": "Steve Witkoff i Jared Kushner mieli przekazać Rosji i Ukrainie, że obecna runda rozmów to być może ostatnia realna okazja przed zmianą układu sił w Waszyngtonie. Na dziś zaplanowano spotkanie amerykańskich, ukraińskich i europejskich negocjatorów w Berlinie.",
-      "src": "https://rmf24.pl/fakty/swiat/news-wyslannicy-trumpa-ostrzegli-rosje-macie-ostatnia-szanse-na-p,nIdn,1026717",
-      "srcName": "RMF24"
-    },
-    {
-      "date": "2026-11-19",
-      "type": "photo",
-      "id": "2026-11-19-wm-08",
-      "title": "Berlin, dzieci ulicy",
-      "by": "Heinrich Zille, ok. 1900",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/8/88/Heinrich_Zille_Kinder_der_Strasse.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Heinrich_Zille_Kinder_der_Strasse.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-19",
-      "type": "article",
-      "id": "2026-11-19-amy-liu-pearled-chiaroscuro",
-      "lang": "en",
-      "title": "Pearls, gowns and hidden faces in Amy Liu's paintings",
-      "by": "Kate Mothes",
-      "text": "Liu, a trained soprano, layers oil glazes in the manner of Renaissance masters to paint women in opulent dresses whose faces stay in shadow. Her New York show asks how fashion can display status and conceal identity at once.",
-      "src": "https://www.thisiscolossal.com/2026/11/amy-liu-pearled-chiaroscuro-paintings/",
-      "srcName": "Colossal",
-      "img": "https://www.thisiscolossal.com/wp-content/uploads/2026/11/liu-2.jpg"
-    },
-    {
-      "date": "2026-11-19",
-      "type": "photo",
-      "id": "2026-11-19-wm-09",
-      "title": "Manhattan, zjazd z mostu Triborough przy East 125th Street",
-      "by": "Berenice Abbott, ok. 1937",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Triborough_Bridge,_East_125th_Street_approach,_Manhattan_(NYPL_b13668355-482574).jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Triborough_Bridge,_East_125th_Street_approach,_Manhattan_(NYPL_b13668355-482574).jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-19",
-      "type": "video",
-      "id": "2026-11-19-childish-gambino-this-is-america",
-      "kind": "Teledysk · nagroda",
-      "title": "Childish Gambino – „This Is America”",
-      "by": "reż. Hiro Murai",
-      "text": "Taneczna choreografia w magazynie przerywana nagłymi aktami przemocy, a w tle chaos, którego nikt nie zauważa – jeden z najszerzej komentowanych klipów dekady. Zdobył nagrodę Grammy 2019 za najlepszy teledysk oraz wyróżnienie za zdjęcia do teledysku na Camerimage 2018.",
-      "embed": {
-        "p": "yt",
-        "id": "VYOjWnS4cMY"
-      },
-      "img": "https://i.ytimg.com/vi/VYOjWnS4cMY/hqdefault.jpg",
-      "src": "https://en.wikipedia.org/wiki/This_Is_America",
-      "srcName": "Wikipedia"
-    },
-    {
-      "date": "2026-11-19",
-      "type": "news",
-      "id": "2026-11-19-fed-podwyzki-stop",
-      "lang": "pl",
-      "title": "Fed sygnalizuje kolejne podwyżki stóp, Dow traci ponad 1 proc.",
-      "text": "Z protokołu ostatniego posiedzenia wynika, że niemal wszyscy członkowie Rezerwy Federalnej widzą potrzebę dalszego zacieśniania polityki, by zbić inflację. Dolar zyskał najmocniej od 19 miesięcy, a S&P 500 spadł poniżej 200-sesyjnej średniej.",
-      "src": "https://www.fool.com/coverage/stock-market-today/2026/11/18/stock-market-today-nov-18-s-and-p-500-breaks-key-support-as-fed-minutes-signal-more-rate-hikes-ahead/",
-      "srcName": "The Motley Fool"
-    },
-    {
-      "date": "2026-11-19",
-      "type": "photo",
-      "id": "2026-11-19-wm-10",
-      "title": "Santa Fe, Nowy Meksyk – ceny na stacji benzynowej",
-      "by": "Dorothea Lange, 1938",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/8/85/Dorothea_Lange,_Gas_station_price_analysis,_Santa_Fe,_New_Mexico,_1938.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Dorothea_Lange,_Gas_station_price_analysis,_Santa_Fe,_New_Mexico,_1938.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-19",
-      "type": "article",
-      "id": "2026-11-19-gta-vi-urlop",
-      "lang": "en",
-      "title": "Taking a day off for GTA VI",
-      "by": "Hatti Rex",
-      "text": "As Grand Theft Auto VI launches today, Dazed talks to British players who booked leave for it and compare the release to a festival or a big exhibition. The piece also notes how hard such leave can be in shift-based jobs.",
-      "src": "https://www.dazeddigital.com/life-culture/article/71349/1/meet-the-legends-booking-time-off-work-to-play-grand-theft-auto-gta-vi",
-      "srcName": "Dazed",
-      "img": "https://images-prod.dazeddigital.com/759/0-219-759-506/azure/dazed-prod/1450/1/1451817.jpg"
-    },
-    {
-      "date": "2026-11-19",
-      "type": "news",
-      "id": "2026-11-19-wright-atom-2036",
-      "lang": "pl",
-      "title": "Sekretarz energii USA: pierwszy polski blok jądrowy w 2036 roku to realny termin",
-      "text": "Chris Wright, który przyjechał do Warszawy na konferencję P-TEC, przekonywał w TVN24 BiS, że harmonogram elektrowni o mocy 3,5 GW jest do dotrzymania, jeśli zgody regulacyjne nie będą się opóźniać. Premier Tusk mówił na tej samej konferencji, że czasy uzależnienia energetycznego od Rosji są za Europą.",
-      "src": "https://tvn24.pl/biznes/z-kraju/co-z-elektrownia-jadrowa-w-polsce-sekretarz-energii-chris-wright-rok-2036-to-bedzie-realny-termin-st9345898",
-      "srcName": "TVN24"
-    },
-    {
-      "date": "2026-11-19",
-      "type": "photo",
-      "id": "2026-11-19-wm-11",
-      "title": "Szyld „À la Petite Chaise” przy rue de Grenelle 36, Paryż",
-      "by": "Eugène Atget, 1899",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Atget_-_A_la_Petite_chaise_Maison_fond%C3%A9e_en_1700_Rue_de_Grenelle,_36_-_Octobre_1899,_btv1b10519929q.jpeg",
-      "src": "https://commons.wikimedia.org/wiki/File:Atget_-_A_la_Petite_chaise_Maison_fond%C3%A9e_en_1700_Rue_de_Grenelle,_36_-_Octobre_1899,_btv1b10519929q.jpeg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-19",
-      "type": "news",
-      "id": "2026-11-19-cyklon-akvan-indie",
-      "lang": "pl",
-      "title": "Cyklon Akvan zbliża się do wschodnich Indii",
-      "text": "Meteorolodzy ogłosili czerwony alarm dla północnego Andhra Pradesh i południowej Odishy, gdzie burza ma uderzyć w ląd w piątek przed południem z wiatrem do 110 km/h. W sześciu dystryktach Odishy zamknięto szkoły do soboty.",
-      "src": "https://thecsrjournal.in/cyclone-akvan-alters-course-red-alert-issued-for-north-andhra-pradesh-yanam-and-south-odisha-ahead-of-expected-landfall-by-noon-on-november-20",
-      "srcName": "The CSR Journal"
-    },
-    {
-      "date": "2026-11-19",
-      "type": "news",
-      "id": "2026-11-19-krakow-medale-medycy",
-      "lang": "pl",
-      "title": "Medale dla medyków, którzy ratowali ofiary zamachu w Krakowie",
-      "text": "Prezydent miasta Łukasz Gibała odznaczył 36 lekarzy i ratowników, którzy pomagali rannym po ataku na Rynku Głównym 7 listopada. Wśród nich są chirurdzy, którzy przypadkiem byli w pobliżu i dotarli na miejsce jako pierwsi.",
-      "src": "https://tvn24.pl/krakow/krakow-odznaczenia-dla-medykow-po-zamachu-st9345540",
-      "srcName": "TVN24"
     }
   ]
 }
