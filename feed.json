@@ -1,6 +1,356 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "items": [
+    {
+      "id": "2026-12-21-keg-call-me-satan",
+      "date": "2026-12-21",
+      "type": "video",
+      "kind": "Teledysk",
+      "title": "Keg – „Call Me Satan”",
+      "by": "reż. Asa Gartland (Loose Goose Productions)",
+      "text": "„Omen” przerobiony na podmiejską komedię grozy z czasów kaset VHS: mały Damien sieje zamęt, a rodzina zbywa to śmiechem. Wszystkie role, z babcią włącznie, grają członkowie zespołu.",
+      "embed": {
+        "p": "vimeo",
+        "id": "1236699059"
+      },
+      "img": "https://admin.promonews.tv/sites/default/files/styles/bmvd_list/public/webform/main%20.jpg?itok=q8_5Oibd",
+      "src": "https://www.promonews.tv/videos/2026/12/18/keg-call-me-satan-asa-gartland/97303",
+      "srcName": "Promonews"
+    },
+    {
+      "id": "2026-12-21-wsj-wywiad-usa",
+      "date": "2026-12-21",
+      "type": "news",
+      "lang": "pl",
+      "title": "WSJ: Europa ukrywa przed USA część danych o atakach na Rosję",
+      "text": "Według dwóch szefów sojuszniczych wywiadów część europejskich służb przestała informować Waszyngton o niektórych planowanych ukraińskich uderzeniach. Obawiają się, że administracja Trumpa je zablokuje albo przekaże szczegóły Moskwie.",
+      "src": "https://www.rp.pl/polityka/art45664371-wsj-europejskie-sluzby-wywiadowcze-ograniczaja-przekazywanie-informacji-usa",
+      "srcName": "Rzeczpospolita"
+    },
+    {
+      "id": "2026-12-21-wm-01",
+      "date": "2026-12-21",
+      "type": "photo",
+      "title": "Nowy Jork, lombard przy Third Avenue 48",
+      "by": "Berenice Abbott, ok. 1937",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Pawn_Shop,_48_Third_Avenue,_Manhattan_(NYPL_b13668355-482686).jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Pawn_Shop,_48_Third_Avenue,_Manhattan_(NYPL_b13668355-482686).jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "id": "2026-12-21-sztuka-metra-nowy-jork",
+      "date": "2026-12-21",
+      "type": "article",
+      "lang": "en",
+      "title": "Galeria pod ziemią: sztuka nowojorskiego metra",
+      "text": "Nowa książka Adrian Brune oprowadza po dziełach z prawie 200 stacji, od dawnych ceramicznych szyldów po prace Kusamy, Lichtensteina i Kiki Smith.",
+      "img": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/subway-10.jpeg",
+      "src": "https://www.thisiscolossal.com/2026/12/art-of-the-new-york-subway-book-adrian-brune/",
+      "srcName": "Colossal"
+    },
+    {
+      "id": "2026-12-21-ue-ukraina-10-mld",
+      "date": "2026-12-21",
+      "type": "news",
+      "lang": "pl",
+      "title": "Blisko 10 mld euro z UE dla Ukrainy",
+      "text": "Zełenski ogłosił pakiet wart około 9,85 mld euro, z czego ponad 8 mld ma pójść na obronę. Kijów liczy też na wymianę jeńców jeszcze przed Nowym Rokiem.",
+      "src": "https://www.polsatnews.pl/wiadomosc/2026-12-20/ukraina-otrzyma-ogromne-wsparcie-zelenski-podal-kwote/",
+      "srcName": "Polsat News"
+    },
+    {
+      "id": "2026-12-21-wm-02",
+      "date": "2026-12-21",
+      "type": "photo",
+      "title": "Paryż, pracownia Atgeta z ramkami do odbitek",
+      "by": "Eugène Atget, ok. 1910",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/3/35/-Atget's_Work_Room_with_Contact_Printing_Frames-_MET_DP112720.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:-Atget's_Work_Room_with_Contact_Printing_Frames-_MET_DP112720.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "id": "2026-12-21-ulaskawienie-abw",
+      "date": "2026-12-21",
+      "type": "news",
+      "lang": "pl",
+      "title": "Spór Kancelarii Prezydenta z ABW o sprawę ułaskawienia",
+      "text": "Zbigniew Bogucki twierdzi, że agencja nie odpowiedziała w terminie na jego pytania o rzekomą ofertę ułaskawienia za wpłatę na fundację Marty Nawrockiej. Rzecznik koordynatora służb odpowiada, że pismo wysłano szyfrofaksem 18 grudnia.",
+      "src": "https://tvn24.pl/polska/sprawa-ulaskawienia-za-wplate-na-fundacje-marty-nawrockiej-i-pismo-kancelarii-prezydenta-do-abw-wymiana-zdan-zbigniewa-boguckiego-i-jacka-dobrzynskiego-st9397738",
+      "srcName": "TVN24"
+    },
+    {
+      "id": "2026-12-21-wm-03",
+      "date": "2026-12-21",
+      "type": "photo",
+      "title": "Quemado (Nowy Meksyk), kowboj na rodeo",
+      "by": "Russell Lee, 1940",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Cowboy_at_Rodeo._Quemado,_New_Mexico.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Cowboy_at_Rodeo._Quemado,_New_Mexico.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "id": "2026-12-21-hem-anna-baumgart",
+      "date": "2026-12-21",
+      "type": "article",
+      "lang": "pl",
+      "title": "„HEM” Anny Baumgart w Zamku Ujazdowskim",
+      "text": "Przekrojowa wystawa prowadzi od wczesnych wideo i rzeźb po nowe instalacje, w których kobiece ciało jest miejscem pamięci i oporu. Tytuł nawiązuje do hemoglobiny i krążenia; pokaz potrwa do 28 lutego.",
+      "img": "https://magazynszum.pl/wp-content/uploads/2026/12/hem-dokumentacja-fot.zuzanna-wudarska-internet-01-1440x960.jpg",
+      "src": "https://magazynszum.pl/hem-anny-baumgart-w-centrum-sztuki-wspolczesnej-zamek-ujazdowski/",
+      "srcName": "Magazyn SZUM"
+    },
+    {
+      "id": "2026-12-21-miu-miu-muta",
+      "date": "2026-12-21",
+      "type": "video",
+      "kind": "Film modowy",
+      "title": "Miu Miu – „Muta”",
+      "by": "reż. Lucrecia Martel",
+      "text": "Odcinek serii Women's Tales z 2011 r.: na luksusowym statku krążą modelki bez twarzy, przypominające owady, porozumiewając się trzaskami i wibracjami. Na koniec znikają ciała, a zostają same ubrania, co można czytać jako kąśliwy komentarz do mody.",
+      "embed": {
+        "p": "yt",
+        "id": "ALPGLecuorc"
+      },
+      "dur": 420,
+      "img": "https://numerocinqmagazine.com/wp-content/uploads/2012/03/MUTA_Frame_1.jpg",
+      "src": "https://numerocinqmagazine.com/2012/03/29/numero-cinq-at-the-movies-lucrecia-martels-muta-introduced-by-sophie-lavoie/",
+      "srcName": "Numéro Cinq"
+    },
+    {
+      "id": "2026-12-21-tankowce-basra",
+      "date": "2026-12-21",
+      "type": "news",
+      "lang": "pl",
+      "title": "Dron trafił tankowiec w irackiej Basrze",
+      "text": "W porcie Al-Maqal zapaliły się dwa statki: jeden został trafiony, na drugi spadły szczątki maszyny; według armii nikt nie ucierpiał. To trzeci taki incydent u wybrzeży Iraku w sześć dni, a sprawca nie jest znany.",
+      "src": "https://tvn24.pl/swiat/pozar-dwoch-tankowcow-po-ataku-drona-w-porcie-al-maqal-komunikat-irackiej-armii-st9398076",
+      "srcName": "TVN24"
+    },
+    {
+      "id": "2026-12-21-wm-04",
+      "date": "2026-12-21",
+      "type": "photo",
+      "title": "Paryż, bulwar Saint-Germain przy skwerze Cluny",
+      "by": "Charles Marville, ok. 1853–70",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/9/98/Charles_Marville,_Boulevard_Saint-Germain,_Square_Cluny,_ca._1853%E2%80%9370.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Charles_Marville,_Boulevard_Saint-Germain,_Square_Cluny,_ca._1853%E2%80%9370.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "id": "2026-12-21-pociag-czerw-diuna",
+      "date": "2026-12-21",
+      "type": "article",
+      "lang": "en",
+      "title": "Pociąg przebrany za czerwia pustyni",
+      "text": "Koleje Zjednoczonych Emiratów okleiły cztery wagony i dodały im ogromną styropianową paszczę, by promować trzecią część „Diuny”. Głowę stwora można oglądać na stacji w Abu Zabi do 10 stycznia.",
+      "img": "https://static-2026.dezeen.com/uploads/2026/12/dune-sandworm-etihad-rail-train_dezeen_2364_hero_0.jpg",
+      "src": "https://www.dezeen.com/2026/12/18/etihad-rail-train-dune-sandworm/",
+      "srcName": "Dezeen"
+    },
+    {
+      "id": "2026-12-21-mon-bbn-wojska-usa",
+      "date": "2026-12-21",
+      "type": "news",
+      "lang": "pl",
+      "title": "MON wciąż bez notatki z rozmowy Nawrocki–Trump",
+      "text": "W poniedziałek przedstawiciele resortu obrony mają omówić spotkanie prezydentów z szefem BBN Bartoszem Grodeckim. Chodzi o stałą obecność wojsk USA w Polsce, o której – jak mówi wiceszefowa MON – zdecyduje sam Trump.",
+      "src": "https://rmf24.pl/fakty/polityka/news-mon-nie-otrzymal-notatki-ze-spotkania-nawrocki-trump-w-ponie,nIdn,1031161",
+      "srcName": "RMF24"
+    },
+    {
+      "id": "2026-12-21-wm-05",
+      "date": "2026-12-21",
+      "type": "photo",
+      "title": "Ośmioletni gazeciarz Michael McNelis",
+      "by": "Lewis Hine, 1910",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Michael_Mc_Nelis,_8_years_old,_a_newsboy._This_boy_has_just_recovered_from_his_second_attack_of_pneumonia._Was_found..._-_NARA_-_523323.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Michael_Mc_Nelis,_8_years_old,_a_newsboy._This_boy_has_just_recovered_from_his_second_attack_of_pneumonia._Was_found..._-_NARA_-_523323.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "id": "2026-12-21-baricz-gru",
+      "date": "2026-12-21",
+      "type": "news",
+      "lang": "pl",
+      "title": "NYT: wywiad USA łączy eksplozje w Serbii z GRU",
+      "text": "Według amerykańskich urzędników za wybuchami w fabryce w Bariczu może stać rosyjski wywiad wojskowy. Zginęło 16 osób, a ponad 1700 zostało rannych; władze Serbii nie podały dotąd przyczyny.",
+      "src": "https://www.rmf24.pl/fakty/swiat/news-potezne-eksplozje-pod-belgradem-usa-wskazuja-na-rosyjski-wyw,nIdn,1031087",
+      "srcName": "RMF24"
+    },
+    {
+      "id": "2026-12-21-wm-06",
+      "date": "2026-12-21",
+      "type": "photo",
+      "title": "Lowell (Massachusetts), fabryka włókiennicza",
+      "by": "Jack Delano, 1941",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Textile_mill_in_Lowell,_Massachusetts,_January_1941.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Textile_mill_in_Lowell,_Massachusetts,_January_1941.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "id": "2026-12-21-charlie-brown-jazz",
+      "date": "2026-12-21",
+      "type": "article",
+      "lang": "en",
+      "title": "Świąteczny jazz Charliego Browna na żywo",
+      "text": "Historia ścieżki dźwiękowej Vince’a Guaraldiego, której najsłynniejszy temat narodził się przy odrzuconym projekcie dokumentu. Do tego koncert zespołu z Milwaukee, który gra ją po swojemu.",
+      "src": "https://www.openculture.com/2026/12/a-charlie-brown-christmas-performed-live.html",
+      "srcName": "Open Culture"
+    },
+    {
+      "id": "2026-12-21-flying-lotus-until-the-quiet-comes",
+      "date": "2026-12-21",
+      "type": "video",
+      "kind": "Teledysk · klasyka",
+      "title": "Flying Lotus – „Until the Quiet Comes”",
+      "by": "reż. Kahlil Joseph",
+      "text": "Niecałe cztery minuty snu o Los Angeles: chłopiec w pustym basenie strzela z palca, po czym sam pada na ziemię. Muzyczny film splata trzy utwory z albumu i przyniósł Josephowi nagrodę specjalną jury krótkich metraży w Sundance 2013.",
+      "embed": {
+        "p": "yt",
+        "id": "-pVHC1DXQ7U"
+      },
+      "dur": 230,
+      "img": "https://i.ytimg.com/vi/-pVHC1DXQ7U/hqdefault.jpg",
+      "src": "https://openspace.sfmoma.org/?p=48149",
+      "srcName": "SFMOMA Open Space"
+    },
+    {
+      "id": "2026-12-21-cpn-przedluzenie",
+      "date": "2026-12-21",
+      "type": "news",
+      "lang": "pl",
+      "title": "Limit cen paliw ma obowiązywać także po Nowym Roku",
+      "text": "Polsat News nieoficjalnie ustalił, że rząd we wtorek ogłosi przedłużenie programu CPN, który wygasa 31 grudnia. Nowa data końcowa nie jest znana, a koszt wszystkich trzech etapów resort finansów szacuje na około 10,5 mld zł.",
+      "src": "https://www.polsatnews.pl/wiadomosc/2026-12-20/polsat-news-rzad-przedluzy-we-wtorek-program-cpn/",
+      "srcName": "Polsat News"
+    },
+    {
+      "id": "2026-12-21-wm-07",
+      "date": "2026-12-21",
+      "type": "photo",
+      "title": "Nowy Jork, stare kamienice czynszowe przy Houston Street",
+      "by": "Berenice Abbott, ok. 1937",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/4/45/Old_law_tenements,_from_Forsythe_and_E._Houston_Streets,_Manhattan_(NYPL_b13668355-482776).jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Old_law_tenements,_from_Forsythe_and_E._Houston_Streets,_Manhattan_(NYPL_b13668355-482776).jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "id": "2026-12-21-moskwa-balistyczne",
+      "date": "2026-12-21",
+      "type": "news",
+      "lang": "pl",
+      "title": "Rosja: Ukraina użyła rakiet balistycznych przeciw Moskwie",
+      "text": "Przedstawiciel rosyjskich wojsk mówi o pierwszym takim ataku i przechwyceniu pocisków, ale nie podaje daty ani liczby rakiet. Niezależnego potwierdzenia brak, a zasięg wskazywanych przez niego S-200 podaje tę wersję w wątpliwość.",
+      "src": "https://rmf24.pl/fakty/swiat/news-rosja-ukraina-po-raz-pierwszy-zaatakowala-moskwe-rakietami-b,nIdn,1031153",
+      "srcName": "RMF24"
+    },
+    {
+      "id": "2026-12-21-wm-08",
+      "date": "2026-12-21",
+      "type": "photo",
+      "title": "Robotnik z fabryki sadzy",
+      "by": "John Vachon, 1942",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/6/67/Worker_at_carbon_black_plant2.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Worker_at_carbon_black_plant2.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "id": "2026-12-21-odeszli-2026-sztuka",
+      "date": "2026-12-21",
+      "type": "article",
+      "lang": "en",
+      "title": "Kogo świat sztuki pożegnał w 2026 roku",
+      "text": "Hyperallergic wspomina 25 zmarłych w tym roku postaci, wśród nich Betye Saar, Davida Hockneya i kronikarza sztuki Calvina Tomkinsa.",
+      "img": "https://storage.ghost.io/c/51/f8/51f871d8-b6be-4a73-b958-0ca4fff0110a/content/images/size/w1200/2026/12/eoy-lost.jpg",
+      "src": "https://hyperallergic.com/art-world-giants-we-lost-in-2026/",
+      "srcName": "Hyperallergic"
+    },
+    {
+      "id": "2026-12-21-massive-attack-voodoo-in-my-blood",
+      "date": "2026-12-21",
+      "type": "video",
+      "kind": "Teledysk · nagroda",
+      "title": "Massive Attack & Young Fathers – „Voodoo In My Blood”",
+      "by": "reż. Ringan Ledwidge (Rattling Stick)",
+      "text": "Ringan Ledwidge obsadził Rosamund Pike w niepokojącym, surrealistycznym klipie pełnym efektów od Electric Theatre Collective. W 2016 roku klip zdobył Srebrnego Lwa w Cannes (Entertainment Lions for Music) i był najczęściej nominowanym teledyskiem UK Music Video Awards.",
+      "embed": {
+        "p": "yt",
+        "id": "ElvLZMsYXlo"
+      },
+      "src": "https://lovethework.com/work-awards/entries/voodoo-in-my-blood-82823",
+      "srcName": "Cannes Lions"
+    },
+    {
+      "id": "2026-12-21-wm-09",
+      "date": "2026-12-21",
+      "type": "photo",
+      "title": "Paryż, ambasada Austrii przy rue de Varenne",
+      "by": "Eugène Atget, początek XX w.",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Eug%C3%A8ne_Atget,_The_Austrian_Embassy,_57_Rue_de_Varenne_-_Getty_Museum.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Eug%C3%A8ne_Atget,_The_Austrian_Embassy,_57_Rue_de_Varenne_-_Getty_Museum.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "id": "2026-12-21-bangladesz-hasina",
+      "date": "2026-12-21",
+      "type": "news",
+      "lang": "pl",
+      "title": "Bangladesz: co najmniej siedem ofiar starć",
+      "text": "Zwolennicy obalonej premier Sheikh Hasiny blokowali drogi w Gopalgandźu i Madaripurze, gdzie doszło do walk z siłami bezpieczeństwa; rannych jest ponad 60 osób. Skazana zaocznie na śmierć Hasina zapowiada powrót do kraju do końca grudnia.",
+      "src": "https://www.aljazeera.com/news/2026/12/19/seven-killed-as-hasinas-supporters-clash-with-bangladeshi-security-forces",
+      "srcName": "Al Jazeera"
+    },
+    {
+      "id": "2026-12-21-wm-10",
+      "date": "2026-12-21",
+      "type": "photo",
+      "title": "Paryż, przebijanie alei Opery",
+      "by": "Charles Marville, ok. 1877",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Charles_Marville,_Percement_de_l'avenue_de_l'Opera,_ca._1853%E2%80%9370.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Charles_Marville,_Percement_de_l'avenue_de_l'Opera,_ca._1853%E2%80%9370.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "id": "2026-12-21-schody-2026",
+      "date": "2026-12-21",
+      "type": "article",
+      "lang": "en",
+      "title": "Dziesięć najciekawszych schodów roku",
+      "text": "Od podwójnej helisy wieży do obserwacji ptaków pod Wuhanem po drewnianą „gąsienicę” w nowym magazynie Centre Pompidou. Przegląd pokazuje, jak zwykły element budynku staje się jego bohaterem.",
+      "img": "https://static-2026.dezeen.com/uploads/2026/08/chenhu-migratory-bird-observation-tower-xiang-architects_dezeen_2364_hero_7.jpg",
+      "src": "https://www.dezeen.com/2026/12/18/top-staircases-2026-review/",
+      "srcName": "Dezeen"
+    },
+    {
+      "id": "2026-12-21-vance-phoenix",
+      "date": "2026-12-21",
+      "type": "news",
+      "lang": "pl",
+      "title": "J.D. Vance zagłuszany na zjeździe konserwatystów",
+      "text": "Protestujący wielokrotnie przerywali przemówienie wiceprezydenta USA na AmericaFest w Phoenix, a ochrona wyprowadziła około 150 osób. Zajście odsłoniło podziały na prawicy, m.in. wokół wojny w Iranie i sprawy Epsteina.",
+      "src": "https://www.polsatnews.pl/wiadomosc/2026-12-20/j-d-vance-wygwizdany-na-zjezdzie-konserwatystow-interweniowala-ochrona/",
+      "srcName": "Polsat News"
+    },
+    {
+      "id": "2026-12-21-krzysztof-karasek",
+      "date": "2026-12-21",
+      "type": "news",
+      "lang": "pl",
+      "title": "Nie żyje poeta Krzysztof Karasek",
+      "text": "Jeden z czołowych autorów Nowej Fali miał 89 lat. Pisał wiersze i eseje, redagował „Nowy Wyraz” i „Literaturę”, a za „Wiatrołomy” dostał nagrodę Orfeusz.",
+      "src": "https://www.rmf24.pl/fakty/kultura/news-nie-zyje-krzysztof-karasek-wybitny-poeta-nowej-fali-mial-89-,nIdn,1031125",
+      "srcName": "RMF24"
+    },
+    {
+      "id": "2026-12-21-leah-gardner-ksiazki",
+      "date": "2026-12-21",
+      "type": "article",
+      "lang": "en",
+      "title": "Książki i napoje w słońcu na obrazach Leah Gardner",
+      "text": "Malarka układa martwe natury ze stosów książek i szklanek, a głównym tematem czyni ciepłe światło.",
+      "src": "https://www.thisiscolossal.com/2026/12/leah-gardner-sunlit-still-life-paintings-books/",
+      "srcName": "Colossal"
+    },
     {
       "id": "2026-12-20-saint-laurent-french-water",
       "date": "2026-12-20",
@@ -10651,366 +11001,6 @@
       "img": "https://upload.wikimedia.org/wikipedia/commons/9/94/Kentucky_coalminer.jpg",
       "src": "https://commons.wikimedia.org/wiki/File:Kentucky_coalminer.jpg",
       "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-20",
-      "type": "video",
-      "id": "2026-11-20-gentle-monster-intelligent-eyewear-joaquin-phoenix",
-      "kind": "Film modowy",
-      "title": "Gentle Monster – „Intelligent Eyewear” z Joaquinem Phoenixem",
-      "by": "reż. Jonathan Glazer",
-      "text": "Jonathan Glazer obsadza Joaquina Phoenixa w eksperymentalnym, podszytym czarnym humorem filmie, w którym niezwykła technologia staje się czymś zupełnie zwyczajnym. To kampania pierwszej kolekcji inteligentnych okularów koreańskiej marki, pełna napięcia i absurdu.",
-      "embed": {
-        "p": "yt",
-        "id": "Sk6g8t2vQFs"
-      },
-      "img": "https://theimpression.com/wp-content/uploads/2026/11/Gentle-Monster-ad-2026-The-Impression-001-2.jpg",
-      "src": "https://theimpression.com/gentle-monster-part-two-intelligent-eyewear-2026-ad-campaign-review/",
-      "srcName": "The Impression"
-    },
-    {
-      "date": "2026-11-20",
-      "type": "news",
-      "id": "2026-11-20-szczyt-shenzhen-bez-przelomu",
-      "lang": "pl",
-      "title": "Szczyt Trump–Xi–Putin w Shenzhen bez przełomu w sprawie Ukrainy",
-      "text": "Przywódcy USA, Chin i Rosji przyjęli wspólny komunikat o stabilności strategicznej, zapewnili, że wojny nuklearnej nie da się wygrać, i poparli reformę ONZ. W sprawie Ukrainy nie odnotowano postępu, a Putin wykluczył bezpośrednie rozmowy z Kijowem po ukraińskich atakach na Most Krymski.",
-      "src": "https://www.cbsnews.com/news/trump-xi-putin-china-apec-summit/",
-      "srcName": "CBS News"
-    },
-    {
-      "date": "2026-11-20",
-      "type": "photo",
-      "id": "2026-11-20-wm-01",
-      "title": "Johnstown, Pensylwania – domy robotnicze",
-      "by": "Walker Evans, 1935",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Walker_Evans,_Johnstown_housing,_Pennsylvania,_1935.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Walker_Evans,_Johnstown_housing,_Pennsylvania,_1935.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-20",
-      "type": "article",
-      "id": "2026-11-20-ancient-greek-inventions",
-      "lang": "en",
-      "title": "Plato's alarm clock and other ancient Greek inventions",
-      "text": "A short video tour of Greek engineering, from a water-driven alarm clock credited to Plato to the Diolkos, a paved track for dragging ships across the Isthmus of Corinth. It also admits how little we know about how the famous war machines actually worked in battle.",
-      "img": "https://cdn8.openculture.com/2026/11/18222205/maxresdefault-66-1024x576.jpg",
-      "src": "https://www.openculture.com/2026/11/the-amazing-inventions-of-ancient-greece.html",
-      "srcName": "Open Culture"
-    },
-    {
-      "date": "2026-11-20",
-      "type": "photo",
-      "id": "2026-11-20-wm-02",
-      "title": "Nowy Jork – dorożka w wiosennym deszczu",
-      "by": "Alfred Stieglitz, ok. 1899",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Spring_Showers,_the_Coach_MET_DP233007.jpg/1280px-Spring_Showers,_the_Coach_MET_DP233007.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Spring_Showers,_the_Coach_MET_DP233007.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-20",
-      "type": "news",
-      "id": "2026-11-20-zmasowany-atak-rosji-alert-rcb",
-      "lang": "pl",
-      "title": "Zmasowany rosyjski atak na Ukrainę, polskie myśliwce poderwane",
-      "text": "W nocy Rosja zaatakowała ukraińskie miasta rakietami i dronami, co przedstawiano jako odwet za uderzenia w Most Krymski. RCB wysłało alert mieszkańcom części Lubelszczyzny i Podkarpacia, a Dowództwo Operacyjne poderwało lotnictwo i podniosło gotowość obrony powietrznej.",
-      "src": "https://www.polsatnews.pl/wiadomosc/2026-11-20/podniesiono-gotowosc-nocny-alert-rcb-wojsko-poderwalo-mysliwce/",
-      "srcName": "Polsat News"
-    },
-    {
-      "date": "2026-11-20",
-      "type": "photo",
-      "id": "2026-11-20-wm-03",
-      "title": "Indianapolis – przed domem towarowym Woolworth",
-      "by": "John Vachon, ok. 1940",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/3/38/F._W._Woolworth%27s,_Indianapolis,_c._1940.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:F._W._Woolworth%27s,_Indianapolis,_c._1940.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-20",
-      "type": "news",
-      "id": "2026-11-20-berlin-koalicja-chetnych-kushner",
-      "lang": "pl",
-      "title": "Koalicja chętnych w Berlinie, Kushner: Rosja akceptuje gwarancje dla Ukrainy",
-      "text": "Zełenski oraz ponad 40 europejskich przywódców spotkali się w Berlinie z wysłannikami USA Kushnerem i Witkoffem, a Trump dołączył telefonicznie po rozmowie z Putinem. Kushner twierdzi, że Moskwa jest gotowa przyjąć gwarancje bezpieczeństwa dla Kijowa wzorowane na NATO, ale termin kolejnej rundy rozmów nie został ustalony.",
-      "src": "https://www.pbs.org/newshour/world/kushner-says-russia-is-comfortable-with-nato-like-security-guarantees-for-ukraine-to-end-war-after-trump-talks-with-putin",
-      "srcName": "PBS NewsHour / AP"
-    },
-    {
-      "date": "2026-11-20",
-      "type": "photo",
-      "id": "2026-11-20-wm-04",
-      "title": "Londyn – woźnica omnibusu „Cast-Iron Billy”",
-      "by": "John Thomson, 1877",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/d/df/Cast-Iron_Billy_(6707471205).jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Cast-Iron_Billy_(6707471205).jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-20",
-      "type": "article",
-      "id": "2026-11-20-american-gothic-afterlife",
-      "lang": "en",
-      "title": "How American Gothic became everyone's favourite parody",
-      "text": "A review of Wanda M. Corn's new book, which uses her decades-long archive of spoofs to trace how Grant Wood's 1930 painting turned into a cultural icon. It also revisits the backlash Wood faced and his often overlooked life story.",
-      "img": "https://storage.ghost.io/c/51/f8/51f871d8-b6be-4a73-b958-0ca4fff0110a/content/images/size/w1200/2026/11/Untitled-Design--5-.jpg",
-      "src": "https://hyperallergic.com/how-american-gothic-took-on-a-life-of-its-own/",
-      "srcName": "Hyperallergic"
-    },
-    {
-      "date": "2026-11-20",
-      "type": "photo",
-      "id": "2026-11-20-wm-05",
-      "title": "Nowy Jork – chłopiec z kapeluszami na Bleecker Street",
-      "by": "Lewis Hine, ok. 1912",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Boy_carrying_hats._Blee-c-ker_St.,_N.Y._MET_DP237959.jpg/1280px-Boy_carrying_hats._Blee-c-ker_St.,_N.Y._MET_DP237959.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Boy_carrying_hats._Blee-c-ker_St.,_N.Y._MET_DP237959.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-20",
-      "type": "video",
-      "id": "2026-11-20-beastie-boys-sabotage",
-      "kind": "Teledysk · klasyka",
-      "title": "Beastie Boys – „Sabotage”",
-      "by": "reż. Spike Jonze",
-      "text": "Spike Jonze przebrał zespół w tanie peruki i wąsy, tworząc pastisz czołówek policyjnych seriali z lat 70. pełen pościgów, skoków i wybuchowej energii. W 1994 roku klip przegrał wszystkie pięć nominacji do MTV VMA, a w 2009 stacja przyznała mu nagrodę jako teledyskowi, który powinien był wtedy wygrać.",
-      "embed": {
-        "p": "yt",
-        "id": "z5rRZdiu1UE"
-      },
-      "img": "https://i.ytimg.com/vi/z5rRZdiu1UE/hqdefault.jpg",
-      "src": "https://en.wikipedia.org/wiki/Sabotage_(Beastie_Boys_song)",
-      "srcName": "Wikipedia"
-    },
-    {
-      "date": "2026-11-20",
-      "type": "news",
-      "id": "2026-11-20-trump-odpowiada-tuskowi",
-      "lang": "pl",
-      "title": "Trump odpowiada Tuskowi i mówi o dronach, które spadły w Polsce przez pomyłkę",
-      "text": "Pytany w Fox News o wpis premiera krytykujący nazwanie Putina przyjacielem, Trump stwierdził, że nic na to nie poradzi, a rosyjskie drony i rakiety miały trafić do Polski przypadkiem. Dodał też, że jego poparcie pomogło Tuskowi wygrać, choć w rzeczywistości przed wyborami w 2025 roku popierał Karola Nawrockiego.",
-      "src": "https://www.rp.pl/dyplomacja/art45518161-donald-trump-komentuje-wpis-donalda-tuska-w-polsce-przez-pomylke-ladowaly-drony-putina",
-      "srcName": "Rzeczpospolita"
-    },
-    {
-      "date": "2026-11-20",
-      "type": "photo",
-      "id": "2026-11-20-wm-06",
-      "title": "Paryż – rue Geoffroy-Saint-Hilaire",
-      "by": "Eugène Atget, 1898",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Rue_Geoffroy-Saint-Hilaire_Atget_1898.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Rue_Geoffroy-Saint-Hilaire_Atget_1898.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-20",
-      "type": "news",
-      "id": "2026-11-20-rozmowy-o-tk-zawieszone",
-      "lang": "pl",
-      "title": "Rozmowy o Trybunale Konstytucyjnym w Pałacu Prezydenckim zawieszone",
-      "text": "Prezydencki minister Zbigniew Bogucki poinformował, że trudne negocjacje z klubami w sprawie resetu TK zostały wstrzymane bez porozumienia. Uczestnicy mają w ciągu tygodnia przesłać własne propozycje, a w razie zbliżenia stanowisk rozmowy mogą zostać wznowione.",
-      "src": "https://www.polsatnews.pl/wiadomosc/2026-11-19/negocjacje-ws-trybunalu-konstytucyjnego-prezydencki-minister-podal-szczegoly/",
-      "srcName": "Polsat News"
-    },
-    {
-      "date": "2026-11-20",
-      "type": "photo",
-      "id": "2026-11-20-wm-07",
-      "title": "Hrabstwo Hale, Alabama – dzierżawcy bawełny",
-      "by": "Walker Evans, 1936",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/6/69/Frank_Tengle,_Bud_Fields,_and_Floyd_Burroughs,_cotton_sharecroppers,_Hale_County,_Alabama.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Frank_Tengle,_Bud_Fields,_and_Floyd_Burroughs,_cotton_sharecroppers,_Hale_County,_Alabama.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-20",
-      "type": "article",
-      "id": "2026-11-20-handover-photo-book",
-      "lang": "en",
-      "title": "A photo book rescues forgotten images from hard drives",
-      "text": "Handover, the debut book from the new imprint Pig Iron Works, collects overlooked pictures from 27 photographers in London and Manchester. Instead of commissioning new work, the editors asked contributors to dig through their own archives.",
-      "img": "https://images-prod.dazeddigital.com/1200/0-0-2364-1576/azure/dazed-prod/1450/9/1459843.jpg",
-      "src": "https://www.dazeddigital.com/art-photography/article/71386/1/handover-photo-book-jesse-glazzard-photography-manchester",
-      "srcName": "Dazed"
-    },
-    {
-      "date": "2026-11-20",
-      "type": "photo",
-      "id": "2026-11-20-wm-08",
-      "title": "Long Island City – „Ręka człowieka”, parowóz na torach",
-      "by": "Alfred Stieglitz, 1902",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Alfred_Stieglitz_-_The_Hand_of_Man_-_Google_Art_Project.jpg/1280px-Alfred_Stieglitz_-_The_Hand_of_Man_-_Google_Art_Project.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Alfred_Stieglitz_-_The_Hand_of_Man_-_Google_Art_Project.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-20",
-      "type": "news",
-      "id": "2026-11-20-mts-mjanma-ludobojstwo-rohingja",
-      "lang": "pl",
-      "title": "MTS: Mjanma dopuściła się ludobójstwa na Rohingjach",
-      "text": "Międzynarodowy Trybunał Sprawiedliwości po raz pierwszy w historii uznał państwo za odpowiedzialne za ludobójstwo, stosunkiem głosów 9 do 6 sędziów. Mjanma ma ukarać winnych, umożliwić powrót uchodźców i w ciągu dwóch lat przedstawić plan zadośćuczynienia.",
-      "src": "https://www.aljazeera.com/news/2026/11/19/what-the-icj-ruling-means-for-the-rohingya",
-      "srcName": "Al Jazeera"
-    },
-    {
-      "date": "2026-11-20",
-      "type": "photo",
-      "id": "2026-11-20-wm-09",
-      "title": "Dover, Delaware – plac The Green",
-      "by": "John Vachon, ok. 1938",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/8/8f/The_Green,_Dover_(Kent_County,_Delaware).jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:The_Green,_Dover_(Kent_County,_Delaware).jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-20",
-      "type": "news",
-      "id": "2026-11-20-zakaz-nocnej-sprzedazy-alkoholu",
-      "lang": "pl",
-      "title": "Sejm przegłosował poprawki: nocny zakaz sprzedaży alkoholu w całym kraju",
-      "text": "Ustawa wprowadza zakaz handlu alkoholem w godzinach 22-6 z wyjątkiem gastronomii, a także zakaz reklamy i promocji typu 6+6. Posłowie przyjęli większość poprawek Senatu, odrzucając jednak zgodę na reklamę piwa bezalkoholowego.",
-      "src": "https://www.polsatnews.pl/wiadomosc/2026-11-19/zakaz-nocnej-sprzedazy-alkoholu-sejm-podjal-decyzje/",
-      "srcName": "Polsat News"
-    },
-    {
-      "date": "2026-11-20",
-      "type": "photo",
-      "id": "2026-11-20-wm-10",
-      "title": "Londyn – „Dom skazańca”",
-      "by": "John Thomson, 1877",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/f/f2/A_Convicts_Home_(6169602486).jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:A_Convicts_Home_(6169602486).jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-20",
-      "type": "video",
-      "id": "2026-11-20-morrissey-zoom-zoom-the-little-boy",
-      "kind": "Teledysk",
-      "title": "Morrissey – „Zoom Zoom the Little Boy”",
-      "by": "reż. Lewis Cater (Tuff)",
-      "text": "Cichy, zaczytany chłopiec spędza dni nad coraz poważniejszymi książkami, a wokół niego stopniowo gromadzą się zwierzęta. Lewis Cater robi z tego spokojną, niemal baśniową przypowieść o tym, jak traktujemy planetę i co jeszcze możemy zmienić.",
-      "embed": {
-        "p": "yt",
-        "id": "wbR0DrBwtmU"
-      },
-      "img": "https://admin.promonews.tv/sites/default/files/styles/bmvd_list/public/webform/ZZ4.jpg?itok=F3Jg6P8P",
-      "src": "https://www.promonews.tv/videos/2026/11/18/morrissey-zoom-zoom-little-boy-lewis-cater/97020",
-      "srcName": "Promonews"
-    },
-    {
-      "date": "2026-11-20",
-      "type": "article",
-      "id": "2026-11-20-teaching-sparrows-lost-songs",
-      "lang": "en",
-      "title": "A physicist tries to teach sparrows songs they have forgotten",
-      "text": "Argentine physicist Gabriel Mindlin found that some rufous-collared sparrow songs have vanished since the 1960s, so he rebuilt them with mathematical models. This short documentary follows his robotic tutors as they test whether young wild birds will learn the lost melodies.",
-      "img": "https://images.aeonmedia.co/images/f6569bab-ec9d-4c43-b83d-aba8d9e34b4d/dreams-of-birds-cover.jpg?width=1200&quality=75&format=auto",
-      "src": "https://aeon.co/videos/a-physicists-audacious-plan-to-teach-birds-long-lost-songs",
-      "srcName": "Aeon"
-    },
-    {
-      "date": "2026-11-20",
-      "type": "photo",
-      "id": "2026-11-20-wm-11",
-      "title": "Nowy Jork – gazeciarze po popołudniowe wydanie",
-      "by": "Lewis Hine, ok. 1910",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/6/61/Newsboys_and_newsgirl._Getting_afternoon_papers._New_York_City._-_NARA_-_523329.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Newsboys_and_newsgirl._Getting_afternoon_papers._New_York_City._-_NARA_-_523329.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-20",
-      "type": "news",
-      "id": "2026-11-20-zondacrypto-areszty",
-      "lang": "pl",
-      "title": "Trzy osoby aresztowane w aferze giełdy Zondacrypto",
-      "text": "Sąd na wniosek prokuratury zastosował trzymiesięczny areszt wobec udziałowca BitBay, dyrektorki finansowej i prawniczki spółki prowadzącej giełdę kryptowalut. Areszt można zamienić na poręczenie majątkowe w wysokości miliona złotych od osoby.",
-      "src": "https://tvn24.pl/polska/afera-zondacrypto-trzy-osoby-aresztowane-st9348024",
-      "srcName": "TVN24"
-    },
-    {
-      "date": "2026-11-20",
-      "type": "photo",
-      "id": "2026-11-20-wm-12",
-      "title": "San Juan, Portoryko – Calle de Rafael Cordero",
-      "by": "Jack Delano, ok. 1941",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/4/46/Calle_de_Rafael_Cordero_in_San_Juan,_Puerto_Rico_LOC_2179157820.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Calle_de_Rafael_Cordero_in_San_Juan,_Puerto_Rico_LOC_2179157820.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-20",
-      "type": "news",
-      "id": "2026-11-20-korea-pln-wzbogacanie-uranu",
-      "lang": "pl",
-      "title": "MAEA: Korea Północna rozbudowuje zakład wzbogacania uranu w Jongbjon",
-      "text": "Szef MAEA Rafael Grossi poinformował, że Pjongjang od września do października rozbudował zakład wzbogacania uranu, i nazwał to skrajnie niepokojącym. Korea Północna odrzuca żądania rozbrojenia, a inspektorzy agencji od lat nie mają tam dostępu.",
-      "src": "https://www.aljazeera.com/news/2026/11/19/north-korea-expanding-uranium-enrichment-facility-un-nuclear-watchdog-says",
-      "srcName": "Al Jazeera"
-    },
-    {
-      "date": "2026-11-20",
-      "type": "article",
-      "id": "2026-11-20-vhils-silver-building-sao-paulo",
-      "lang": "en",
-      "title": "A São Paulo colonial house wrapped in emergency foil",
-      "text": "Vhils and Marcelo Cidade covered a colonial-style building in Pinheiros with reflective thermal blankets that still reveal its arches and ornament. The shimmering skin mirrors passersby and nods to Christo's wrapped Reichstag and Warhol's silver Factory.",
-      "img": "https://www.thisiscolossal.com/wp-content/uploads/2026/11/vhils-5.jpg",
-      "src": "https://www.thisiscolossal.com/2026/11/vhils-marcelo-cidade-sao-paolo-2878/",
-      "srcName": "Colossal"
-    },
-    {
-      "date": "2026-11-20",
-      "type": "news",
-      "id": "2026-11-20-holownia-ambasador-watykan",
-      "lang": "pl",
-      "title": "Hołownia bliżej placówki w Watykanie, decyzja należy do prezydenta",
-      "text": "Konwent Służby Zagranicznej pozytywnie zaopiniował kandydaturę wicemarszałka Sejmu na ambasadora przy Stolicy Apostolskiej. Pałac Prezydencki zapowiada jednak, że nie zrobi wyjątku dla jednej nominacji bez szerszego porozumienia z rządem w sprawie ambasadorów.",
-      "src": "https://tvn24.pl/swiat/szymon-holownia-ambasadorem-w-watykanie-komentarz-donalda-tuska-st9347258",
-      "srcName": "TVN24"
-    },
-    {
-      "date": "2026-11-20",
-      "type": "article",
-      "id": "2026-11-20-lunapark-europa-wozniak",
-      "lang": "pl",
-      "title": "Ryszard Woźniak i opuszczony lunapark jako metafora Europy",
-      "text": "W radomskiej Elektrowni można do 22 listopada zobaczyć ponad sto obrazów Ryszarda Woźniaka z ostatniego ćwierćwiecza. Punktem wyjścia wystawy jest zamknięty warszawski lunapark, przez który artysta przygląda się polskim nastrojom wobec Unii Europejskiej.",
-      "img": "https://magazynszum.pl/wp-content/uploads/2026/11/fot-tomasz-mosionek-mcsw-doku-wozniak-lunapark-europa-261028-t1a9673-1440x960.jpg",
-      "src": "https://magazynszum.pl/lunapark-europa-ryszarda-wozniaka-w-mcsw-elektrownia-w-radomiu/",
-      "srcName": "Magazyn SZUM"
-    },
-    {
-      "date": "2026-11-20",
-      "type": "article",
-      "id": "2026-11-20-jadro-ciemnosci-szczecin",
-      "lang": "pl",
-      "title": "Conrad w Szczecinie: język, który usprawiedliwia przemoc",
-      "text": "Anna Jazgarska recenzuje szczecińską inscenizację Jądra ciemności, która pokazuje, jak opowieść o kolonializmie przetrwała w dzisiejszym języku zysku, sukcesu i przygody. Spektakl bywa męczący, ale zmusza widza do spojrzenia na to, czego wolałby nie nazywać.",
-      "src": "https://www.dwutygodnik.com/artykul/12758-czy-kiedys-pan-sie-nasyci.html",
-      "srcName": "Dwutygodnik"
-    },
-    {
-      "date": "2026-11-20",
-      "type": "video",
-      "id": "2026-11-20-kendrick-lamar-not-like-us",
-      "kind": "Teledysk · nagroda",
-      "title": "Kendrick Lamar – „Not Like Us”",
-      "by": "reż. Dave Free i Kendrick Lamar",
-      "text": "Zwycięzca nagrody Grammy 2025 w kategorii Best Music Video: triumfalny portret Compton, nakręcony przez Kendricka Lamara razem z Dave'em Free jako uliczna celebracja po głośnym konflikcie z Drake'iem. Tej samej nocy utwór zgarnął też statuetki za nagranie i piosenkę roku.",
-      "embed": {
-        "p": "yt",
-        "id": "H58vbez_m4E"
-      },
-      "img": "https://admin.promonews.tv/sites/default/files/styles/bmvd_list/public/Kendrick%20Lamar%20Not%20Like%20Us%202_0.png?itok=zcrw774v",
-      "src": "https://www.promonews.tv/news/2025/02/03/2025-grammys-kendrick-lamars-not-us-wins-best-music-video/89914",
-      "srcName": "Promonews"
     }
   ]
 }
