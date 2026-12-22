@@ -1,6 +1,367 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "items": [
+    {
+      "id": "2026-12-22-orelsan-yoroi",
+      "date": "2026-12-22",
+      "type": "video",
+      "kind": "Teledysk",
+      "title": "OrelSan feat. Thomas Bangalter – „Yoroï”",
+      "by": "reż. Quentin Deronzier (LP / La Pac)",
+      "text": "Jedno ujęcie bez cięć: OrelSan w pętli jak z gry wideo raz po raz przegrywa bójkę z setką kaskaderów, aż rada Alaina Chabata pozwala mu się wyrwać. Walka stopniowo zamienia się w taniec i autoironiczny finał.",
+      "embed": {
+        "p": "yt",
+        "id": "onRUVh8kC1g"
+      },
+      "img": "https://admin.promonews.tv/sites/default/files/styles/bmvd_list/public/%20Orelsan%20ft%20Thomas%20Bangalter%20%27YoroI%CC%88%27%20by%20Quentin%20Deronzier.png?itok=bSZY3bMl",
+      "src": "https://www.promonews.tv/videos/2026/12/21/orelsan-ft-thomas-bangalter-yoro%C3%AF-quentin-deronzier/97320",
+      "srcName": "Promonews"
+    },
+    {
+      "id": "2026-12-22-trump-ajzenkot-mar-a-lago",
+      "date": "2026-12-22",
+      "type": "news",
+      "lang": "pl",
+      "title": "Ajzenkot u Trumpa w Mar-a-Lago",
+      "text": "Nowy premier Izraela Gadi Ajzenkot spotyka się we wtorek na Florydzie z Donaldem Trumpem – to ich pierwsza rozmowa w cztery oczy od objęcia przez niego urzędu 10 grudnia. Głównym tematem ma być wspólna strategia wobec Iranu, a Ajzenkot chce przede wszystkim zablokować Teheranowi drogę do broni jądrowej.",
+      "src": "https://www.rmf24.pl/fakty/swiat/news-nowy-premier-izraela-jedzie-do-donalda-trumpa-chce-konkretow,nIdn,1031166",
+      "srcName": "RMF24"
+    },
+    {
+      "id": "2026-12-22-wm-01",
+      "date": "2026-12-22",
+      "type": "photo",
+      "title": "Long Island City, parowóz na torowisku – „Ręka człowieka”",
+      "by": "Alfred Stieglitz, 1902",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Alfred_Stieglitz_-_The_Hand_of_Man_-_Google_Art_Project.jpg/1280px-Alfred_Stieglitz_-_The_Hand_of_Man_-_Google_Art_Project.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Alfred_Stieglitz_-_The_Hand_of_Man_-_Google_Art_Project.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "id": "2026-12-22-wm-02",
+      "date": "2026-12-22",
+      "type": "photo",
+      "title": "Nowy Jork, gazeciarze i gazeciarka po popołudniowe wydania",
+      "by": "Lewis Hine, ok. 1910",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Newsboys_and_newsgirl._Getting_afternoon_papers._New_York_City._-_NARA_-_523329.jpg/1280px-Newsboys_and_newsgirl._Getting_afternoon_papers._New_York_City._-_NARA_-_523329.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Newsboys_and_newsgirl._Getting_afternoon_papers._New_York_City._-_NARA_-_523329.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "id": "2026-12-22-asteroidy-za-szybkie",
+      "date": "2026-12-22",
+      "type": "article",
+      "lang": "en",
+      "title": "Asteroidy, które kręcą się za szybko, by przetrwać",
+      "by": "Robin George Andrews",
+      "text": "Pierwsze obserwacje Obserwatorium Very C. Rubin ujawniły 66 asteroid obracających się szybciej, niż pozwala uznana dotąd granica około 2,2 godziny – niektóre dwukilometrowe bryły robią pełny obrót w kilka minut. Sugeruje to, że wiele dużych asteroid to lite skały lub metal, a nie luźne kupki gruzu, co ma znaczenie m.in. dla obrony planetarnej.",
+      "img": "https://www.quantamagazine.org/wp-content/uploads/2026/12/Spinning-Asteroids-cr.Raven-Jiang-Social.jpg",
+      "src": "https://www.quantamagazine.org/these-asteroids-are-spinning-so-fast-they-should-self-destruct-why-dont-they-20261216/",
+      "srcName": "Quanta Magazine"
+    },
+    {
+      "id": "2026-12-22-abw-gdansk-gru-podpalenie",
+      "date": "2026-12-22",
+      "type": "news",
+      "lang": "pl",
+      "title": "ABW udaremniła podpalenie na zlecenie GRU",
+      "text": "Agenci ABW zatrzymali w Gdańsku czterech Polaków, którzy na zlecenie rosyjskiego wywiadu wojskowego mieli podpalić magazyn z oponami dla armii ukraińskiej. Usłyszeli zarzuty szpiegostwa, a zapłatę mieli dostawać w kryptowalutach przez pośrednika z Włoch.",
+      "src": "https://tvn24.pl/polska/planowali-podpalenie-na-zlecenie-rosji-akcja-abw-w-gdansku-st9398279",
+      "srcName": "TVN24"
+    },
+    {
+      "id": "2026-12-22-wm-03",
+      "date": "2026-12-22",
+      "type": "photo",
+      "title": "Kalifornia, dwaj wędrowcy na szosie do Los Angeles",
+      "by": "Dorothea Lange, 1937",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Toward_Los_Angeles,_CA_8b31801u_original.jpg/1280px-Toward_Los_Angeles,_CA_8b31801u_original.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Toward_Los_Angeles,_CA_8b31801u_original.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "id": "2026-12-22-gus-przemysl-listopad",
+      "date": "2026-12-22",
+      "type": "news",
+      "lang": "pl",
+      "title": "Przemysł przyspieszył o 9 proc.",
+      "text": "Produkcja przemysłowa w listopadzie wzrosła rok do roku o 9 proc., najmocniej od ponad czterech lat i wyraźnie powyżej prognoz, choć część wzrostu dał dodatkowy dzień roboczy. Przeciętna pensja w firmach sięgnęła ok. 9,6 tys. zł brutto (+5,7 proc.), zatrudnienie nadal lekko spada, a budownictwo skurczyło się o 2,7 proc.",
+      "src": "https://www.rp.pl/gospodarka/art45667761-listopad-przyniosl-przemyslowe-zaskoczenie-i-spokoj-na-rynku-pracy",
+      "srcName": "Rzeczpospolita"
+    },
+    {
+      "id": "2026-12-22-ami-paris-reunion",
+      "date": "2026-12-22",
+      "type": "video",
+      "kind": "Film modowy",
+      "title": "Ami Paris – „Reunion” (kolekcja wiosna-lato 2022)",
+      "by": "reż. Sandra Winther",
+      "text": "Dwoje tancerzy Opery Paryskiej, Letizia Galloni i Simon Le Borgne, szuka siebie nawzajem wśród ruin hiszpańskiego Belchite. Krótki film taneczny, w którym ubrania z kolekcji poruszają się razem z choreografią.",
+      "embed": {
+        "p": "yt",
+        "id": "kVEjQzegJmg"
+      },
+      "dur": 187,
+      "img": "https://www.nowness.com/media/2urgrato/reunion-ami-paris.jpg",
+      "src": "https://www.nowness.com/films/reunion-ami-paris/",
+      "srcName": "NOWNESS"
+    },
+    {
+      "id": "2026-12-22-wm-04",
+      "date": "2026-12-22",
+      "type": "photo",
+      "title": "Georgia, dzierżawcy przy pieleniu bawełny",
+      "by": "Jack Delano, 1941",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Sharecroppers_chopping_cotton_-_1941.jpg/1280px-Sharecroppers_chopping_cotton_-_1941.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Sharecroppers_chopping_cotton_-_1941.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "id": "2026-12-22-wm-05",
+      "date": "2026-12-22",
+      "type": "photo",
+      "title": "Tuskegee w Alabamie, lekcja historii w Instytucie",
+      "by": "Frances Benjamin Johnston, 1902",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/History_class_at_Tuskegee.jpg/1280px-History_class_at_Tuskegee.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:History_class_at_Tuskegee.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "id": "2026-12-22-microverdi-najmniejszy-suv",
+      "date": "2026-12-22",
+      "type": "article",
+      "lang": "en",
+      "title": "Microverdi – najmniejszy SUV świata od twórców Microlino",
+      "by": "Jennifer Hahn",
+      "text": "Firma Micro pokazała elektryczny mikro-SUV z napędem na cztery koła, krótszy niż trzy metry, z wymiennymi panelami, które zmieniają go w kabriolet, buggy albo pikapa. Auto ma trafić do produkcji pod koniec 2027 roku, a najsłabsza wersja ma kosztować około 15 tys. euro.",
+      "img": "https://static-2026.dezeen.com/uploads/2026/12/microverdi-micro-suv_dezeen_2364_col_3.jpg",
+      "src": "https://www.dezeen.com/2026/12/21/micro-microverdi-worlds-smallest-suv/",
+      "srcName": "Dezeen"
+    },
+    {
+      "id": "2026-12-22-trump-wybory-sfalszowane",
+      "date": "2026-12-22",
+      "type": "news",
+      "lang": "pl",
+      "title": "Trump znów mówi o sfałszowanych wyborach",
+      "text": "Po tym, jak biuro dyrektora wywiadu narodowego zakończyło tajny raport o obcej ingerencji w listopadowe wybory połówkowe, Trump napisał, że wybory były ustawione, nie przedstawiając dowodów. Zapowiedział odtajnienie raportu; w wyborach demokraci zdobyli wyraźną większość w obu izbach Kongresu.",
+      "src": "https://tvn24.pl/swiat/usa-donald-trump-podwaza-wyniki-wyborow-polowkowych-nie-pokazuje-dowodow-st9398217",
+      "srcName": "TVN24"
+    },
+    {
+      "id": "2026-12-22-wm-06",
+      "date": "2026-12-22",
+      "type": "photo",
+      "title": "Waco w Teksasie, chłopiec-posłaniec firmy telegraficznej",
+      "by": "Lewis Hine, 1913",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Lewis_W._Hine_(American_-_(Messenger_Boy_for_Mackay_Telegraph_Company,_Waco,_Texas)_-_Google_Art_Project.jpg/1280px-Lewis_W._Hine_(American_-_(Messenger_Boy_for_Mackay_Telegraph_Company,_Waco,_Texas)_-_Google_Art_Project.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Lewis_W._Hine_(American_-_(Messenger_Boy_for_Mackay_Telegraph_Company,_Waco,_Texas)_-_Google_Art_Project.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "id": "2026-12-22-sn-dyzury-sedziow",
+      "date": "2026-12-22",
+      "type": "news",
+      "lang": "pl",
+      "title": "Sędziowie SN dyżurują przez święta",
+      "text": "Sędziowie Sądu Najwyższego mają przez kilka tygodni, także w święta, całodobowo dyżurować w gmachu sądu, obawiając się działań ministra sprawiedliwości Waldemara Żurka. Po wecie prezydenta wobec ustawy praworządnościowej minister zapowiedział plan B wobec SN.",
+      "src": "https://www.onet.pl/informacje/onetwiadomosci/sedziowie-spedza-swieta-w-gmachu-sn-obawiaja-sie-zapowiedzi-zurka/1er2f95,79cfc278",
+      "srcName": "Onet"
+    },
+    {
+      "id": "2026-12-22-wm-07",
+      "date": "2026-12-22",
+      "type": "photo",
+      "title": "San Francisco, ulica w dniach trzęsienia ziemi i pożaru",
+      "by": "Arnold Genthe, 1906",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/San_Francisco_earthquake_and_fire_of_1906_-_Genthe_-_LOC.png/1280px-San_Francisco_earthquake_and_fire_of_1906_-_Genthe_-_LOC.png",
+      "src": "https://commons.wikimedia.org/wiki/File:San_Francisco_earthquake_and_fire_of_1906_-_Genthe_-_LOC.png",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "id": "2026-12-22-chemical-brothers-wide-open",
+      "date": "2026-12-22",
+      "type": "video",
+      "kind": "Teledysk · nagroda",
+      "title": "The Chemical Brothers feat. Beck – „Wide Open”",
+      "by": "reż. Dom & Nic (Outsider)",
+      "text": "Tancerka w jednym długim ujęciu powoli zamienia się w ażurową, przezroczystą konstrukcję, a jej ciało znika kawałek po kawałku. Na UK Music Video Awards 2016 klip wygrał w kategoriach najlepszy teledysk taneczny (UK) i najlepsze efekty wizualne.",
+      "embed": {
+        "p": "yt",
+        "id": "BC2dRkm8ATU"
+      },
+      "dur": 331,
+      "img": "https://i.ytimg.com/vi/BC2dRkm8ATU/hqdefault.jpg",
+      "src": "https://www.promonews.tv/news/2016/10/21/uk-music-video-awards-2016-all-winners/44192/",
+      "srcName": "Promonews"
+    },
+    {
+      "id": "2026-12-22-wm-08",
+      "date": "2026-12-22",
+      "type": "photo",
+      "title": "Oakland, zamknięty sklep z szyldem „I am an American” po nakazie ewakuacji",
+      "by": "Dorothea Lange, 1942",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Oakland,_California._Following_evacuation_orders,_this_store,_at_13th_and_Franklin_Streets,_was_clo_._._._-_NARA_-_537833.jpg/1280px-Oakland,_California._Following_evacuation_orders,_this_store,_at_13th_and_Franklin_Streets,_was_clo_._._._-_NARA_-_537833.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Oakland,_California._Following_evacuation_orders,_this_store,_at_13th_and_Franklin_Streets,_was_clo_._._._-_NARA_-_537833.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "id": "2026-12-22-zakupy-muzeow-2026",
+      "date": "2026-12-22",
+      "type": "article",
+      "lang": "en",
+      "title": "15 najważniejszych muzealnych nabytków 2026 roku",
+      "by": "Anna Lee",
+      "text": "Hyperallergic podsumowuje rok w kolekcjach: V&A kupiło pierwszy film wrzucony na YouTube, a waszyngtońska National Gallery of Art zdobyła swój pierwszy obraz Artemisii Gentileschi. Zestawienie pokazuje też, jak bardzo prywatni darczyńcy kształtują to, co oglądamy w muzeach.",
+      "img": "https://storage.ghost.io/c/51/f8/51f871d8-b6be-4a73-b958-0ca4fff0110a/content/images/size/w1200/2026/12/Del-Curfman_Untitled_HR.jpg",
+      "src": "https://hyperallergic.com/15-defining-museum-acquisitions-of-2026/",
+      "srcName": "Hyperallergic"
+    },
+    {
+      "id": "2026-12-22-ormuz-dwa-statki-w-ogniu",
+      "date": "2026-12-22",
+      "type": "news",
+      "lang": "pl",
+      "title": "Kolejne statki trafione w cieśninie Ormuz",
+      "text": "Masowiec i tankowiec zostały trafione niezidentyfikowanymi pociskami w cieśninie Ormuz i stanęły w ogniu, ale według brytyjskiej agencji UKMTO nikt nie ucierpiał. Iran od miesięcy atakuje jednostki płynące przez cieśninę bez jego zgody, a w ostatnich dwóch miesiącach ataki się nasiliły.",
+      "src": "https://www.polsatnews.pl/wiadomosc/2026-12-21/atak-w-ciesninie-ormuz-dwa-statki-w-ogniu-ostrzezenia-brytyjskiego-wywiadu/",
+      "srcName": "Polsat News"
+    },
+    {
+      "id": "2026-12-22-wm-09",
+      "date": "2026-12-22",
+      "type": "photo",
+      "title": "Garaż Greyhounda, mechanik przy tylnej osi autobusu",
+      "by": "Esther Bubley, 1943",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/1/19/A_mechanic_working_on_a_rear_axle_housing_at_the_Greyhound_garage_8d32907v.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:A_mechanic_working_on_a_rear_axle_housing_at_the_Greyhound_garage_8d32907v.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "id": "2026-12-22-escape-room-koszalin-wyrok",
+      "date": "2026-12-22",
+      "type": "news",
+      "lang": "pl",
+      "title": "Wyższe kary za pożar escape roomu",
+      "text": "Sąd Apelacyjny w Szczecinie prawomocnie skazał właściciela koszalińskiego escape roomu na 7 lat więzienia, a pracownika na 7,5 roku za pożar z 2019 r., w którym zginęło pięć 15-latek. Skazani mają też zapłacić rodzicom ofiar łącznie 2 mln zł.",
+      "src": "https://www.polsatnews.pl/wiadomosc/2026-12-21/smierc-nastolatek-w-escape-roomie-zapadly-prawomocne-wyroki/",
+      "srcName": "Polsat News"
+    },
+    {
+      "id": "2026-12-22-wm-10",
+      "date": "2026-12-22",
+      "type": "photo",
+      "title": "Nowy Jork, kamienice Hell's Kitchen i „Sebastopol”",
+      "by": "Jacob Riis, ok. 1890",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Jacob_Riis_-_Hells_Kitchen_and_Sebastopol_-_photograph.jpg/1280px-Jacob_Riis_-_Hells_Kitchen_and_Sebastopol_-_photograph.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Jacob_Riis_-_Hells_Kitchen_and_Sebastopol_-_photograph.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "id": "2026-12-22-wm-11",
+      "date": "2026-12-22",
+      "type": "photo",
+      "title": "Corozal w Portoryko, ulica miasteczka",
+      "by": "Jack Delano, ok. 1941–1942",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Jack_Delano_-_Corozal,_Puerto_Rico.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Jack_Delano_-_Corozal,_Puerto_Rico.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "id": "2026-12-22-manchester-orchestra-simple-math",
+      "date": "2026-12-22",
+      "type": "video",
+      "kind": "Teledysk · klasyka",
+      "title": "Manchester Orchestra – „Simple Math”",
+      "by": "reż. Daniels (Prettybird)",
+      "text": "Wczesny klip Daniela Kwana i Daniela Scheinerta: wokalista zawieszony w chwili wypadku samochodowego przewija w głowie sceny z dzieciństwa i dorosłości. Zwolnione, filmowe obrazy zapowiadają już styl twórców „Wszystko wszędzie naraz”.",
+      "embed": {
+        "p": "yt",
+        "id": "PaMiVDZu_T4"
+      },
+      "dur": 321,
+      "img": "https://i.ytimg.com/vi/PaMiVDZu_T4/hqdefault.jpg",
+      "src": "https://promonews.tv/videos/2011/04/15/manchester-orchestras-simple-math-daniels/8420",
+      "srcName": "Promonews"
+    },
+    {
+      "id": "2026-12-22-raija-jokinen-len",
+      "date": "2026-12-22",
+      "type": "article",
+      "lang": "en",
+      "title": "Postacie utkane z lnu: rzeźby Raiji Jokinen",
+      "by": "Grace Ebert",
+      "text": "Fińska artystka łączy giętkie włókna lnu z maszynowym przeszyciem, tworząc postacie jednocześnie zwarte i ażurowe, na granicy figuracji i abstrakcji. W nowych pracach eksperymentuje z rzucanym cieniem i okrągłymi kieszeniami w materiale; w styczniu pokaże je w berlińskiej Galerie Pleiku.",
+      "img": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/RaijaJokinen_ASecret_2022_1-e1797862930634.jpg",
+      "src": "https://www.thisiscolossal.com/2026/12/raija-jokinen-flax-figure-sculptures/",
+      "srcName": "Colossal"
+    },
+    {
+      "id": "2026-12-22-ebola-kongo-who",
+      "date": "2026-12-22",
+      "type": "news",
+      "lang": "pl",
+      "title": "Szef WHO: bez pokoju nie zatrzymamy eboli",
+      "text": "Tedros Adhanom Ghebreyesus podczas wizyty w Kiwu Północnym ponowił apel o humanitarny rozejm, bo walki z rebeliantami ADF utrudniają opanowanie epidemii eboli. Od maja zakaziło się ponad 13 tys. osób, a mniej więcej połowa zmarła; na ten szczep nie ma zatwierdzonej szczepionki.",
+      "src": "https://wiadomosci.onet.pl/swiat/demokratyczna-republika-konga-walczy-z-ebola-i-przemoca-who-apeluje-o-pokoj/fhsh7je",
+      "srcName": "Onet"
+    },
+    {
+      "id": "2026-12-22-bodnar-odwolany-ambasador",
+      "date": "2026-12-22",
+      "type": "news",
+      "lang": "pl",
+      "title": "Ambasador Ukrainy w Polsce odwołany",
+      "text": "Wołodymyr Zełenski odwołał Wasyla Bodnara z funkcji ambasadora Ukrainy w Polsce, a także ambasadora w Czechach. Bodnar ma wkrótce zostać wiceministrem spraw zagranicznych; następcy jeszcze nie wskazano.",
+      "src": "https://www.polsatnews.pl/wiadomosc/2026-12-21/zelenski-odwolal-dwoch-ambasadorow-jeden-urzedowal-w-polsce/",
+      "srcName": "Polsat News"
+    },
+    {
+      "id": "2026-12-22-pawilon-pryzmat-malezja",
+      "date": "2026-12-22",
+      "type": "article",
+      "lang": "en",
+      "title": "Pawilon jak pryzmat, który maluje gości kolorem",
+      "by": "Kate Mothes",
+      "text": "„First Light” Pameli Poh Sin Tan to ażurowa, organiczna konstrukcja ze stali i opalizujących paneli akrylowych, przez którą można swobodnie przechodzić. Rzucane przez nią kolorowe cienie zlewają się w tęczowe plamy; instalację można oglądać do 3 stycznia w Putrajaya w Malezji.",
+      "img": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/poh-sin-5.jpg",
+      "src": "https://www.thisiscolossal.com/2026/12/poh-sin-studio-first-light-public-art-installation/",
+      "srcName": "Colossal"
+    },
+    {
+      "id": "2026-12-22-teheran-eksplozja-pickupa",
+      "date": "2026-12-22",
+      "type": "news",
+      "lang": "pl",
+      "title": "Wybuch auta pod Teheranem, dwie ofiary",
+      "text": "W Safadaszcie na zachód od Teheranu eksplodował pikap, zabijając właściciela prywatnej firmy i jego kierowcę. Część irańskich mediów mówi o zamachu i sugeruje udział Izraela, ale władze lokalne twierdzą, że za wcześnie na takie wnioski.",
+      "src": "https://www.rmf24.pl/fakty/swiat/news-eksplozja-pick-upa-w-safadaszcie-pod-teheranem-iranczycy-spe,nIdn,1031143",
+      "srcName": "RMF24"
+    },
+    {
+      "id": "2026-12-22-marta-meszaros-nie-zyje",
+      "date": "2026-12-22",
+      "type": "article",
+      "lang": "pl",
+      "title": "Odeszła Márta Mészáros, pionierka kina kobiet",
+      "by": "PAP / Alicja Podskoczy",
+      "text": "Węgierska reżyserka zmarła w wieku 95 lat; za „Adopcję” z 1975 roku jako pierwsza kobieta zdobyła Złotego Niedźwiedzia w Berlinie. W swoich filmach, także w autobiograficznym cyklu „Dzienników”, opowiadała o kobiecych wyborach i tożsamości, a z Polską łączyły ją praca i wieloletni związek z Janem Nowickim.",
+      "img": "https://i.gremicdn.pl/image/free/8bbbaf5137575a76803ebea3baedc7e6/?t=crop:3694:2291:nowe:0:673.21772754313,resize:fill:2000:1250&ctx=preview",
+      "src": "https://www.rp.pl/film/art45660401-nie-zyje-rezyserka-marta-meszaros-byla-pionierka-w-historii-swiatowego-kina",
+      "srcName": "Rzeczpospolita"
+    },
+    {
+      "id": "2026-12-22-witkowski-substancja",
+      "date": "2026-12-22",
+      "type": "article",
+      "lang": "pl",
+      "title": "Witkowski i zbrodnia na dworze Potockich",
+      "by": "Jakub Wojtaszczyk",
+      "text": "Rozmowa z Michałem Witkowskim o powieści „Substancja”, osnutej wokół zaginięcia Gertrudy Komorowskiej, która w 1770 roku potajemnie poślubiła syna magnata Potockiego i najpewniej została zamordowana. Autor przenosi tę historię do pałacu w Krystynopolu, mieszając ją z postaciami z wcześniejszych książek i pytając o sens queerowej lektury.",
+      "img": "https://cdn.oko.press/cdn-cgi/image/trim=534;0;540;0,width=1200,quality=75/https://cdn.oko.press/2026/12/20261218-Witkowski-Substancja-ilu-IK.jpg",
+      "src": "https://oko.press/substancja-czyli-czary-seks-i-zbrodnia-na-dworze-potockich-nowa-ksiazka-witkowskiego",
+      "srcName": "OKO.press"
+    },
     {
       "id": "2026-12-21-keg-call-me-satan",
       "date": "2026-12-21",
@@ -10647,359 +11008,6 @@
       "by": "Dorothea Lange, 1939",
       "img": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Dorothea_Lange,_Farmers_who_have_bought_machinery_cooperatively,_West_Carlton,_Yamhill_County,_Oregon,_1939.jpg",
       "src": "https://commons.wikimedia.org/wiki/File:Dorothea_Lange,_Farmers_who_have_bought_machinery_cooperatively,_West_Carlton,_Yamhill_County,_Oregon,_1939.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-21",
-      "type": "video",
-      "id": "2026-11-21-kenzo-yo-my-saint",
-      "kind": "Film modowy",
-      "title": "KENZO – „Yo! My Saint”",
-      "by": "reż. Ana Lily Amirpour",
-      "text": "Ana Lily Amirpour przepisuje słynną scenę sesji zdjęciowej z „Powiększenia” Antonioniego na rozmowę dwóch kobiet, z Kiko Mizuharą przed obiektywem i Karen O w roli asystentki fotografa. Film do kolekcji Kenzo wiosna-lato 2018 płynie w rytm piosenki „Yo! My Saint”, którą Karen O nagrała specjalnie do niego z Michaelem Kiwanuką.",
-      "embed": {
-        "p": "vimeo",
-        "id": "250736468"
-      },
-      "dur": 556,
-      "img": "https://images-prod.dazeddigital.com/1200/90-162-1347-898/azure/dazed-prod/1220/9/1229954.jpg",
-      "src": "https://www.dazeddigital.com/fashion/article/38600/1/ana-lily-amirpour-film-reimagines-blow-up-for-kenzo-starring-karen-o",
-      "srcName": "Dazed"
-    },
-    {
-      "date": "2026-11-21",
-      "type": "news",
-      "id": "2026-11-21-rosyjskie-rakiety-ch101-w-polsce",
-      "lang": "pl",
-      "title": "Szef MON: w Polsce spadły dwie rosyjskie rakiety i dron",
-      "text": "Według Władysława Kosiniaka-Kamysza w piątek rano rakieta Ch-101 spadła w Nowym Lipowcu na Lubelszczyźnie, druga rakieta w okolicach Rudnika nad Sanem, a odrzutowy dron w Mołodyczu na Podkarpaciu. Nikt nie ucierpiał, a minister uznał incydent za celową prowokację Rosji w dniu ćwiczeń koalicji chętnych.",
-      "src": "https://www.rmf24.pl/fakty/polska/news-szef-mon-potwierdza-to-byla-rakieta-ch-101-data-nie-jest-prz,nIdn,1026966",
-      "srcName": "RMF24"
-    },
-    {
-      "date": "2026-11-21",
-      "type": "photo",
-      "id": "2026-11-21-wm-01",
-      "title": "USA – mechanik przy silniku autobusu w garażu Greyhound",
-      "by": "Esther Bubley, 1943",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/9/91/Mechanic_working_on_a_bus_engine_at_the_garage_8d32777v.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Mechanic_working_on_a_bus_engine_at_the_garage_8d32777v.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-21",
-      "type": "article",
-      "id": "2026-11-21-escher-math-worlds",
-      "lang": "en",
-      "title": "How Escher's art became a playground for mathematicians",
-      "text": "M.C. Escher was poor at school maths and never studied it, yet his tessellations and impossible spaces fascinated geometers and crystallographers. A new show at New York's National Museum of Mathematics traces those links.",
-      "img": "https://www.quantamagazine.org/wp-content/uploads/2042/11/ImageGallery_EscherMath-crSEENOTES-Social.webp",
-      "src": "https://www.quantamagazine.org/how-m-c-eschers-art-creates-bizarre-mathematical-worlds-20261118/",
-      "srcName": "Quanta Magazine"
-    },
-    {
-      "date": "2026-11-21",
-      "type": "news",
-      "id": "2026-11-21-rutte-w-warszawie",
-      "lang": "pl",
-      "title": "Sekretarz generalny NATO przyjeżdża do Warszawy po incydencie z rakietami",
-      "text": "Mark Rutte ma w sobotę odwiedzić Warszawę po tym, jak dwie rosyjskie rakiety i dron wleciały do Polski i spadły na jej terytorium. Premier Tusk ocenił, że mogła to być zamierzona prowokacja Moskwy.",
-      "src": "https://wilno.tvp.pl/96588043/dwie-rakiety-i-dron-pilna-wizyta-szefa-nato-w-polsce",
-      "srcName": "TVP"
-    },
-    {
-      "date": "2026-11-21",
-      "type": "photo",
-      "id": "2026-11-21-wm-02",
-      "title": "Mogollon, Nowy Meksyk – zastępca szeryfa",
-      "by": "Russell Lee, 1940",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Deputy_sheriff_Mogollon_New_Mexico.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Deputy_sheriff_Mogollon_New_Mexico.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-21",
-      "type": "article",
-      "id": "2026-11-21-notre-dame-gothic",
-      "lang": "en",
-      "title": "Why Notre-Dame's facade is a Gothic high point",
-      "text": "A video essay compares the Paris cathedral with earlier Gothic experiments at Saint-Denis and Laon. It also recalls how Victor Hugo helped save the building and how Viollet-le-Duc added features it never originally had.",
-      "img": "https://cdn8.openculture.com/2026/11/19220430/maxresdefault-65-1024x576.jpg",
-      "src": "https://www.openculture.com/2026/11/what-makes-notre-dame-cathedral-a-masterpiece-of-gothic-architecture.html",
-      "srcName": "Open Culture"
-    },
-    {
-      "date": "2026-11-21",
-      "type": "news",
-      "id": "2026-11-21-wall-street-wyprzedaz-ai",
-      "lang": "pl",
-      "title": "Krach spółek AI na Wall Street, Nasdaq traci ponad 5 proc.",
-      "text": "W piątek Nasdaq spadł o 5,3 proc., a S&P 500 o 3,7 proc. i wszedł w fazę korekty po siedmiu spadkowych sesjach z rzędu. Inwestorzy masowo pozbywali się akcji spółek związanych ze sztuczną inteligencją, mocno traciły m.in. Nvidia i Broadcom, a kurs świeżo debiutującego Anthropic zjechał w dół.",
-      "src": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-nov-20-223513707.html",
-      "srcName": "Yahoo Finance"
-    },
-    {
-      "date": "2026-11-21",
-      "type": "video",
-      "id": "2026-11-21-timberlake-cry-me-a-river",
-      "kind": "Teledysk · klasyka",
-      "title": "Justin Timberlake – „Cry Me a River”",
-      "by": "reż. Francis Lawrence",
-      "text": "Francis Lawrence zamienił balladę o zdradzie w mroczny thriller o włamaniu: Timberlake wkrada się do domu byłej partnerki i nagrywa się tam z inną kobietą, a deszcz i chłodne światło budują napięcie jak w kinie noir. Teledysk zdobył dwie statuetki MTV VMA 2003 i do dziś uchodzi za jeden z najlepszych klipów XXI wieku.",
-      "embed": {
-        "p": "yt",
-        "id": "DksSPZTZES0"
-      },
-      "dur": 291,
-      "img": "https://i.ytimg.com/vi/DksSPZTZES0/maxresdefault.jpg",
-      "src": "https://en.wikipedia.org/wiki/Cry_Me_a_River_(Justin_Timberlake_song)",
-      "srcName": "Wikipedia"
-    },
-    {
-      "date": "2026-11-21",
-      "type": "photo",
-      "id": "2026-11-21-wm-03",
-      "title": "Luizjana – stara Cajunka sięga po czosnek",
-      "by": "Russell Lee, 1938",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Old_Cajun_Woman_reaches_for_Garlic_1938.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Old_Cajun_Woman_reaches_for_Garlic_1938.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-21",
-      "type": "article",
-      "id": "2026-11-21-mcdonagh-dziki-kon",
-      "lang": "pl",
-      "title": "McDonagh, CIA i pucz w Santiago",
-      "text": "Jakub Socha recenzuje nowy film Martina McDonagha, w którym Malkovich i Rockwell grają kłócących się agentów szykujących przewrót w Chile w 1973 roku. Docenia scenariusz i aktorstwo, ale uważa, że rozważania o śmierci i moralności pozostają płytkie.",
-      "src": "https://www.dwutygodnik.com/artykul/12772-wakacje-ze-smiercia.html",
-      "srcName": "Dwutygodnik"
-    },
-    {
-      "date": "2026-11-21",
-      "type": "news",
-      "id": "2026-11-21-gpw-czarny-piatek",
-      "lang": "pl",
-      "title": "Najgorszy tydzień roku na GPW, WIG20 spada o 4,5 proc.",
-      "text": "Piątkowa sesja zakończyła się spadkiem WIG20 o 4,48 proc., do niewiele ponad 4000 punktów, a WIG stracił prawie 4 proc. Na nastroje wpłynęły wyprzedaż w USA, rozczarowujący debiut Anthropic, obawy o bańkę AI, słabnący złoty i rosyjskie obiekty nad Polską.",
-      "src": "https://tvn24.pl/biznes/rynki/gielda-w-warszawie-wig20-spada-o-4-48-proc-najgorszy-tydzien-roku-st9350212",
-      "srcName": "TVN24"
-    },
-    {
-      "date": "2026-11-21",
-      "type": "photo",
-      "id": "2026-11-21-wm-04",
-      "title": "Robstown, Teksas – chłopiec skleja model samolotu",
-      "by": "Arthur Rothstein, 1942",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/1/12/Arthur_Rothstein,_Boy_building_a_model_airplane_as_girl_watches,_FSA_camp,_Robstown,_Texas,_1942.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Arthur_Rothstein,_Boy_building_a_model_airplane_as_girl_watches,_FSA_camp,_Robstown,_Texas,_1942.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-21",
-      "type": "article",
-      "id": "2026-11-21-szymczykowska-urodziny",
-      "lang": "pl",
-      "title": "Urodziny jako przymus w obrazach Julii Szymczykowskiej",
-      "text": "Wystawa w warszawskiej Galerii Nocny Art Patrol pokazuje przygotowania do przyjęcia jako źródło presji i zmęczenia zamiast radości. Tytuł zapożyczony od Kantora zyskuje tu pokoleniowy, współczesny sens.",
-      "img": "https://magazynszum.pl/wp-content/uploads/2026/11/0-head-julia-szymczykowska-zaproszenie-olej-na-plotnie-150x200cm-2026-1440x1064.jpg",
-      "src": "https://magazynszum.pl/dzis-sa-moje-urodziny-julii-szymczykowskiej-w-galerii-nocny-art-patrol/",
-      "srcName": "Magazyn SZUM"
-    },
-    {
-      "date": "2026-11-21",
-      "type": "news",
-      "id": "2026-11-21-trump-konferencja-centra-danych",
-      "lang": "pl",
-      "title": "Trump grozi podatkiem firmom budującym centra danych za granicą",
-      "text": "Po powrocie z Chin Trump zapowiedział wysoki podatek dla amerykańskich spółek, które zbudują centra danych poza USA, choć nie podał szczegółów. Przekonywał też, że Putin chce zakończyć wojnę w Ukrainie, mimo zmasowanego nocnego ataku Rosji.",
-      "src": "https://www.whec.com/ap-top-news/the-latest-trump-says-hell-block-us-companies-from-building-data-centers-abroad/",
-      "srcName": "AP"
-    },
-    {
-      "date": "2026-11-21",
-      "type": "photo",
-      "id": "2026-11-21-wm-05",
-      "title": "New Jersey – dzieci przy zbiorze żurawiny",
-      "by": "Arthur Rothstein, 1938",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Child_labor,_cranberry_bog,_Burlington_County,_New_Jersey,_8a10151.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Child_labor,_cranberry_bog,_Burlington_County,_New_Jersey,_8a10151.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-21",
-      "type": "video",
-      "id": "2026-11-21-red-rum-club-any-minute-now",
-      "kind": "Teledysk",
-      "title": "Red Rum Club – „Any Minute Now”",
-      "by": "reż. Ollie Bradley-Baker",
-      "text": "Jedno ujęcie bez cięć: wokalista Fran Doran zerka na zegarek, przemierza szybkim krokiem osiedle magazynów i wpada do studia, gdzie zespół już gra, a kamera krąży między muzykami. Ollie Bradley-Baker sam wyprodukował, nakręcił, zmontował i skolorował klip, który trzyma tempo od pierwszej do ostatniej sekundy.",
-      "embed": {
-        "p": "yt",
-        "id": "ocy37jbg6aQ"
-      },
-      "img": "https://admin.promonews.tv/sites/default/files/styles/bmvd_list/public/webform/RRC_AnyMinNow_ProRes422HQ.00_00_03_05.Still001%20Large.jpeg?itok=0pkNJpYP",
-      "src": "https://www.promonews.tv/videos/2026/11/19/red-rum-club-any-minute-now-ollie-bradley-baker/97042",
-      "srcName": "Promonews"
-    },
-    {
-      "date": "2026-11-21",
-      "type": "article",
-      "id": "2026-11-21-the-body-costumes",
-      "lang": "en",
-      "title": "Dressing the Y2K cheerleaders of Netflix's The Body",
-      "text": "Costume designer Mirren Gordon-Crozier explains how she built a 2004 wardrobe for a drama about Catholic cheerleaders who make a pact with the devil. She worked from early-2000s runways and paparazzi shots, sourcing mostly vintage pieces and restoring designer bags by hand.",
-      "img": "https://images-prod.dazeddigital.com/1033/0-128-1033-689/azure/dazed-prod/1450/9/1459858.png",
-      "src": "https://www.dazeddigital.com/fashion/article/71388/1/the-body-netflix-costume-design-mirren-gordon-crozier-interview-y2k-fashion",
-      "srcName": "Dazed"
-    },
-    {
-      "date": "2026-11-21",
-      "type": "news",
-      "id": "2026-11-21-domanski-wicepremierem",
-      "lang": "pl",
-      "title": "Domański wicepremierem, Bartol ministrą funduszy",
-      "text": "Prezydent Nawrocki powołał ministra finansów Andrzeja Domańskiego na wicepremiera, a dotychczasową ambasadorkę przy UE Agnieszkę Bartol na ministrę funduszy i polityki regionalnej. Kancelaria prezydenta podkreśliła, że był to obowiązek konstytucyjny, a odpowiedzialność za awans Domańskiego spoczywa na premierze.",
-      "src": "https://tvn24.pl/biznes/z-kraju/premier-oglasza-zmiany-w-rzadzie-andrzej-domanski-wicepremierem-i-agnieszka-bartol-ministra-funduszy-i-polityki-regionalnej-st9348770",
-      "srcName": "TVN24"
-    },
-    {
-      "date": "2026-11-21",
-      "type": "photo",
-      "id": "2026-11-21-wm-06",
-      "title": "Wendell, Karolina Północna – rozmowa w sklepie wiejskim",
-      "by": "Marion Post Wolcott, 1939",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Mr._R._B._Whitley_visiting_in_his_general_store,_Wendell._Wake_County,_North_Carolina,_8c11136.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Mr._R._B._Whitley_visiting_in_his_general_store,_Wendell._Wake_County,_North_Carolina,_8c11136.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-21",
-      "type": "article",
-      "id": "2026-11-21-hilma-af-klint-record",
-      "lang": "en",
-      "title": "A Hilma af Klint abstraction sells for a record $12.7M",
-      "text": "A 1920 painting from her Series III fetched sixteen times its top estimate at a Stockholm auction. It is the first abstract work by the Swedish pioneer to come to market in three decades.",
-      "img": "https://storage.ghost.io/c/51/f8/51f871d8-b6be-4a73-b958-0ca4fff0110a/content/images/size/w1200/2026/11/Hilma-af-Klint-Ser-III-No.-5-.jpg",
-      "src": "https://hyperallergic.com/rare-hilma-af-klint-painting-sells-for-staggering-12-7m/",
-      "srcName": "Hyperallergic"
-    },
-    {
-      "date": "2026-11-21",
-      "type": "news",
-      "id": "2026-11-21-krzywy-rog-atak-balistyczny",
-      "lang": "pl",
-      "title": "Rosyjskie rakiety balistyczne uderzyły w centrum Krzywego Rogu",
-      "text": "W piątkowym ataku na miasto zginęli siedmioletni chłopiec i ratowniczka medyczna, a 21 osób zostało rannych. Pociski spadły w pobliżu bloków mieszkalnych i restauracji.",
-      "src": "https://tvn24.pl/swiat/wojna-w-ukrainie-atak-rakietami-balistycznymi-na-krzywy-rog-sa-zabici-w-tym-dziecko-st9350278",
-      "srcName": "TVN24"
-    },
-    {
-      "date": "2026-11-21",
-      "type": "photo",
-      "id": "2026-11-21-wm-07",
-      "title": "Paryż – rue Basse-des-Ursins",
-      "by": "Charles Marville, ok. 1865",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/d/da/Charles_Marville,_Rue_Basse-des-Ursins,_ca._1853%E2%80%9370.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Charles_Marville,_Rue_Basse-des-Ursins,_ca._1853%E2%80%9370.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-21",
-      "type": "article",
-      "id": "2026-11-21-zanzibar-beach-football",
-      "lang": "en",
-      "title": "Beach football in Zanzibar, from noon to nightfall",
-      "text": "Nico Therin photographed local players on white-sand pitches across three matches in harsh midday sun, golden afternoon light and darkness. The resulting small photobook celebrates the game in its simplest, most joyful form.",
-      "img": "https://m.itsnicethat.com/original_images/Nico-Therin-Zanzibar-Football-photograpy-Itsnicethat-6.jpg?class=w1440",
-      "src": "https://www.itsnicethat.com/articles/nico-therin-photography-zanzibar-project-171126",
-      "srcName": "It's Nice That"
-    },
-    {
-      "date": "2026-11-21",
-      "type": "video",
-      "id": "2026-11-21-sia-chandelier",
-      "kind": "Teledysk · nagroda",
-      "title": "Sia – „Chandelier”",
-      "by": "reż. Sia i Daniel Askill (RadicalMedia)",
-      "text": "Jedenastoletnia Maddie Ziegler w blond peruce tańczy w zaniedbanym, pustym mieszkaniu choreografię Ryana Heffingtona, która jest jednocześnie dziecięca i rozpaczliwa. Klip był nominowany do nagrody Grammy 2015 w kategorii Best Music Video, a na MTV VMA 2014 wygrał za najlepszą choreografię.",
-      "embed": {
-        "p": "yt",
-        "id": "2vjPBrBU-TM"
-      },
-      "dur": 231,
-      "img": "https://i.ytimg.com/vi/2vjPBrBU-TM/maxresdefault.jpg",
-      "src": "https://en.wikipedia.org/wiki/Chandelier_(song)",
-      "srcName": "Wikipedia"
-    },
-    {
-      "date": "2026-11-21",
-      "type": "news",
-      "id": "2026-11-21-sikorski-misja-nato-nad-ukraina",
-      "lang": "pl",
-      "title": "Sikorski chce wezwać Rosjan i proponuje misję NATO nad zachodnią Ukrainą",
-      "text": "Szef MSZ zapowiedział, że gdy wojsko dostarczy twarde dowody, zażąda od rosyjskich dyplomatów wyjaśnień w sprawie naruszenia przestrzeni powietrznej. Zaproponował też natowską misję ochrony nieba nad zachodnią Ukrainą, przyznając, że do tego pomysłu trzeba dopiero przekonać sojuszników.",
-      "src": "https://wiadomosci.wp.pl/rosyjskie-rakiety-w-polsce-sikorski-zapowiada-kroki-7353144130693120a",
-      "srcName": "WP"
-    },
-    {
-      "date": "2026-11-21",
-      "type": "photo",
-      "id": "2026-11-21-wm-08",
-      "title": "Paryż – rue des Poitevins",
-      "by": "Charles Marville, ok. 1865",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Charles_Marville,_Rue_des_Poitevins,_de_la_rue_Hautefeuille,_ca._1853%E2%80%9370.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Charles_Marville,_Rue_des_Poitevins,_de_la_rue_Hautefeuille,_ca._1853%E2%80%9370.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-21",
-      "type": "news",
-      "id": "2026-11-21-szczyt-ue-wielka-brytania",
-      "lang": "pl",
-      "title": "UE i Wielka Brytania porozumiały się w sprawie wymiany młodzieży",
-      "text": "Na szczycie UE–Wielka Brytania uzgodniono program, w ramach którego 100 tys. młodych ludzi z każdej strony będzie mogło mieszkać po drugiej stronie kanału do trzech lat, a Londyn wróci do Erasmusa+ od 2027 roku. Spór o opłaty za studia dla Europejczyków na brytyjskich uczelniach ma zostać rozstrzygnięty w ciągu pół roku.",
-      "src": "https://www.euronews.com/2026/11/20/young-europeans-win-a-route-back-to-the-uk-but-not-cheaper-university-fees-yet",
-      "srcName": "Euronews"
-    },
-    {
-      "date": "2026-11-21",
-      "type": "photo",
-      "id": "2026-11-21-wm-09",
-      "title": "Waszyngton – lekcja z papierowymi bryłami",
-      "by": "Frances Benjamin Johnston, 1899",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/6/63/Washington,_D.C._public_schools,_1st_Div._-_class_making_geometric_forms_with_paper_LCCN2001703678.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Washington,_D.C._public_schools,_1st_Div._-_class_making_geometric_forms_with_paper_LCCN2001703678.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-21",
-      "type": "news",
-      "id": "2026-11-21-huti-rakiety-rijad",
-      "lang": "pl",
-      "title": "Huti ostrzelali Rijad po saudyjskiej operacji w Hodejdzie",
-      "text": "W sobotę rano obrona powietrzna koalicji pod wodzą Arabii Saudyjskiej zestrzeliła trzy rakiety balistyczne wystrzelone przez Huti w stronę Rijadu, nie ma informacji o ofiarach. Atak nastąpił dzień po saudyjskiej operacji wymierzonej w portowe miasto Hodejda w Jemenie.",
-      "src": "https://gulfnews.com/world/gulf/saudi/saudi-led-coalition-says-downed-3-houthi-missiles-headed-for-riyadh-2-1.500755733",
-      "srcName": "Gulf News"
-    },
-    {
-      "date": "2026-11-21",
-      "type": "photo",
-      "id": "2026-11-21-wm-10",
-      "title": "Karolina Północna – plantacja Burnside",
-      "by": "Frances Benjamin Johnston, 1938",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Burnside_plantation_Vance_County_North_Carolina_by_Frances_Benjamin_Johnston_1938.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Burnside_plantation_Vance_County_North_Carolina_by_Frances_Benjamin_Johnston_1938.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-21",
-      "type": "photo",
-      "id": "2026-11-21-wm-11",
-      "title": "Kentucky – górnik węglowy",
-      "by": "Ben Shahn, 1935",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/9/94/Kentucky_coalminer.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Kentucky_coalminer.jpg",
       "srcName": "Wikimedia Commons"
     }
   ]
