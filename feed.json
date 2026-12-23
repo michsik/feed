@@ -1,6 +1,366 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "items": [
+    {
+      "id": "2026-12-23-south-arcade-splitscreen",
+      "date": "2026-12-23",
+      "type": "video",
+      "kind": "Teledysk",
+      "title": "South Arcade – „SplitScreen”",
+      "by": "reż. Aaron Bishop / Noiziac (Curfew London)",
+      "text": "Zespół Harmony Cavelle trafia do gry w stylu „Guitar Hero”: zielone konsole jak z pierwszego Xboxa, interfejsy z lat dwutysięcznych i odniesienia do innych gier tamtej epoki. W finale koncert ogląda gigantyczny robot rodem z zabawek Robosapien.",
+      "embed": {
+        "p": "yt",
+        "id": "j94gkmLLy08"
+      },
+      "img": "https://admin.promonews.tv/sites/default/files/styles/bmvd_list/public/South%20Arcade_SPLITSCREEN_54.3_1.jpg?itok=fiSOgeuz",
+      "src": "https://www.promonews.tv/videos/2026/12/16/south-arcade-splitscreen-aaron-bishop/97271",
+      "srcName": "Promonews"
+    },
+    {
+      "date": "2026-12-23",
+      "type": "photo",
+      "id": "2026-12-23-wm-01",
+      "title": "Nowy Jork, Herald Square u zbiegu 34. ulicy i Broadwayu",
+      "by": "Berenice Abbott, 1936",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/3/31/Herald_Square,_34th_and_Broadway,_Manhattan_(NYPL_b13668355-482765).jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Herald_Square,_34th_and_Broadway,_Manhattan_(NYPL_b13668355-482765).jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "id": "2026-12-23-nie-zyje-clint-eastwood",
+      "date": "2026-12-23",
+      "type": "news",
+      "lang": "pl",
+      "title": "Nie żyje Clint Eastwood",
+      "text": "Legendarny aktor i reżyser zmarł we wtorek w wieku 96 lat w swoim domu w Carmel w Kalifornii. Zdobywca czterech Oscarów, gwiazda westernów Leone i serii o Brudnym Harrym, a za kamerą twórca m.in. „Bez przebaczenia” i „Gran Torino”.",
+      "src": "https://tvn24.pl/kultura-i-styl/clint-eastwood-nie-zyje-mial-96-lat-st9401836",
+      "srcName": "TVN24"
+    },
+    {
+      "date": "2026-12-23",
+      "type": "photo",
+      "id": "2026-12-23-wm-02",
+      "title": "Paryż, wąska rue du Jardinet przed przebudową Haussmanna",
+      "by": "Charles Marville, ok. 1853–1870",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Charles_Marville,_Rue_du_Jardinet,_ca._1853%E2%80%9370.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Charles_Marville,_Rue_du_Jardinet,_ca._1853%E2%80%9370.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "id": "2026-12-23-bowie-crosby-little-drummer-boy",
+      "date": "2026-12-23",
+      "type": "article",
+      "lang": "en",
+      "title": "Bowie i Crosby: niezręczne spotkanie, które dało świąteczny klasyk",
+      "text": "W 1977 roku David Bowie trafił do świątecznego programu Binga Crosby'ego i nie chciał śpiewać „The Little Drummer Boy”, więc autorzy naprędce dopisali do niej nową melodię „Peace on Earth”. Po godzinie prób powstał duet, który do dziś wraca co grudzień.",
+      "src": "https://www.openculture.com/2026/12/david-bowie-bing-crosby-sing-the-little-drummer-boy-peace-on-earth-1977.html",
+      "srcName": "Open Culture"
+    },
+    {
+      "id": "2026-12-23-trump-ajzenkot-iran",
+      "date": "2026-12-23",
+      "type": "news",
+      "lang": "pl",
+      "title": "Trump po rozmowie z Ajzenkotem: na razie bez planu wobec Iranu",
+      "text": "Po pierwszym spotkaniu z nowym premierem Izraela w Mar-a-Lago Trump stwierdził, że nie ma natychmiastowego planu działań wobec Teheranu, ale decyzja zapadnie, jeśli Iran nie skapituluje. Zapowiedział też poparcie dla Izraela, gdyby Hamas nie złożył broni.",
+      "src": "https://www.rmf24.pl/fakty/swiat/news-trump-spotkal-sie-z-ajzenkotem-padly-grozby-wobec-iranu-plan,nIdn,1031490",
+      "srcName": "RMF24"
+    },
+    {
+      "date": "2026-12-23",
+      "type": "photo",
+      "id": "2026-12-23-wm-03",
+      "title": "Wyspa St. Helena w Karolinie Południowej, obchody 4 lipca",
+      "by": "Marion Post Wolcott, 1939",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/2/29/A_Fourth_of_July_celebration._St._Helena_Island,_South_Carolina,_1939.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:A_Fourth_of_July_celebration._St._Helena_Island,_South_Carolina,_1939.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "id": "2026-12-23-nancy-rexroth-retrospektywa",
+      "date": "2026-12-23",
+      "type": "article",
+      "lang": "en",
+      "title": "Nancy Rexroth w końcu z muzealną retrospektywą",
+      "by": "Julia Curl",
+      "text": "Cincinnati Art Museum pokazuje pierwszą retrospektywę 80-letniej fotografki, która plastikowy aparat Diana zamieniła w poważne narzędzie artystyczne. Senne, rozmyte kadry domów i codzienności z książki „IOWA” recenzentka uznaje za być może najlepszą wystawę fotograficzną roku.",
+      "src": "https://hyperallergic.com/at-80-photographer-nancy-rexroth-finally-gets-her-due/",
+      "srcName": "Hyperallergic"
+    },
+    {
+      "id": "2026-12-23-weto-ustawa-sankcyjna",
+      "date": "2026-12-23",
+      "type": "news",
+      "lang": "pl",
+      "title": "Weto prezydenta wobec ustawy o zamrażaniu majątków",
+      "text": "Karol Nawrocki zawetował ustawę, która pozwalała szefowi MSWiA zamrażać aktywa osób i firm zagrażających bezpieczeństwu państwa bez wcześniejszej decyzji sądu. Prezydent uznał, że przepisy idą znacznie dalej niż unijna dyrektywa, a przy okazji zawetował też nowelizację Kodeksu wyborczego.",
+      "src": "https://www.fakt.pl/pieniadze/prezydent-zawetowal-ustawe-3003-o-co-chodzi-z-kontrowersyjnymi-przepisami/c5yykxr",
+      "srcName": "Fakt"
+    },
+    {
+      "id": "2026-12-23-nanushka-harmonia",
+      "date": "2026-12-23",
+      "type": "video",
+      "kind": "Film modowy",
+      "title": "Nanushka – „Harmónia” (kolekcja wiosna-lato 2022)",
+      "by": "reż. Isaac Lock (ruch: Yagamoto)",
+      "text": "Film udaje casting: zdenerwowani uczestnicy przesłuchania, pokazani w przygaszonych barwach i miękkiej ostrości, stopniowo się rozluźniają, aż wszystko kończy się wspólnym, nieskrępowanym tańcem. Kampania węgierskiej marki projektantki Sandry Sandor, pokazana na NOWNESS.",
+      "embed": {
+        "p": "yt",
+        "id": "PA8DHiz1haw"
+      },
+      "dur": 203,
+      "img": "https://www.nowness.com/media/yojbmope/nanushka.jpg",
+      "src": "https://www.nowness.com/films/nanushka/",
+      "srcName": "NOWNESS"
+    },
+    {
+      "date": "2026-12-23",
+      "type": "photo",
+      "id": "2026-12-23-wm-04",
+      "title": "Nowy Jork, widok z okna hotelu Shelton na północ",
+      "by": "Alfred Stieglitz, 1931",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/4/48/From_My_Window_at_the_Shelton,_North_MET_DP232990.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:From_My_Window_at_the_Shelton,_North_MET_DP232990.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "id": "2026-12-23-budzet-2027-u-prezydenta",
+      "date": "2026-12-23",
+      "type": "news",
+      "lang": "pl",
+      "title": "Budżet na 2027 rok trafił do prezydenta",
+      "text": "Marszałek Czarzasty przekazał Nawrockiemu ustawę budżetową; prezydent ma siedem dni, by ją podpisać albo skierować do Trybunału Konstytucyjnego. W tym drugim przypadku na czas kontroli obowiązywałoby prowizorium.",
+      "src": "https://wiadomosci.onet.pl/kraj/czarzasty-skierowal-ustawe-budzetowa-do-nawrockiego-chodzi-teraz-po-pokoju/xc4ch8r",
+      "srcName": "Onet"
+    },
+    {
+      "date": "2026-12-23",
+      "type": "photo",
+      "id": "2026-12-23-wm-05",
+      "title": "Waszyngton, szkolna klasa przy wycinaniu brył z papieru",
+      "by": "Frances Benjamin Johnston, ok. 1899",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/6/63/Washington,_D.C._public_schools,_1st_Div._-_class_making_geometric_forms_with_paper_LCCN2001703678.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Washington,_D.C._public_schools,_1st_Div._-_class_making_geometric_forms_with_paper_LCCN2001703678.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "id": "2026-12-23-hotel-forum-wystawa",
+      "date": "2026-12-23",
+      "type": "article",
+      "lang": "pl",
+      "title": "Hotel Forum – świat, który nie istniał",
+      "by": "Aleksandra Boćkowska",
+      "text": "Rozmowa z Melanią Tutak, kuratorką wystawy w Muzeum Podgórza o brutalistycznym hotelu naprzeciw Wawelu, otwartym w 1988 i zamkniętym w 2002 roku. O dokumentach uratowanych przez byłych pracowników, o hotelu jako witrynie na Zachód i o walce o jego ochronę.",
+      "src": "https://www.dwutygodnik.com/artykul/12838-swiat-ktory-nie-istnial.html",
+      "srcName": "Dwutygodnik"
+    },
+    {
+      "id": "2026-12-23-kushner-ultimatum-europa",
+      "date": "2026-12-23",
+      "type": "news",
+      "lang": "pl",
+      "title": "Kushner stawia Europie warunki ws. gwarancji dla Ukrainy",
+      "text": "Według Politico wysłannik Trumpa uzależnia powojenne gwarancje bezpieczeństwa USA dla Ukrainy od nowego porozumienia Europy z Rosją w sprawie ładu bezpieczeństwa. Kushner nie zaprzeczył, a europejscy politycy nazywają pomysł niepokojącym.",
+      "src": "https://tvn24.pl/swiat/negocjacje-pokojowe-w-sprawie-ukrainy-warunki-dla-europy-jared-kushner-usa-nie-moga-podjac-tej-decyzji-w-prozni-st9400124",
+      "srcName": "TVN24"
+    },
+    {
+      "date": "2026-12-23",
+      "type": "photo",
+      "id": "2026-12-23-wm-06",
+      "title": "Sprott w Alabamie, sklep i poczta przy drodze",
+      "by": "Walker Evans, 1936",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/6/66/Sprott,_Alabama.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Sprott,_Alabama.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "id": "2026-12-23-carson-teal-witraze",
+      "date": "2026-12-23",
+      "type": "article",
+      "lang": "en",
+      "title": "Witrażowe rzeźby Carsona Teala",
+      "text": "Artysta z północnego Ontario składa z barwnego szkła kolaże łączące naturę, technologię i mitologię. Po wyprowadzce z Toronto porzucił grafikę cyfrową, bo witraż traktuje jak przedłużenie świecącego ekranu.",
+      "src": "https://www.thisiscolossal.com/2026/12/carson-teal-stained-glass-sculpture/",
+      "srcName": "Colossal"
+    },
+    {
+      "id": "2026-12-23-ulaskawienie-mateusz-p",
+      "date": "2026-12-23",
+      "type": "news",
+      "lang": "pl",
+      "title": "Mateusz P. odpowiada w sprawie „ułaskawienia za pieniądze”",
+      "text": "Mężczyzna, który miał oferować skazanemu pomoc w uzyskaniu prezydenckiego ułaskawienia w zamian za wpłatę na fundację Marty Nawrockiej, zaprzecza kontaktom z prezydentem i jego otoczeniem. Deklaruje współpracę z Prokuraturą Krajową, która prowadzi śledztwo.",
+      "src": "https://tvn24.pl/polska/propozycja-ulaskawienia-za-pieniadze-mateusz-p-odpowiada-na-zarzuty-pawla-c-oswiadczenie-st9401597",
+      "srcName": "TVN24"
+    },
+    {
+      "id": "2026-12-23-childish-gambino-this-is-america",
+      "date": "2026-12-23",
+      "type": "video",
+      "kind": "Teledysk · nagroda",
+      "title": "Childish Gambino – „This Is America”",
+      "by": "reż. Hiro Murai",
+      "text": "Donald Glover tańczy przez pusty magazyn, a beztroska choreografia raz po raz zderza się z nagłymi wybuchami przemocy i chaosem rozgrywającym się w tle. Klip zdobył Grammy 2019 za najlepszy teledysk oraz nagrodę Camerimage 2018 za zdjęcia do teledysku.",
+      "embed": {
+        "p": "yt",
+        "id": "VYOjWnS4cMY"
+      },
+      "img": "https://i.ytimg.com/vi/VYOjWnS4cMY/hqdefault.jpg",
+      "src": "https://en.wikipedia.org/wiki/This_Is_America",
+      "srcName": "Wikipedia"
+    },
+    {
+      "date": "2026-12-23",
+      "type": "photo",
+      "id": "2026-12-23-wm-07",
+      "title": "Nowy Jork, Park Row – dawna ulica redakcji gazet",
+      "by": "Berenice Abbott, 1936",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/8/83/Park_Row,_'Newspaper_Row',_Manhattan_(NYPL_b13668355-482770).jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Park_Row,_'Newspaper_Row',_Manhattan_(NYPL_b13668355-482770).jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "id": "2026-12-23-sprzedaz-detaliczna-listopad",
+      "date": "2026-12-23",
+      "type": "news",
+      "lang": "pl",
+      "title": "Sprzedaż detaliczna mocno w górę",
+      "text": "W listopadzie sprzedaż w sklepach wzrosła realnie o 5,4 proc. rok do roku, wyraźnie powyżej prognoz ekonomistów. Najszybciej rosły zakupy w supermarketach i dyskontach oraz meble i elektronika.",
+      "src": "https://www.rp.pl/dane-gospodarcze/art45672591-polacy-nie-przestaja-wydawac-sprzedaz-mocno-w-gore",
+      "srcName": "Rzeczpospolita"
+    },
+    {
+      "date": "2026-12-23",
+      "type": "photo",
+      "id": "2026-12-23-wm-08",
+      "title": "Paryż, róg rue Laplace i rue Valette",
+      "by": "Eugène Atget, 1926",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/5/57/Eug%C3%A8ne_Atget,_Rue_Laplace_and_Rue_Valette,_Paris,_1926.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Eug%C3%A8ne_Atget,_Rue_Laplace_and_Rue_Valette,_Paris,_1926.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "id": "2026-12-23-club-kid-confessions-ii",
+      "date": "2026-12-23",
+      "type": "article",
+      "lang": "en",
+      "title": "Klubowe dzieciaki: A24 i Madonna wracają na parkiet",
+      "by": "Gary Grimes",
+      "text": "Felieton zestawia film „Club Kid” z albumem „Confessions II” – oba czerpią z nowojorskiego życia nocnego, ulotek klubowych i fioletowo-pomarańczowych palet. Różni je ton: u Madonny parkiet to wspólnota, w filmie pytanie, czy da się w niej zestarzeć.",
+      "src": "https://www.itsnicethat.com/articles/club-kids-gary-grimes-culture-column-101226",
+      "srcName": "It's Nice That"
+    },
+    {
+      "id": "2026-12-23-tk-kandydatka-krawczyk",
+      "date": "2026-12-23",
+      "type": "news",
+      "lang": "pl",
+      "title": "Koalicja wskazała kandydatkę do Trybunału",
+      "text": "Na miejsce Jarosława Wyrembaka, którego kadencja kończy się w styczniu, koalicja chce zgłosić sędzię WSA w Łodzi prof. Agnieszkę Krawczyk. Kandydatura budzi spory w środowisku prawniczym, a kluby mają czas na zgłoszenia do 27 grudnia.",
+      "src": "https://www.fakt.pl/polityka/koalicja-zdecydowala-w-sprawie-tk-wybrano-kandydatke/l71cvk4",
+      "srcName": "Fakt"
+    },
+    {
+      "date": "2026-12-23",
+      "type": "photo",
+      "id": "2026-12-23-wm-09",
+      "title": "Chicago, poczekalnia dworca Union Station",
+      "by": "Jack Delano, 1943",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Chicago,_Illinois._In_the_waiting_room_of_the_Union_Station_LOC_3548859587.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Chicago,_Illinois._In_the_waiting_room_of_the_Union_Station_LOC_3548859587.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "id": "2026-12-23-najlepsze-wystawy-designu-2026",
+      "date": "2026-12-23",
+      "type": "article",
+      "lang": "en",
+      "title": "10 najlepszych wystaw architektury i designu 2026",
+      "by": "Sophie Chapman",
+      "text": "Dezeen wybiera wystawy roku – od drewnianej architektury dRMM w V&A, przez centra Maggie's w V&A Dundee, po „Button Up!” Ai Weiweia w Manchesterze. Dobra mapa na zaległe zwiedzanie.",
+      "src": "https://www.dezeen.com/2026/12/21/best-exhibitions-dezeen-events-guide-2026/",
+      "srcName": "Dezeen"
+    },
+    {
+      "id": "2026-12-23-usa-statek-zatoka-omanska",
+      "date": "2026-12-23",
+      "type": "news",
+      "lang": "pl",
+      "title": "USA unieruchomiły statek łamiący blokadę Iranu",
+      "text": "Amerykańskie lotnictwo trafiło precyzyjną amunicją statek towarowy pod banderą Panamy, który wypłynął z Bandar Abbas i ignorował ostrzeżenia – załodze nic się nie stało. Od lipca CENTCOM zawrócił 175 statków próbujących przełamać blokadę irańskich portów.",
+      "src": "https://www.rp.pl/przeglad-wydarzen-z-nocy/art45677331-odeszla-legenda-kina-portugalia-tworzy-sztab-kryzysowy-w-zwiazku-z-cyberatakami",
+      "srcName": "Rzeczpospolita"
+    },
+    {
+      "id": "2026-12-23-busta-rhymes-gimme-some-more",
+      "date": "2026-12-23",
+      "type": "video",
+      "kind": "Teledysk · klasyka",
+      "title": "Busta Rhymes – „Gimme Some More”",
+      "by": "reż. Hype Williams (współreż. Busta Rhymes)",
+      "text": "Przyspieszony, kreskówkowy obłęd w obiektywie rybie oko: mały Busta uderza się w głowę, zamienia w niebieskiego potwora i goni kobietę po domu, a między scenami Flipmode Squad zmienia kolejne kostiumy. Jeden z najbardziej rozpoznawalnych klipów Hype'a Williamsa z końca lat 90.",
+      "embed": {
+        "p": "yt",
+        "id": "un3NkWnHl9Q"
+      },
+      "img": "https://i.ytimg.com/vi/un3NkWnHl9Q/hqdefault.jpg",
+      "src": "https://en.wikipedia.org/wiki/Gimme_Some_More",
+      "srcName": "Wikipedia"
+    },
+    {
+      "date": "2026-12-23",
+      "type": "photo",
+      "id": "2026-12-23-wm-10",
+      "title": "Badlands w Dakocie Południowej, wybielona czaszka wołu na spękanej ziemi",
+      "by": "Arthur Rothstein, 1936",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/3/32/Arthur_Rothstein_-_The_bleached_skull_of_a_steer,_South_Dakota_Badlands,_1936.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Arthur_Rothstein_-_The_bleached_skull_of_a_steer,_South_Dakota_Badlands,_1936.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "id": "2026-12-23-sondaz-ko-prowadzi",
+      "date": "2026-12-23",
+      "type": "news",
+      "lang": "pl",
+      "title": "Sondaż: KO wyraźnie przed PiS",
+      "text": "W badaniu United Surveys dla WP Koalicja Obywatelska ma 31,6 proc., PiS 18,6 proc., a Konfederacja 11,6 proc. Według autorów taki wynik pozwoliłby obecnej koalicji utrzymać władzę.",
+      "src": "https://polsatnews.pl/wiadomosc/2026-12-22/wymowne-wyniki-nowego-sondazu-koalicja-moze-utrzymac-wladze",
+      "srcName": "Polsat News"
+    },
+    {
+      "date": "2026-12-23",
+      "type": "photo",
+      "id": "2026-12-23-wm-11",
+      "title": "Paryż, świeżo przebity bulwar Haussmanna od rue de Miromesnil",
+      "by": "Charles Marville, ok. 1853–1870",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Charles_Marville,_Boulevard_Haussmann,_de_la_rue_Miromesnil,_ca._1853%E2%80%9370.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Charles_Marville,_Boulevard_Haussmann,_de_la_rue_Miromesnil,_ca._1853%E2%80%9370.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "id": "2026-12-23-ecstatic-time-fotografia",
+      "date": "2026-12-23",
+      "type": "article",
+      "lang": "en",
+      "title": "Fotografia: od cudu do papki",
+      "by": "Julia Curl",
+      "text": "Recenzja wystawy „Ecstatic Time” w Phoenix Art Museum, świętującej 20 lat współpracy z Center for Creative Photography. Pokaz osobliwości fotografii prowokuje pytanie, czy w zalewie obrazów jedno zdjęcie wciąż może nas naprawdę poruszyć.",
+      "src": "https://hyperallergic.com/photographys-journey-from-miracle-to-slop/",
+      "srcName": "Hyperallergic"
+    },
+    {
+      "date": "2026-12-23",
+      "type": "photo",
+      "id": "2026-12-23-wm-12",
+      "title": "Londyn, scena uliczna ze „Street Life in London”",
+      "by": "John Thomson, 1877",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/d/d6/From_'Street_Life_in_London',_1877,_by_John_Thomson_and_Adolphe_Smith_(5582588406).jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:From_'Street_Life_in_London',_1877,_by_John_Thomson_and_Adolphe_Smith_(5582588406).jpg",
+      "srcName": "Wikimedia Commons"
+    },
     {
       "id": "2026-12-22-orelsan-yoroi",
       "date": "2026-12-22",
@@ -10669,346 +11029,6 @@
       "img": "https://www.dwutygodnik.com/_next/image?url=https%3A%2F%2Fdwutygodnik-storage.s3.eu-central-1.amazonaws.com%2Fprod%2Fpublic%2Fmedia%2Fuploads%2F1793906405024-IMG7974.jpeg&w=1920&q=75",
       "src": "https://www.dwutygodnik.com/artykul/12753-zjawiska-patologiczne.html",
       "srcName": "Dwutygodnik"
-    },
-    {
-      "date": "2026-11-22",
-      "type": "video",
-      "id": "2026-11-22-beatles-in-my-life",
-      "kind": "Teledysk",
-      "title": "The Beatles – „In My Life”",
-      "by": "reż. Jessica Swale i Irina Alexiu (Apple Corps)",
-      "text": "Nowy klip do piosenki z „Rubber Soul” to rodzinna saga z Liverpoolu, w której ukulele przechodzi z rąk do rąk od lat 40. aż po dziś. Owen Cooper z „Dojrzewania” prowadzi nas przez nabrzeże Mersey, Strawberry Field i ukłon w stronę okładki „Abbey Road”.",
-      "embed": {
-        "p": "yt",
-        "id": "KePvp0-hcn0"
-      },
-      "img": "https://themusicuniverse.com/wp-content/uploads/2026/11/thebeatlesinmylifevid.jpg",
-      "src": "https://themusicuniverse.com/the-beatles-celebrate-liverpool-with-in-my-life-video/",
-      "srcName": "The Music Universe"
-    },
-    {
-      "date": "2026-11-22",
-      "type": "news",
-      "id": "2026-11-22-nato-wsparcie-wschodnia-granica",
-      "lang": "pl",
-      "title": "Sojusznicy wzmocnią ochronę wschodniej granicy Polski",
-      "text": "Szef MON Władysław Kosiniak-Kamysz zapowiedział silne wsparcie NATO po piątkowym wtargnięciu rosyjskich rakiet i drona w polską przestrzeń powietrzną. Szczegóły mają zostać przedstawione w poniedziałek na nadzwyczajnym posiedzeniu Rady Północnoatlantyckiej w Brukseli.",
-      "src": "https://www.polsatnews.pl/wiadomosc/2026-11-21/szef-mon-zabral-glos-ws-wschodniej-granicy-polski-mowi-o-dodatkowych-wsparciu-nato/",
-      "srcName": "Polsat News"
-    },
-    {
-      "date": "2026-11-22",
-      "type": "photo",
-      "id": "2026-11-22-wm-01",
-      "title": "Nowy Jork – kolej nadziemna nad Oak i New Chambers Street",
-      "by": "Berenice Abbott, ok. 1936",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/7/74/Oak_and_New_Chambers_Streets,_Manhattan_(NYPL_b13668355-482579).jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Oak_and_New_Chambers_Streets,_Manhattan_(NYPL_b13668355-482579).jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-22",
-      "type": "article",
-      "id": "2026-11-22-des-cosmos-missing",
-      "lang": "en",
-      "title": "Twenty years of sky surveys hint the cosmic recipe is incomplete",
-      "text": "The Dark Energy Survey's final results, combined with DESI data, suggest dark energy may be weakening over time, which strains the standard model of cosmology. The signal falls short of a discovery, but researchers think the tension is real and await data from the Rubin Observatory.",
-      "img": "https://www.quantamagazine.org/wp-content/uploads/2026/11/DES-cr.CTIO-NOIRLab-NSF-AURA-T.-Matsopoulos-Social.jpg",
-      "src": "https://www.quantamagazine.org/what-makes-up-the-cosmos-a-20-year-survey-hints-that-something-is-missing-20261116/",
-      "srcName": "Quanta Magazine"
-    },
-    {
-      "date": "2026-11-22",
-      "type": "news",
-      "id": "2026-11-22-rutte-warszawa-bez-artykulu-5",
-      "lang": "pl",
-      "title": "Rutte w Warszawie: incydent z rakietami to nie sprawa dla artykułu 5",
-      "text": "Sekretarz generalny NATO nazwał rosyjskie obiekty nad Polską niebezpiecznymi i niedopuszczalnymi, ale ocenił, że nie uzasadniają one uruchomienia artykułu 5. Zapewnił, że Sojusz obroni każdy centymetr polskiego terytorium, a zestrzeliwanie rakiet jeszcze nad Ukrainą uznał za niepotrzebne.",
-      "src": "https://wiadomosci.wp.pl/rosyjskie-rakiety-w-polsce-szef-nato-wprost-o-uruchomieniu-art-5-7353494914320384a",
-      "srcName": "WP"
-    },
-    {
-      "date": "2026-11-22",
-      "type": "photo",
-      "id": "2026-11-22-wm-02",
-      "title": "Nowy Jork – szkoła fryzjerów Tri-boro na Bowery",
-      "by": "Berenice Abbott, 1935",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/1/16/Tri-boro_Barber_School,_264_Bowery,_Manhattan_(NYPL_b13668355-482852).jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Tri-boro_Barber_School,_264_Bowery,_Manhattan_(NYPL_b13668355-482852).jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-22",
-      "type": "article",
-      "id": "2026-11-22-valheim-smierc",
-      "lang": "pl",
-      "title": "Valheim, czyli schronienie w niekończącym się umieraniu",
-      "text": "Z okazji wersji 1.0 survivalowej gry studia Iron Gate autorka opisuje, jak rytm śmierci, odzyskiwania ekwipunku i odbudowy staje się dziwnie kojący. Najciekawsi okazują się jednak współgracze, bo wspólna rozgrywka obnaża nawyki i temperament każdego z nich.",
-      "img": "https://dwutygodnik-storage.s3.eu-central-1.amazonaws.com/prod/public/media/uploads/1794925108518-IMG7984.jpeg",
-      "src": "https://www.dwutygodnik.com/artykul/12770-gra-tysiaca-i-jednej-smierci.html",
-      "srcName": "Dwutygodnik"
-    },
-    {
-      "date": "2026-11-22",
-      "type": "video",
-      "id": "2026-11-22-daft-punk-around-the-world",
-      "kind": "Teledysk · klasyka",
-      "title": "Daft Punk – „Around the World”",
-      "by": "reż. Michel Gondry (Partizan Midi Minuit)",
-      "text": "Gondry ustawia na scenie-płycie winylowej roboty, mumie, szkielety, pływaczki synchroniczne i lekkoatletów, a każda grupa tańczy do innego instrumentu utworu. Choreografia Blanki Li zamienia budowę house'owego numeru w żywą partyturę, którą widać jednym, nieprzerwanym spojrzeniem.",
-      "embed": {
-        "p": "yt",
-        "id": "K0HSD_i2DvA"
-      },
-      "dur": 242,
-      "src": "https://en.wikipedia.org/wiki/Around_the_World_(Daft_Punk_song)",
-      "srcName": "Wikipedia"
-    },
-    {
-      "date": "2026-11-22",
-      "type": "news",
-      "id": "2026-11-22-sikorski-przydacz-ambasadorowie",
-      "lang": "pl",
-      "title": "Spór o ambasadorów: Sikorski oskarża Pałac o sabotowanie państwa",
-      "text": "Marcin Przydacz zarzucił MSZ wysłanie wniosków o agrément do kilkunastu stolic bez zgody prezydenta i zapowiedział, że tacy kandydaci nie dostaną listów uwierzytelniających. Radosław Sikorski odpowiedział, że otoczenie Karola Nawrockiego próbuje sparaliżować instytucje i zmienić ustrój metodą faktów dokonanych.",
-      "src": "https://wiadomosci.wp.pl/sikorski-uderzyl-w-prezydenta-sabotowanie-panstwa-polskiego-7353552290773024a",
-      "srcName": "WP"
-    },
-    {
-      "date": "2026-11-22",
-      "type": "photo",
-      "id": "2026-11-22-wm-03",
-      "title": "Nowy Jork – Dolny Manhattan z pokładu S.S. Coamo",
-      "by": "Jack Delano, 1941",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/8/82/Jack_Delano,_Lower_Manhattan_seen_from_the_S.S._Coamo_leaving_New_York,_1941.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Jack_Delano,_Lower_Manhattan_seen_from_the_S.S._Coamo_leaving_New_York,_1941.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-22",
-      "type": "article",
-      "id": "2026-11-22-malvestir-moma-ps1",
-      "lang": "en",
-      "title": "MoMA PS1 plans a big show on Latin American clothing",
-      "text": "Malvestir, opening in April 2027, gathers 20 artists and designers from across the Americas to look at what Latin American dress means today. It tackles brands borrowing Indigenous crafts, textile waste and the exoticising of Latin styles.",
-      "img": "https://storage.ghost.io/c/51/f8/51f871d8-b6be-4a73-b958-0ca4fff0110a/content/images/2026/11/Screenshot-2026-11-20-at-5.56.28---PM.jpg",
-      "src": "https://hyperallergic.com/a-sprawling-exhibition-of-latin-american-art-and-fashion-is-coming-to-nyc/",
-      "srcName": "Hyperallergic"
-    },
-    {
-      "date": "2026-11-22",
-      "type": "news",
-      "id": "2026-11-22-sondaz-lider-prawicy-nawrocki",
-      "lang": "pl",
-      "title": "Sondaż: Nawrocki wyprzedza Kaczyńskiego jako lider prawicy",
-      "text": "W badaniu SW Research dla Rzeczpospolitej 23,8 proc. ankietowanych wskazało prezydenta jako lidera prawicy, a 19 proc. prezesa PiS. Dalej uplasowali się Krzysztof Bosak i Sławomir Mentzen, a jedna trzecia badanych nie miała zdania.",
-      "src": "https://www.polsatnews.pl/wiadomosc/2026-11-21/polacy-wskazali-lidera-prawicy-nawrocki-wyprzedza-kaczynskiego/",
-      "srcName": "Polsat News"
-    },
-    {
-      "date": "2026-11-22",
-      "type": "photo",
-      "id": "2026-11-22-wm-04",
-      "title": "Portoryko – scena z grudnia 1941",
-      "by": "Jack Delano, 1941",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/8/89/Puerto_Rico,_Dec._1941_1a34075v.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Puerto_Rico,_Dec._1941_1a34075v.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-22",
-      "type": "article",
-      "id": "2026-11-22-teatr-lalek-fidelus",
-      "lang": "pl",
-      "title": "Julia Fidelus o teatrze lalek bez kompleksów",
-      "text": "Reżyserka mówi, że nie musi już udowadniać powagi lalkarstwa, choć w polskim teatrze wciąż uchodzi ono za rozrywkę dla dzieci. Opowiada o barierach finansowych, braku dostępności dla niesłyszących widzów i o swoim debiucie na Forum Młodej Reżyserii.",
-      "img": "https://dwutygodnik-storage.s3.eu-central-1.amazonaws.com/prod/public/media/uploads/1795094638873-fotzimakiewicz192Duy.jpeg",
-      "src": "https://www.dwutygodnik.com/artykul/12771-nie-mam-kompleksu-lalkarki.html",
-      "srcName": "Dwutygodnik"
-    },
-    {
-      "date": "2026-11-22",
-      "type": "video",
-      "id": "2026-11-22-saint-laurent-summer-21-noe",
-      "kind": "Film modowy",
-      "title": "Saint Laurent – „Summer of '21” z Charlotte Rampling",
-      "by": "reż. Gaspar Noé (Saint Laurent)",
-      "text": "Gaspar Noé zamienia kampanię Saint Laurent na wiosnę-lato 2021 w hipnotyczny horror w duchu giallo, w którym Charlotte Rampling przewodzi sabatowi modelek w zamku. Całość pulsuje w rytm przeróbki „I Feel Love” autorstwa SebastiAna.",
-      "embed": {
-        "p": "yt",
-        "id": "Dd5vHr-RJPg"
-      },
-      "img": "https://images-prod.anothermag.com/1200/0-0-2000-1333/azure/another-prod/400/4/404244.jpg",
-      "src": "https://anothermag.com/fashion-beauty/13035/see-gaspar-noe-s-new-film-for-saint-laurent-starring-charlotte-rampling",
-      "srcName": "AnOther Magazine"
-    },
-    {
-      "date": "2026-11-22",
-      "type": "news",
-      "id": "2026-11-22-snieg-zawieje-wschod-polski",
-      "lang": "pl",
-      "title": "Nadchodzi pierwszy śnieg i zawieje, najwięcej na wschodzie kraju",
-      "text": "Od nocy z niedzieli na poniedziałek w wielu regionach ma padać śnieg, a porywisty wiatr może tworzyć zawieje i ograniczać widoczność na drogach. W górach może spaść do 20 cm śniegu, a pod koniec tygodnia nadejdzie całodobowy mróz.",
-      "src": "https://www.twojapogoda.pl/wiadomosc/2026-11-22/odliczamy-do-sniezycy-w-tych-regionach-bedzie-najgorszej/",
-      "srcName": "TwojaPogoda"
-    },
-    {
-      "date": "2026-11-22",
-      "type": "photo",
-      "id": "2026-11-22-wm-05",
-      "title": "Paryż – szmaciarz (chiffonier)",
-      "by": "Eugène Atget, ok. 1899",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Eug%C3%A8ne_Atget,_Chiffonier_-_Getty_Museum.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Eug%C3%A8ne_Atget,_Chiffonier_-_Getty_Museum.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-22",
-      "type": "article",
-      "id": "2026-11-22-vivid-cereal-belskaya",
-      "lang": "en",
-      "title": "Nika Belskaya's Frankenstein worlds of archival imagery",
-      "text": "The Berlin designer behind Vivid Cereal stitches public-domain pictures together with contemporary touches, with her Georgian heritage running through projects like the cookbook Of Soil & Smoke. Her logos draw on childhood toys, mycology and physics.",
-      "img": "https://m.itsnicethat.com/original_images/12__NikaBelskaya-Itsnicethat-Feminism.png?class=w1440",
-      "src": "https://www.itsnicethat.com/articles/nika-belskaya-vivid-cereal-graphic-design-discover-191126",
-      "srcName": "It's Nice That"
-    },
-    {
-      "date": "2026-11-22",
-      "type": "news",
-      "id": "2026-11-22-cop31-dogrywka-paliwa-kopalne",
-      "lang": "pl",
-      "title": "COP31 w dogrywce, spór o paliwa kopalne",
-      "text": "Szczyt klimatyczny w Antalyi przedłużył się o drugi dzień, a prezydencja przedstawiła nowy tekst porozumienia, który według niej może zyskać zgodę wszystkich stron. Wcześniejszy projekt skrytykowano za pominięcie paliw kopalnych po sprzeciwie Arabii Saudyjskiej i innych producentów.",
-      "src": "https://www.aljazeera.com/news/2026/11/22/fossil-fuel-impasse-pushes-cop31-climate-talks-into-second-day-of-overtime",
-      "srcName": "Al Jazeera"
-    },
-    {
-      "date": "2026-11-22",
-      "type": "photo",
-      "id": "2026-11-22-wm-06",
-      "title": "Paryż – gwardziści republikańscy przed Pałacem Sprawiedliwości",
-      "by": "Eugène Atget, ok. 1900",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/3/38/Eug%C3%A8ne_Atget,_Republican_Guards_in_Front_of_the_Palais_de_Justice_-_Getty_Museum.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Eug%C3%A8ne_Atget,_Republican_Guards_in_Front_of_the_Palais_de_Justice_-_Getty_Museum.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-22",
-      "type": "article",
-      "id": "2026-11-22-salon-archive-explorer",
-      "lang": "en",
-      "title": "Salon closes, and its 31 years of writing go to the Internet Archive",
-      "text": "After the pioneering web magazine shut down, the Internet Archive launched Salon Explorer to browse more than 250,000 of its articles by over 20,000 writers. Old pages also remain viewable through the Wayback Machine.",
-      "img": "https://cdn8.openculture.com/2026/11/17223014/Screenshot-2026-11-17-at-10.41.33-PM-1024x634.png",
-      "src": "https://www.openculture.com/2026/11/explore-250000-articles-from-salons-31-year-history-at-the-internet-archive.html",
-      "srcName": "Open Culture"
-    },
-    {
-      "date": "2026-11-22",
-      "type": "video",
-      "id": "2026-11-22-joy-crookes-painkiller",
-      "kind": "Teledysk · nagroda",
-      "title": "Joy Crookes feat. Denzel Curry – „Painkiller”",
-      "by": "reż. Ethan & Tom (Partizan)",
-      "text": "Klip duetu Ethan & Tom zdobył nagrodę UK Music Video Awards 2026 w kategorii Best R&B/Soul/Jazz Video (UK). To kolejny dowód, że Joy Crookes, tu w duecie z Denzelem Currym, ma jedno z najciekawszych wizualnych uniwersów brytyjskiego soulu.",
-      "embed": {
-        "p": "yt",
-        "id": "lz1R_bQqjiA"
-      },
-      "src": "https://lbbonline.com/work/182225",
-      "srcName": "LBB Online"
-    },
-    {
-      "date": "2026-11-22",
-      "type": "news",
-      "id": "2026-11-22-iran-racjonowanie-pradu",
-      "lang": "pl",
-      "title": "Iran od niedzieli racjonuje prąd",
-      "text": "Z powodu szkód wojennych w sieci energetycznej Irańczycy mają być pozbawiani prądu nawet na dwie godziny dziennie, a w kilku prowincjach wprowadzono limity na dotowany chleb. Donald Trump wciąż nie zdecydował, czy postawić na rozmowy, czy na kolejne uderzenia.",
-      "src": "https://www.rferl.org/a/iran-electricity-ration-bread-trump-/33903259.html",
-      "srcName": "RFE/RL"
-    },
-    {
-      "date": "2026-11-22",
-      "type": "photo",
-      "id": "2026-11-22-wm-07",
-      "title": "Nowy Jork – „Ikar”, robotnik na Empire State Building",
-      "by": "Lewis Hine, 1930",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/1/19/Icarus,_Empire_State_Building_MET_DP106525.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Icarus,_Empire_State_Building_MET_DP106525.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-22",
-      "type": "article",
-      "id": "2026-11-22-gunnarsson-iceland-waves",
-      "lang": "en",
-      "title": "Storm waves on Iceland's coast in black and white",
-      "text": "Press photographer and rescue volunteer Vilhelm Gunnarsson shoots the rough seas of the Reykjanes Peninsula during and just after storms. One crest even takes on a face-like shape he calls a ghost.",
-      "img": "https://www.thisiscolossal.com/wp-content/uploads/2026/11/gunnarsson-5.jpg",
-      "src": "https://www.thisiscolossal.com/2026/11/vilhelm-gunnarsson-iceland-ocean-photography/",
-      "srcName": "Colossal"
-    },
-    {
-      "date": "2026-11-22",
-      "type": "news",
-      "id": "2026-11-22-krolewiec-eksplozje-baltyjsk",
-      "lang": "pl",
-      "title": "Eksplozje w obwodzie królewieckim, możliwy atak na bazę Floty Bałtyckiej",
-      "text": "Ukraińskie media donoszą o wybuchach w rosyjskiej enklawie, a celem miała być infrastruktura portowa w Bałtyjsku. Gubernator potwierdził ogłoszenie alarmu dronowego, ale żadna ze stron oficjalnie nie potwierdziła uderzenia.",
-      "src": "https://www.polsatnews.pl/wiadomosc/2026-11-21/alarm-w-obwodzie-krolewieckim-donosza-o-eksplozjach-w-poblizu-rosyjskiej-bazy/",
-      "srcName": "Polsat News"
-    },
-    {
-      "date": "2026-11-22",
-      "type": "photo",
-      "id": "2026-11-22-wm-08",
-      "title": "North Pownal – Addie Card, przędzalniczka w fabryce bawełny",
-      "by": "Lewis Hine, 1910",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Lewis_Hine_-_Addie_Card,_12_years._Spinner_in_North_Pownal_Cotton_Mill_MET_DP262027.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Lewis_Hine_-_Addie_Card,_12_years._Spinner_in_North_Pownal_Cotton_Mill_MET_DP262027.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-22",
-      "type": "news",
-      "id": "2026-11-22-belgia-strajk-lotniska",
-      "lang": "pl",
-      "title": "Strajk generalny sparaliżuje w poniedziałek belgijskie lotniska",
-      "text": "Kontrola ruchu lotniczego Skeyes nie zapewni normalnej obsługi przez 14 godzin z powodu ogólnokrajowego protestu przeciw oszczędnościom rządu Barta De Wevera. Większość lotów z Brukseli i Charleroi zostanie odwołana.",
-      "src": "https://www.freemalaysiatoday.com/category/world/2026/11/22/belgium-faces-air-traffic-shutdown-due-to-national-strike-monday",
-      "srcName": "AFP"
-    },
-    {
-      "date": "2026-11-22",
-      "type": "photo",
-      "id": "2026-11-22-wm-09",
-      "title": "Teksas – farma w Dust Bowl koło Dalhart",
-      "by": "Dorothea Lange, 1938",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Dust_Bowl_farm._Coldwater_District,_north_of_Dalhart,_Texas.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Dust_Bowl_farm._Coldwater_District,_north_of_Dalhart,_Texas.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-22",
-      "type": "news",
-      "id": "2026-11-22-meksyk-el-chapo-isidro-zatrzymany",
-      "lang": "pl",
-      "title": "Meksyk: zatrzymano bossa kartelu z listy FBI, w Sinaloa wybuchły walki",
-      "text": "Siły specjalne schwytały Fausta Isidra Mezę Floresa, przywódcę kartelu Los Mazatlecos poszukiwanego przez FBI. Po zatrzymaniu doszło do strzelanin, a na ulicach płonęły samochody i stacje benzynowe.",
-      "src": "https://www.polsatnews.pl/wiadomosc/2026-11-21/wojsko-dopadlo-czlowieka-z-listy-fbi-w-meksyku-rozpetalo-sie-pieklo/",
-      "srcName": "Polsat News"
-    },
-    {
-      "date": "2026-11-22",
-      "type": "photo",
-      "id": "2026-11-22-wm-10",
-      "title": "Oregon – farmerzy ze wspólną maszyną, West Carlton",
-      "by": "Dorothea Lange, 1939",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Dorothea_Lange,_Farmers_who_have_bought_machinery_cooperatively,_West_Carlton,_Yamhill_County,_Oregon,_1939.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Dorothea_Lange,_Farmers_who_have_bought_machinery_cooperatively,_West_Carlton,_Yamhill_County,_Oregon,_1939.jpg",
-      "srcName": "Wikimedia Commons"
     }
   ]
 }
