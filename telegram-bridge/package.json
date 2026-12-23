@@ -1,0 +1,12 @@
+{
+  "name": "telegram-claude-bridge",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Most Telegram <-> Claude Code (headless) do sterowania komputerem z telefonu",
+  "type": "module",
+  "main": "bridge.mjs",
+  "scripts": {
+    "start": "node --env-file-if-exists=.env bridge.mjs"
+  },
+  "engines": { "node": ">=18" }
+}
