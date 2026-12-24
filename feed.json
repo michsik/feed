@@ -1,6 +1,361 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "items": [
+    {
+      "id": "2026-12-24-gentle-monster-joaquin-phoenix",
+      "date": "2026-12-24",
+      "type": "video",
+      "kind": "Film modowy",
+      "title": "Gentle Monster – Intelligent Eyewear z Joaquinem Phoenixem",
+      "by": "reż. Jonathan Glazer (Academy Films)",
+      "text": "Siedmiominutowa nowela zamiast reklamy: Phoenix gra komiwojażera błąkającego się czerwono oświetlonym hotelowym korytarzem, gdzie spotkania z tajemniczymi postaciami robią się coraz dziwniejsze. Okulary tłumaczące mowę na żywo są tu pretekstem do budowania nastroju, nie wyliczanką funkcji.",
+      "embed": {
+        "p": "yt",
+        "id": "Sk6g8t2vQFs"
+      },
+      "dur": 420,
+      "img": "https://theimpression.com/wp-content/uploads/2026/11/Gentle-Monster-ad-2026-The-Impression-001-2.jpg",
+      "src": "https://lbbonline.com/news/Jonathan-Glazer-Joaquin-Phoenix-Gentle-Monsters-Intelligent-eyewear-news-new-campaign",
+      "srcName": "LBB Online"
+    },
+    {
+      "date": "2026-12-24",
+      "type": "photo",
+      "id": "2026-12-24-wm-01",
+      "title": "Cincinnati, gazeciarze oglądają wyścigi na swoim pikniku",
+      "by": "Lewis Hine, 1908",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Lewis_Hine,_Watching_the_races,_the_newsboys'_picnic,_Cincinnati,_Ohio,_1908.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Lewis_Hine,_Watching_the_races,_the_newsboys'_picnic,_Cincinnati,_Ohio,_1908.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "id": "2026-12-24-atak-przed-rozejmem",
+      "date": "2026-12-24",
+      "type": "news",
+      "lang": "pl",
+      "title": "Zmasowany atak Rosji tuż przed świątecznym rozejmem",
+      "text": "W nocnych uderzeniach rakiet i dronów zginęło co najmniej 19 osób, najwięcej w Zaporożu i Kijowie. 48-godzinny rozejm zaczął się w środę o 22:00, a Donald Tusk nazwał ataki rosyjskimi „prezentami na Boże Narodzenie”.",
+      "src": "https://tvn24.pl/swiat/zmasowany-atak-rosyjski-na-ukraine-tuz-przed-poczatkiem-rozejmu-dziesiatki-rannych-i-wielu-zabitych-donald-tusk-zabral-glos-st9403036",
+      "srcName": "TVN24"
+    },
+    {
+      "id": "2026-12-24-charlie-brown-jazz-bestseller",
+      "date": "2026-12-24",
+      "type": "article",
+      "lang": "en",
+      "title": "„A Charlie Brown Christmas” najlepiej sprzedającym się albumem jazzowym",
+      "by": "Colin Marshall",
+      "text": "Ścieżka dźwiękowa Vince'a Guaraldiego do świątecznej kreskówki z 1965 roku wyprzedziła w tym roku „Kind of Blue” Milesa Davisa. Tekst przypomina, że producent najpierw zwrócił się do Dave'a Brubecka, a sponsor i stacja CBS kręcili nosem na jazz.",
+      "img": "https://cdn8.openculture.com/2026/12/20213300/maxresdefault-68-1024x576.jpg",
+      "src": "https://www.openculture.com/2026/12/vince-guaraldis-a-charlie-brown-christmas-has-become-the-best-selling-jazz-album-of-all-time.html",
+      "srcName": "Open Culture"
+    },
+    {
+      "date": "2026-12-24",
+      "type": "photo",
+      "id": "2026-12-24-wm-02",
+      "title": "Okolice Brawley w Kalifornii, bezdomna matka z dzieckiem",
+      "by": "Dorothea Lange, 1939",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Dorothea_Lange,_Homeless_mother_and_child_near_Brawley,_California,_1939.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Dorothea_Lange,_Homeless_mother_and_child_near_Brawley,_California,_1939.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "id": "2026-12-24-budzet-2027-podpisany",
+      "date": "2026-12-24",
+      "type": "news",
+      "lang": "pl",
+      "title": "Nawrocki podpisał budżet na 2027 rok",
+      "text": "Ustawa zakłada deficyt do 281,2 mld zł przy dochodach 696,4 mld zł i wzroście PKB o 3 proc. Rzecznik prezydenta zaznaczył, że podpis nie oznacza akceptacji polityki finansowej rządu.",
+      "src": "https://tvn24.pl/polska/prezydent-karol-nawrocki-podpisal-ustawe-budzetowa-na-2027-rok-st9403318",
+      "srcName": "TVN24"
+    },
+    {
+      "date": "2026-12-24",
+      "type": "photo",
+      "id": "2026-12-24-wm-03",
+      "title": "Nowy Jork, Harlem – zwolennik Marcusa Garveya",
+      "by": "Gordon Parks, 1943",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/0/0f/New_York,_New_York._A_follower_of_the_late_Marcus_Garvey_who_started_the_%22Back_to_Africa%22_movement_8d28528v.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:New_York,_New_York._A_follower_of_the_late_Marcus_Garvey_who_started_the_%22Back_to_Africa%22_movement_8d28528v.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "id": "2026-12-24-dezeen-architektura-2026",
+      "date": "2026-12-24",
+      "type": "article",
+      "lang": "en",
+      "title": "10 najważniejszych architektonicznych historii 2026 roku",
+      "by": "Lizzie Crook",
+      "text": "Od budowy sali balowej w Białym Domu i wstrzymanego „Łuku Trumpa”, przez rozpad projektu Neom i zmianę nazwy pracowni Zahy Hadid, po otwarcie galerii Zumthora w LACMA i Guggenheima w Abu Zabi – ostatniego dużego budynku Gehry'ego.",
+      "img": "https://static-2026.dezeen.com/uploads/2026/11/white-house-ballroom-construction-november-2026_dezeen_2364_hero.jpg",
+      "src": "https://www.dezeen.com/2026/12/23/biggest-architecture-stories-2026/",
+      "srcName": "Dezeen"
+    },
+    {
+      "id": "2026-12-24-nawrocki-zmiana-ustroju",
+      "date": "2026-12-24",
+      "type": "news",
+      "lang": "pl",
+      "title": "Nawrocki chce zmiany ustroju",
+      "text": "W rozmowie z Polsat News prezydent opowiedział się za odejściem od obecnego modelu na rzecz systemu prezydenckiego albo kanclerskiego i zaproponował, by zdecydowali o tym Polacy. Zapowiedział też, że nie będzie kierował spraw do Trybunału Konstytucyjnego.",
+      "src": "https://www.polsatnews.pl/wiadomosc/2026-12-23/nowy-ustroj-w-polsce-prezydent-nawrocki-wskazuje-na-dwa-rozwiazania/",
+      "srcName": "Polsat News"
+    },
+    {
+      "id": "2026-12-24-nicolas-btesh-asuntos-pendientes",
+      "date": "2026-12-24",
+      "type": "video",
+      "kind": "Teledysk",
+      "title": "Nicolás Btesh & Los Asuntos Pendientes – „Asuntos Pendientes (Unfinished Business)”",
+      "by": "reż. Juan Manuel Pinzón i Juan Lanzillotta (Marteee Studio / Umo)",
+      "text": "Buenos Aires 2026 i brutalne policyjne wejście do mieszkania – klip opiera się na tym, co muzyk sam przeżył we własnym domu. Argentyński duet reżyserski zamienia osobistą traumę w dusznie nakręconą opowieść o bezsilności.",
+      "embed": {
+        "p": "vimeo",
+        "id": "1251178667"
+      },
+      "img": "https://directorslibrary.com/wp-content/uploads/2026/12/Unfinished-Business-Nicolas-Btesh-Los-Asuntos-Pendientes-1.jpg",
+      "src": "https://directorslibrary.com/2026/latest/music-videos/unfinished-business-nicolas-btesh-los-asuntos-pendientes/",
+      "srcName": "Directors' Library"
+    },
+    {
+      "date": "2026-12-24",
+      "type": "photo",
+      "id": "2026-12-24-wm-04",
+      "title": "Natchez w Missisipi, szyld handlarzy koni i mułów",
+      "by": "Ben Shahn, 1935",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Natchez,_Mississippi_October_1935_-_Lum_Bros_Horses_and_Mules_crop.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Natchez,_Mississippi_October_1935_-_Lum_Bros_Horses_and_Mules_crop.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "id": "2026-12-24-psl-bojkot-tk",
+      "date": "2026-12-24",
+      "type": "news",
+      "lang": "pl",
+      "title": "PSL nie będzie kierować spraw do Trybunału",
+      "text": "Władysław Kosiniak-Kamysz zapowiedział, że jego partia nie skieruje wniosków do TK, dopóki nie dojdzie do „resetu konstytucyjnego”. Projekt PSL zakłada wybór całego nowego składu Trybunału większością 3/5 Zgromadzenia Narodowego.",
+      "src": "https://www.rmf24.pl/fakty/polityka/news-wladyslaw-kosiniak-kamysz-stawia-ultimatum-w-sprawie-tk-dopo,nIdn,1031562",
+      "srcName": "RMF24"
+    },
+    {
+      "id": "2026-12-24-dazed-szalone-momenty-mody-2026",
+      "date": "2026-12-24",
+      "type": "article",
+      "lang": "en",
+      "title": "Najbardziej szalone momenty mody w 2026",
+      "by": "Elliot Hoste",
+      "text": "Dazed zbiera chronologicznie wpadki i skandale roku: debiut Demny w Gucci, odwołaną wystawę Galliano w Met, inscenizowaną orgię na ostatnim pokazie Glenna Martensa dla Diesla i kampanię Calvina Kleina z Jude'em Bellinghamem.",
+      "img": "https://images-prod.dazeddigital.com/1200/253-0-1620-1080/azure/dazed-prod/1460/1/1461926.jpg",
+      "src": "https://www.dazeddigital.com/fashion/article/71565/1/wildest-fashion-moments-of-2026-jude-bellingham-diesel-orgy-chanel-gucci",
+      "srcName": "Dazed"
+    },
+    {
+      "date": "2026-12-24",
+      "type": "photo",
+      "id": "2026-12-24-wm-05",
+      "title": "Chicago, linotypiści gazety „Chicago Defender”",
+      "by": "Russell Lee, 1941",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/6/63/Russell_Lee,_Linotype_operators_of_the_Chicago_Defender,_1941.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Russell_Lee,_Linotype_operators_of_the_Chicago_Defender,_1941.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "id": "2026-12-24-niemcy-kontrole-granica",
+      "date": "2026-12-24",
+      "type": "news",
+      "lang": "pl",
+      "title": "Niemcy ograniczą stałe kontrole na granicy",
+      "text": "Od 1 stycznia stacjonarne punkty kontroli, które spowalniają ruch, mają w dużej mierze zastąpić losowe patrole w strefie przygranicznej. Berlin tłumaczy zmianę spadkiem liczby wniosków o azyl.",
+      "src": "https://www.polsatnews.pl/wiadomosc/2026-12-23/nowe-reguly-na-granicy-niemiec-z-polska-zmiana-juz-za-kilka-dni/",
+      "srcName": "Polsat News"
+    },
+    {
+      "date": "2026-12-24",
+      "type": "photo",
+      "id": "2026-12-24-wm-06",
+      "title": "San Francisco, Sacramento Street w dniu trzęsienia ziemi",
+      "by": "Arnold Genthe, 1906",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/8/8e/San_Francisco_Fire_Sacramento_Street_1906-04-18.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:San_Francisco_Fire_Sacramento_Street_1906-04-18.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "id": "2026-12-24-londyn-wystawy-2026",
+      "date": "2026-12-24",
+      "type": "article",
+      "lang": "en",
+      "title": "10 najlepszych wystaw w Londynie w 2026",
+      "text": "Hyperallergic wybiera londyńskie wystawy roku: nigeryjski modernizm w Tate Modern, przeglądy Hurvina Andersona i Beatriz González, Zurbarána w National Gallery, wróżkowe obrazy Richarda Dadda i nadmorskie widoki Seurata.",
+      "img": "https://storage.ghost.io/c/51/f8/51f871d8-b6be-4a73-b958-0ca4fff0110a/content/images/size/w1200/2026/12/3.-Beatriz-Gonza--lez.-Telo--n-de-la-mo--vil-y-cambiante-naturaleza--Backdrop-of-a-Moving-and-Changing-Nature---1978.-Collection-Beatriz-Gonza--lez----Beatriz-Gonza--lez.-Photo------Fre--de--ric-Deval-----Mairie-de-Bordeau.JPG",
+      "src": "https://hyperallergic.com/the-10-best-london-exhibitions-of-2026/",
+      "srcName": "Hyperallergic"
+    },
+    {
+      "id": "2026-12-24-japonia-zbrojenia-korea",
+      "date": "2026-12-24",
+      "type": "news",
+      "lang": "pl",
+      "title": "Japonia zbroi się, Korea Północna grozi",
+      "text": "Tokio zwiększa pięcioletni budżet obronny na lata 2027–2031 o 54 proc., do ok. 410 mld dolarów, i rozważa okręty o napędzie atomowym. Pjongjang uznał to za nieodpowiedzialne i nazwał japońskie bazy z bronią dalekiego zasięgu ważnymi celami.",
+      "src": "https://www.polsatnews.pl/wiadomosc/2026-12-23/silne-poczucie-kryzysu-japonia-sie-zbroi-kim-grozi-atakiem/",
+      "srcName": "Polsat News"
+    },
+    {
+      "id": "2026-12-24-coldplay-the-scientist",
+      "date": "2026-12-24",
+      "type": "video",
+      "kind": "Teledysk · nagroda",
+      "title": "Coldplay – „The Scientist”",
+      "by": "reż. Jamie Thraves",
+      "text": "Cała historia biegnie od końca: Chris Martin cofa się przez Londyn i las aż do wypadku samochodowego, a żeby zsynchronizować usta, przez miesiąc uczył się śpiewać piosenkę wspak. Na MTV VMA 2003 klip wygrał trzy statuetki, w tym za najlepszą reżyserię, i był nominowany do Grammy 2004.",
+      "embed": {
+        "p": "yt",
+        "id": "RB-RcX5DS5A"
+      },
+      "img": "https://i.ytimg.com/vi/RB-RcX5DS5A/hqdefault.jpg",
+      "src": "https://en.wikipedia.org/wiki/The_Scientist_(song)",
+      "srcName": "Wikipedia"
+    },
+    {
+      "date": "2026-12-24",
+      "type": "photo",
+      "id": "2026-12-24-wm-07",
+      "title": "Nowy Jork, wjazd na most Triborough od 125. ulicy",
+      "by": "Berenice Abbott, 1937",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Triborough_Bridge,_East_125th_Street_approach,_Manhattan_(NYPL_b13668355-482574).jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Triborough_Bridge,_East_125th_Street_approach,_Manhattan_(NYPL_b13668355-482574).jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "id": "2026-12-24-onz-pollard-tymczasowa-szefowa",
+      "date": "2026-12-24",
+      "type": "news",
+      "lang": "pl",
+      "title": "ONZ: tymczasowa szefowa zamiast następcy Guterresa",
+      "text": "Rada Bezpieczeństwa, nie mogąc wybrać sekretarza generalnego, zarekomendowała Gujankę Catherine Pollard na zastępczą szefową od 1 stycznia do końca lutego. Zgodę musi jeszcze wyrazić Zgromadzenie Ogólne.",
+      "src": "https://aljazeera.com/news/2026/12/22/who-is-catherine-pollard-the-interim-un-chief-and-what-happens-next",
+      "srcName": "Al Jazeera"
+    },
+    {
+      "date": "2026-12-24",
+      "type": "photo",
+      "id": "2026-12-24-wm-08",
+      "title": "Belzoni w Missisipi, wędkarze nad strumieniem przy plantacjach bawełny",
+      "by": "Marion Post Wolcott, 1939",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/a/ac/African_Americans_fishing_in_creek_near_cotton_plantations._Belzoni,_Mississippi,_October_1939.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:African_Americans_fishing_in_creek_near_cotton_plantations._Belzoni,_Mississippi,_October_1939.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "id": "2026-12-24-dwutygodnik-podsumowanie-2026",
+      "date": "2026-12-24",
+      "type": "article",
+      "lang": "pl",
+      "title": "Dwutygodnik podsumowuje rok 2026",
+      "text": "Redakcja przegląda rok w literaturze, sztuce, muzyce, teatrze i filmie: od ekranizacji „Lalki” i nowej powieści Tokarczuk, przez spory o AI w literaturze i Galerię Rzeczną w Rybniku, po wysyp „Hamletów” i wpływ wojny na ukraińskie książki.",
+      "src": "https://www.dwutygodnik.com/artykul/12844-podsumowanie-roku-2026.html",
+      "srcName": "Dwutygodnik"
+    },
+    {
+      "id": "2026-12-24-wyrok-smierc-maradony",
+      "date": "2026-12-24",
+      "type": "news",
+      "lang": "pl",
+      "title": "Wyroki za śmierć Maradony",
+      "text": "Argentyński sąd uznał członków zespołu medycznego za winnych zaniedbań, które doprowadziły do śmierci piłkarza w 2020 roku. Lekarz Leopoldo Luque usłyszał 10 lat więzienia, psychiatra Agustina Cosachov – 9.",
+      "src": "https://eurosport.tvn24.pl/pilka-nozna/wieloletnie-wiezienie-za-smierc-diego-maradony_sto23367041/story.shtml",
+      "srcName": "TVN24"
+    },
+    {
+      "date": "2026-12-24",
+      "type": "photo",
+      "id": "2026-12-24-wm-09",
+      "title": "Paryż, piekarnia przy rue des Blancs-Manteaux 28",
+      "by": "Eugène Atget, ok. 1900",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Boulangerie,_28_rue_des_Blancs-Manteaux,_4%C3%A8me_arrondissement,_Paris,_PH5897.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Boulangerie,_28_rue_des_Blancs-Manteaux,_4%C3%A8me_arrondissement,_Paris,_PH5897.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "id": "2026-12-24-matki-pingwinow-sezon-2",
+      "date": "2026-12-24",
+      "type": "article",
+      "lang": "pl",
+      "title": "„Matki pingwinów”, sezon drugi",
+      "by": "Natalia Mętrak-Ruda",
+      "text": "Natalia Mętrak-Ruda recenzuje drugą serię netfliksowego serialu o rodzicach dzieci z niepełnosprawnościami. Uważa, że jego społeczne znaczenie – także w kontekście ustawy o asystencji osobistej – waży więcej niż wartość artystyczna.",
+      "src": "https://www.dwutygodnik.com/artykul/12852-kolonie-pingwinow.html",
+      "srcName": "Dwutygodnik"
+    },
+    {
+      "id": "2026-12-24-unicef-zdjecie-roku",
+      "date": "2026-12-24",
+      "type": "news",
+      "lang": "pl",
+      "title": "Zdjęcie Roku UNICEF: chłopiec z Winnicy",
+      "text": "Nagrodę zdobyła Francuzka Gaëlle Girbes za portret Romana, który w 2022 roku stracił matkę w rosyjskim ataku na Winnicę i przeszedł od tego czasu 36 operacji. Zdjęcie pochodzi z cyklu o dzieciach okaleczonych przez wojnę w Ukrainie.",
+      "src": "https://www.rmf24.pl/fakty/swiat/news-wybrano-zdjecie-roku-unicef-2026-ta-fotografia-nie-pozwala-o,nIdn,1031520",
+      "srcName": "RMF24"
+    },
+    {
+      "id": "2026-12-24-justin-timberlake-cry-me-a-river",
+      "date": "2026-12-24",
+      "type": "video",
+      "kind": "Teledysk · klasyka",
+      "title": "Justin Timberlake – „Cry Me a River”",
+      "by": "reż. Francis Lawrence",
+      "text": "Timberlake w deszczu włamuje się do domu byłej dziewczyny i nagrywa się tam z inną kobietą – czytelna aluzja do rozstania z Britney Spears. Mroczny, filmowy klip przyszłego reżysera „Igrzysk śmierci” zdobył dwie statuetki MTV VMA 2003.",
+      "embed": {
+        "p": "yt",
+        "id": "DksSPZTZES0"
+      },
+      "img": "https://i.ytimg.com/vi/DksSPZTZES0/hqdefault.jpg",
+      "src": "https://en.wikipedia.org/wiki/Cry_Me_a_River_(Justin_Timberlake_song)",
+      "srcName": "Wikipedia"
+    },
+    {
+      "date": "2026-12-24",
+      "type": "photo",
+      "id": "2026-12-24-wm-10",
+      "title": "Nowy Jork, czescy robotnicy skręcający cygara w ciasnym mieszkaniu",
+      "by": "Jacob Riis, ok. 1890",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Bohemian_Cigarmakers.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Bohemian_Cigarmakers.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "date": "2026-12-24",
+      "type": "photo",
+      "id": "2026-12-24-wm-11",
+      "title": "Kalifornia, siedmioosobowa rodzina idąca pieszo szosą z Phoenix",
+      "by": "Dorothea Lange, 1939",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Homeless_family_of_seven,_walking_the_highway_from_Phoenix,_Arizona,_8b33132a.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Homeless_family_of_seven,_walking_the_highway_from_Phoenix,_Arizona,_8b33132a.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "id": "2026-12-24-dezeen-rozbudowy-domow-2026",
+      "date": "2026-12-24",
+      "type": "article",
+      "lang": "en",
+      "title": "Najciekawsze rozbudowy domów 2026",
+      "by": "Starr Charles",
+      "text": "Dezeen wybiera dziesięć dobudówek roku: m.in. poddasze ocieplone i obłożone korkiem w Walthamstow, wapienną przybudówkę łączącą farmę ze stodołą w Somerset i stalowo-szklaną rozbudowę dawnego pubu w Sydney.",
+      "img": "https://static-2026.dezeen.com/uploads/2026/03/islington-house-renovation-architecture-for-london-hamish-vincent-design-architecture-extensions-hero_dezeen_2364_col_0.jpg",
+      "src": "https://www.dezeen.com/2026/12/22/top-home-extensions-2026",
+      "srcName": "Dezeen"
+    },
+    {
+      "date": "2026-12-24",
+      "type": "photo",
+      "id": "2026-12-24-wm-12",
+      "title": "Chicago, stacja rozrządowa kolei Chicago & North Western",
+      "by": "Jack Delano, 1942",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/e/e7/CNW_yard,_Chicago.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:CNW_yard,_Chicago.jpg",
+      "srcName": "Wikimedia Commons"
+    },
     {
       "id": "2026-12-23-south-arcade-splitscreen",
       "date": "2026-12-23",
@@ -10664,370 +11019,6 @@
       "title": "Kuroń i Villas na ekranie: dwa biopiki, jeden kłopot",
       "text": "Łukasz Homziuk ocenia „Naszą rewolucję” Domalewskiego o Jacku i Gajce Kuroniach oraz „Violettę Villas” Bielawskiej. Docenia aktorstwo Jakubika i Drzymalskiej, lecz oba filmy uważa za zbyt grzeczne i niespójne scenariuszowo.",
       "src": "https://www.dwutygodnik.com/artykul/12773-nie-ma-milosci-bez-wolnosci.html",
-      "srcName": "Dwutygodnik"
-    },
-    {
-      "date": "2026-11-23",
-      "type": "video",
-      "id": "2026-11-23-sleep-theory-giving-in",
-      "kind": "Teledysk",
-      "title": "Sleep Theory – „Giving In”",
-      "by": "reż. Lewis Cater (Reserved Entry)",
-      "text": "Wokalista metalowego Sleep Theory Cullen Moore w kółko grzebie samego siebie żywcem, a potem wygrzebuje się na powierzchnię, by zacząć od nowa. Mroczna, filmowa metafora walki z nałogiem, która nie ma końca.",
-      "embed": {
-        "p": "yt",
-        "id": "4OawAhaCrus"
-      },
-      "img": "https://admin.promonews.tv/sites/default/files/styles/bmvd_list/public/webform/ST9.jpg?itok=88b4FFaU",
-      "src": "https://www.promonews.tv/videos/2026/11/12/sleep-theory-giving-lewis-cater/96947",
-      "srcName": "Promonews"
-    },
-    {
-      "date": "2026-11-23",
-      "type": "news",
-      "id": "2026-11-23-nato-rada-rakiety-ch101",
-      "lang": "pl",
-      "title": "Rada NATO obraduje dziś o rosyjskich rakietach w Polsce",
-      "text": "Prokuratura w Lublinie ustaliła, że wszystkie trzy obiekty, które spadły w piątek na Lubelszczyźnie i Podkarpaciu, to rakiety manewrujące Ch-101 wyprodukowane w czwartym kwartale 2026 r. w Dubnej. W poniedziałek w Brukseli zbiera się w tej sprawie Rada Północnoatlantycka, a Polskę reprezentuje wiceszef MON Paweł Zalewski.",
-      "src": "https://tvn24.pl/polska/prokuratura-podala-jakie-rakiety-spadly-we-wschodniej-polsce-nowe-informacje-st9352226",
-      "srcName": "TVN24"
-    },
-    {
-      "date": "2026-11-23",
-      "type": "photo",
-      "id": "2026-11-23-wm-01",
-      "title": "Nowy Jork, „growler gang” przy piwie",
-      "by": "Jacob Riis, ok. 1887",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Jacob_Riis_-_A_growler_gang_in_session.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Jacob_Riis_-_A_growler_gang_in_session.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-23",
-      "type": "article",
-      "id": "2026-11-23-yoshitomo-nara-new-york",
-      "lang": "en",
-      "title": "Yoshitomo Nara's defiant children return to New York",
-      "text": "Nara's first New York solo show in about ten years fills two David Zwirner galleries with nearly 100 paintings, drawings and bronzes of his big-headed figures, whose innocent faces hide a rebellious streak. The show also follows his move into clay after the 2011 Tōhoku earthquake and runs until 12 December, with an SFMOMA retrospective planned for next autumn.",
-      "img": "https://www.thisiscolossal.com/wp-content/uploads/2026/11/new-nara-hero.jpg",
-      "src": "https://www.thisiscolossal.com/2026/11/yoshitomo-nara-new-york/",
-      "srcName": "Colossal"
-    },
-    {
-      "date": "2026-11-23",
-      "type": "news",
-      "id": "2026-11-23-iran-trump-grozby-bahrajn",
-      "lang": "pl",
-      "title": "Trump grozi Iranowi uderzeniami po Nowym Roku",
-      "text": "Prezydent USA zapowiedział, że bez porozumienia Iran może zostać zaatakowany po Nowym Roku, a obecne rozmowy nazwał bezcelowymi. Wcześniej irańska Gwardia Rewolucyjna ostrzelała rakietami i dronami dwie amerykańskie bazy w Bahrajnie, a w cieśninie Ormuz zaatakowano kolejne tankowce.",
-      "src": "https://www.rmf24.pl/fakty/swiat/news-donald-trump-grozi-iranowi-atakami-po-nowym-roku-sa-teraz-ba,nIdn,1027197",
-      "srcName": "RMF24"
-    },
-    {
-      "date": "2026-11-23",
-      "type": "photo",
-      "id": "2026-11-23-wm-02",
-      "title": "Alabama, przydrożna buda z Coca-Colą",
-      "by": "Walker Evans, ok. 1936",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Coca-Cola_shack_in_Alabama_by_Walker_Evans.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Coca-Cola_shack_in_Alabama_by_Walker_Evans.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-23",
-      "type": "news",
-      "id": "2026-11-23-cop31-bez-porozumienia",
-      "lang": "pl",
-      "title": "Szczyt klimatyczny COP31 zakończył się fiaskiem",
-      "text": "Rozmowy w Antalyi, przedłużone o dwa dni, zakończyły się bez porozumienia, bo UE, Wielka Brytania, Norwegia i państwa wyspiarskie odrzuciły tekst pomijający paliwa kopalne. To pierwsza taka porażka od Kopenhagi w 2009 r., a sporne kwestie przechodzą na rozmowy w Bonn i COP32 w Addis Abebie.",
-      "src": "https://www.yahoo.com/news/world/articles/cop31-turkey-collapses-without-deal-000618355.html",
-      "srcName": "Yahoo News / bne IntelliNews"
-    },
-    {
-      "date": "2026-11-23",
-      "type": "photo",
-      "id": "2026-11-23-wm-03",
-      "title": "Berlin, troje dzieci",
-      "by": "Heinrich Zille, ok. 1900",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/7/70/Heinrich_Zille_drei_Kinder.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Heinrich_Zille_drei_Kinder.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-23",
-      "type": "video",
-      "id": "2026-11-23-prada-candy-leau",
-      "kind": "Film modowy",
-      "title": "Prada – „Candy L'Eau” z Léą Seydoux",
-      "by": "reż. Wes Anderson i Roman Coppola",
-      "text": "Trzyczęściowa reklama perfum, w której Léa Seydoux nie potrafi wybrać między dwoma adoratorami o imionach Julius i Gene. Pastelowy ukłon w stronę „Jules i Jim” Truffauta, z francuskim popem lat 60. w tle.",
-      "embed": {
-        "p": "yt",
-        "id": "OnsXlxYiH6c"
-      },
-      "dur": 180,
-      "img": "https://thefilmstage.com/wp-content/uploads/2013/04/prada.png",
-      "src": "https://thefilmstage.com/watch-wes-anderson-roman-coppola-evoke-jules-and-jim-in-three-minute-prada-ad/",
-      "srcName": "The Film Stage"
-    },
-    {
-      "date": "2026-11-23",
-      "type": "article",
-      "id": "2026-11-23-callum-abbott-free-fonts",
-      "lang": "en",
-      "title": "Callum Abbott builds whole publications out of type",
-      "text": "Asked to redesign the 200-plus-page Other Almanac without adding a single new image, the designer leaned on around 40 mostly free typefaces, loud colour and dramatic scale. He also explains how his covers for Mutt Art Review rearrange a fixed set of 1970s-flavoured fonts in new layouts each issue.",
-      "img": "https://m.itsnicethat.com/original_images/Mutt-Issue5-COVER.jpg?class=w1440",
-      "src": "https://www.itsnicethat.com/articles/callum-abbott-other-almanac-mutt-art-review-graphic-design-publication-project-181126",
-      "srcName": "It's Nice That"
-    },
-    {
-      "date": "2026-11-23",
-      "type": "news",
-      "id": "2026-11-23-szczyt-v4-bratyslawa-budzet",
-      "lang": "pl",
-      "title": "Tusk na szczycie V4 i Austrii w Bratysławie",
-      "text": "Premierzy Polski, Czech, Węgier i Słowacji oraz kanclerz Austrii rozmawiają dziś na Zamku Bratysławskim głównie o unijnym budżecie na lata 2028–2034. Propozycja Antonia Costy zakłada mniejszy budżet i przekazanie części wpływów z ETS do Brukseli, a w czwartek odbędzie się nadzwyczajny szczyt UE w tej sprawie.",
-      "src": "https://wiadomosci.wp.pl/tusk-jedzie-na-szczyt-v4-na-stole-migracja-i-miliardy-z-ue-7353865150633984a",
-      "srcName": "WP"
-    },
-    {
-      "date": "2026-11-23",
-      "type": "photo",
-      "id": "2026-11-23-wm-04",
-      "title": "Nowy Orlean, bezrobotni przed biurem FERA",
-      "by": "Ben Shahn, 1935",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/6/62/FERA_New_Orleans_1935_Looking.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:FERA_New_Orleans_1935_Looking.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-23",
-      "type": "news",
-      "id": "2026-11-23-dymer-dron-blok",
-      "lang": "pl",
-      "title": "Rosyjski dron zburzył część bloku pod Kijowem",
-      "text": "W Dymerze w obwodzie kijowskim po ataku drona zawaliła się część pięciopiętrowego budynku mieszkalnego. Według Zełenskiego pod gruzami może być co najmniej 14 osób.",
-      "src": "https://ca.news.yahoo.com/least-14-people-missing-russian-085938398.html",
-      "srcName": "Reuters"
-    },
-    {
-      "date": "2026-11-23",
-      "type": "photo",
-      "id": "2026-11-23-wm-05",
-      "title": "Arlington, czekając na autobus",
-      "by": "Esther Bubley, 1943",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Waiting_for_the_bus_at_Arlington_Farms_LC-USW3-026037-E.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Waiting_for_the_bus_at_Arlington_Farms_LC-USW3-026037-E.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-23",
-      "type": "article",
-      "id": "2026-11-23-chemistry-became-biology",
-      "lang": "en",
-      "title": "How chemistry turned into life, as the story stands now",
-      "text": "From the Miller experiment of 1952 to the long feud between RNA-world, metabolism-first and lipid-first camps, origin-of-life research is moving towards seeing life as a gradual continuum rather than a single leap. Synthetic cells that grow and divide in the lab are helping researchers test how simple molecules could start behaving like living things.",
-      "img": "https://www.quantamagazine.org/wp-content/uploads/2026/11/Origin-of-Life-cr.Mark-Belan-Social.jpg",
-      "src": "https://www.quantamagazine.org/the-evolving-story-of-how-chemistry-became-biology-20261112/",
-      "srcName": "Quanta Magazine"
-    },
-    {
-      "date": "2026-11-23",
-      "type": "news",
-      "id": "2026-11-23-nawrocki-argentyna-chile",
-      "lang": "pl",
-      "title": "Nawrocki rusza z wizytą do Argentyny i Chile",
-      "text": "Prezydent spotka się w dniach 23–27 listopada z Javierem Mileiem i José Antonio Kastem, odwiedzi też chilijską kopalnię Sierra Gorda z udziałem KGHM. Kancelaria wskazuje, że celem są rozmowy w gronie G20 przed grudniowym szczytem w Miami.",
-      "src": "https://www.rmf24.pl/fakty/polityka/news-od-ponad-20-lat-nie-bylo-prezydenta-polski-w-tej-czesci-swia,nIdn,1027184",
-      "srcName": "RMF24"
-    },
-    {
-      "date": "2026-11-23",
-      "type": "photo",
-      "id": "2026-11-23-wm-06",
-      "title": "Nowy Jork, Bottle Alley przy Baxter Street",
-      "by": "Jacob Riis, ok. 1888",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Bottle_Alley.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Bottle_Alley.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-23",
-      "type": "video",
-      "id": "2026-11-23-nirvana-smells-like-teen-spirit",
-      "kind": "Teledysk · klasyka",
-      "title": "Nirvana – „Smells Like Teen Spirit”",
-      "by": "reż. Samuel Bayer",
-      "text": "Debiut Samuela Bayera: szkolny apel, cheerleaderki z anarchią na swetrach i widownia, która w końcu rusza do pogo i rozsadza plan. Cobain sam przemontował finał, dorzucając zbliżenie własnej twarzy.",
-      "embed": {
-        "p": "yt",
-        "id": "hTWKbfoikeg"
-      },
-      "dur": 301,
-      "img": "https://i.ytimg.com/vi/hTWKbfoikeg/hqdefault.jpg",
-      "src": "https://en.wikipedia.org/wiki/Smells_Like_Teen_Spirit",
-      "srcName": "Wikipedia"
-    },
-    {
-      "date": "2026-11-23",
-      "type": "news",
-      "id": "2026-11-23-bengazi-rosyjska-korweta",
-      "lang": "pl",
-      "title": "Wybuch na rosyjskim okręcie w libijskim Bengazi",
-      "text": "Zacumowany w porcie w Bengazi rosyjski okręt, prawdopodobnie korweta Mierkurij, stanął w ogniu po eksplozji, którą wstępnie przypisuje się atakowi drona. Nikt nie przyznał się do ataku, a władze wschodniej Libii zapowiedziały kroki prawne i dyplomatyczne.",
-      "src": "https://tvn24.pl/swiat/libia-wybuch-na-rosyjskim-okrecie-w-bazie-morskiej-w-bengazi-st9352278",
-      "srcName": "TVN24"
-    },
-    {
-      "date": "2026-11-23",
-      "type": "photo",
-      "id": "2026-11-23-wm-07",
-      "title": "Belle Glade, szyld przy juke joincie",
-      "by": "Marion Post Wolcott, 1941",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/3/33/%22ATLANTIC_ALE_and_BEER%22_%22Full_of_Good_Cheer%22_sign,_from-_African_American_migratory_workers_by_a_'juke_joint'._Belle_Glade,_Florida,_February_1941_(cropped).jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:%22ATLANTIC_ALE_and_BEER%22_%22Full_of_Good_Cheer%22_sign,_from-_African_American_migratory_workers_by_a_'juke_joint'._Belle_Glade,_Florida,_February_1941_(cropped).jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-23",
-      "type": "article",
-      "id": "2026-11-23-sew-their-names-quilts",
-      "lang": "en",
-      "title": "Quilts that stitch back the names of the enslaved",
-      "text": "Since 2021, women in Lowndes County, Alabama, have gathered weekly to embroider the names of people once enslaved by members of a local church into quilts. The project, Sew Their Names, has now landed in Auburn's Jule Collins Smith Museum, shown alongside regional artists such as Bill Traylor and Noah Purifoy.",
-      "img": "https://storage.ghost.io/c/51/f8/51f871d8-b6be-4a73-b958-0ca4fff0110a/content/images/size/w1200/2026/11/2026-Sew-Their-Names-Installation-Photos-012-copy.jpg",
-      "src": "https://hyperallergic.com/threading-the-names-of-alabamas-black-belt-history/",
-      "srcName": "Hyperallergic"
-    },
-    {
-      "date": "2026-11-23",
-      "type": "news",
-      "id": "2026-11-23-dezinformacja-krolewiec",
-      "lang": "pl",
-      "title": "Rosja rozsiewa fałszywki o ataku na obwód królewiecki",
-      "text": "Resort cyfryzacji ostrzega przed rosyjskimi przekazami, według których w uderzeniu dronów na Bałtijsk mieli uczestniczyć polscy, litewscy i niemieccy żołnierze. Wiceminister Paweł Olszewski apeluje, by korzystać wyłącznie z oficjalnych komunikatów polskich służb.",
-      "src": "https://tvn24.pl/biznes/ze-swiata/wiceminister-odnotowujemy-liczne-rosyjskie-falszywe-przekazy-st9351843",
-      "srcName": "TVN24 / PAP"
-    },
-    {
-      "date": "2026-11-23",
-      "type": "photo",
-      "id": "2026-11-23-wm-08",
-      "title": "Londyn, uliczny pokaz latarni magicznej",
-      "by": "John Thomson, 1877",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/e/ef/John_Thomson_Magic_Lantern_Peep_Show_1877.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:John_Thomson_Magic_Lantern_Peep_Show_1877.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-23",
-      "type": "news",
-      "id": "2026-11-23-morawiecki-rejestruje-partie",
-      "lang": "pl",
-      "title": "Morawiecki rejestruje partię Rozwój Plus",
-      "text": "Były premier złożył wniosek o rejestrację ugrupowania Rozwój Plus – Ruch Mateusza Morawieckiego i przedstawia je jako alternatywę dla wyborców Tuska i Brauna. Do ruchu dołączył były polityk PO Bogusław Sonik, a posłowie mają już myśleć o listach wyborczych.",
-      "src": "https://www.polsatnews.pl/wiadomosc/2026-11-22/partia-rozwoj-plus-i-wspolpraca-z-bylym-politykiem-ko-morawiecki-ujawnia/",
-      "srcName": "Polsat News"
-    },
-    {
-      "date": "2026-11-23",
-      "type": "video",
-      "id": "2026-11-23-smashing-pumpkins-tonight-tonight",
-      "kind": "Teledysk · nagroda",
-      "title": "The Smashing Pumpkins – „Tonight, Tonight”",
-      "by": "reż. Jonathan Dayton i Valerie Faris",
-      "text": "Hołd dla „Podróży na Księżyc” Mélièsa z teatralnymi dekoracjami i lalkami Wayne'a White'a zgarnął sześć statuetek MTV VMA 1996, w tym Teledysk Roku i Najlepszą Reżyserię. Rok później był też nominowany do Grammy w kategorii Best Music Video, Short Form.",
-      "embed": {
-        "p": "yt",
-        "id": "NOG3eus4ZSo"
-      },
-      "dur": 255,
-      "img": "https://i.ytimg.com/vi/NOG3eus4ZSo/hqdefault.jpg",
-      "src": "https://en.wikipedia.org/wiki/Tonight,_Tonight_(The_Smashing_Pumpkins_song)",
-      "srcName": "Wikipedia"
-    },
-    {
-      "date": "2026-11-23",
-      "type": "photo",
-      "id": "2026-11-23-wm-09",
-      "title": "Berlin, podwórko kamienicy",
-      "by": "Heinrich Zille, ok. 1900",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Heinrich_Zille_Hinterhof.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Heinrich_Zille_Hinterhof.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-23",
-      "type": "article",
-      "id": "2026-11-23-selkie-family-folklore",
-      "lang": "en",
-      "title": "The Irish families who claimed seals as ancestors",
-      "text": "Irish folklore is full of families said to descend from selkies, seals that could slip off their skins and live as humans, often after being captured and forced into marriage. Jordan Lee Borgman reads these tales as stories about broken bonds with nature, where love and harm sit side by side and some damage can never be undone.",
-      "img": "https://images.aeonmedia.co/images/0cd99f4c-ddf6-43aa-b167-ea096fe4a0e7/essay-selkie-final-illustration.jpg?width=1200&quality=75&format=jpeg",
-      "src": "https://aeon.co/essays/do-you-have-a-selkie-or-a-seal-in-the-family",
-      "srcName": "Aeon"
-    },
-    {
-      "date": "2026-11-23",
-      "type": "news",
-      "id": "2026-11-23-krasnodar-atak-dronow",
-      "lang": "pl",
-      "title": "Ukraińskie drony nad Krajem Krasnodarskim",
-      "text": "Według ukraińskich mediów celem nocnego ataku były siedziba Rosgwardii w Krasnodarze i rafineria w Afipskim, a lotnisko w Krasnodarze czasowo wstrzymało ruch. Lokalne władze potwierdziły odparcie ataku, ale nie podały informacji o zniszczeniach.",
-      "src": "https://polsatnews.pl/wiadomosc/2026-11-22/zapach-spalenizny-i-dym-uderzenie-ukrainy-doniesienia-mediow",
-      "srcName": "Polsat News"
-    },
-    {
-      "date": "2026-11-23",
-      "type": "photo",
-      "id": "2026-11-23-wm-10",
-      "title": "Alabama, wnętrze wiejskiego sklepu",
-      "by": "Walker Evans, 1936",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/f/f8/General_store_interior_Alabama_USA.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:General_store_interior_Alabama_USA.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-23",
-      "type": "photo",
-      "id": "2026-11-23-wm-11",
-      "title": "Luizjana, domy robotników plantacji trzciny",
-      "by": "Ben Shahn, 1935",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Homes_of_laborers_on_Sugar_Plantation,_Plaquemines_Parish,_Louisiana_1935.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Homes_of_laborers_on_Sugar_Plantation,_Plaquemines_Parish,_Louisiana_1935.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-23",
-      "type": "article",
-      "id": "2026-11-23-biennale-rybie-oko",
-      "lang": "pl",
-      "title": "Młoda sztuka nad Bałtykiem: 12. Biennale Rybie Oko",
-      "text": "Maja Gomulska ocenia słupsko-ustecki przegląd młodych artystów pod hasłem Jeszcze się zdziwicie, chwaląc klimat spotkania i instalację Aleksandra Adamau jako najmocniejszy punkt. Zwycięska praca Agaty Klepki i kuratorskie teksty dopisujące znaczenia na siłę wypadają w jej oczach znacznie słabiej.",
-      "img": "https://magazynszum.pl/wp-content/uploads/2026/11/aleksander-adamau-podgrodzie-fot-k-tomasik--9201-1440x942.jpg",
-      "src": "https://magazynszum.pl/wprowadzenie-do-sztuki-mlodych-drugiej-dekady-xxi-wieku-12-biennale-rybie-oko/",
-      "srcName": "Magazyn SZUM"
-    },
-    {
-      "date": "2026-11-23",
-      "type": "photo",
-      "id": "2026-11-23-wm-12",
-      "title": "Montana, tabliczka w barze",
-      "by": "Marion Post Wolcott, 1941",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Positively_no_beer_sold_to_Indians_1941.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Positively_no_beer_sold_to_Indians_1941.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-23",
-      "type": "article",
-      "id": "2026-11-23-kastor-i-polluks-bobula",
-      "lang": "pl",
-      "title": "Poniemiecka wieś, wiosna 1946: Kastor i Polluks Bobuli",
-      "text": "Powieść Macieja Bobuli opowiada o wysiedlonych i osadnikach w dolnośląskiej wsi tuż po wojnie, a stary niemiecki cmentarz spina całą historię. Recenzent docenia przede wszystkim jej gwałtowną, wielogłosową narrację mieszającą style i konwencje.",
-      "img": "https://www.dwutygodnik.com/_next/image?url=https%3A%2F%2Fdwutygodnik-storage.s3.eu-central-1.amazonaws.com%2Fprod%2Fpublic%2Fmedia%2Fuploads%2F1793906405024-IMG7974.jpeg&w=1920&q=75",
-      "src": "https://www.dwutygodnik.com/artykul/12753-zjawiska-patologiczne.html",
       "srcName": "Dwutygodnik"
     }
   ]
