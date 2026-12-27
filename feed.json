@@ -1,6 +1,354 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "items": [
+    {
+      "id": "2026-12-27-gucci-and-we-shall-dance-again",
+      "date": "2026-12-27",
+      "type": "video",
+      "kind": "Film modowy",
+      "title": "Gucci – „And We Shall Dance Again” z Kate Moss (kolekcja Primavera)",
+      "by": "reż. Johan Renck (Reset)",
+      "text": "Kate Moss porusza ustami do „Wicked Game” Chrisa Isaaka w ciemnym, wyłożonym drewnem salonie, a postacie wokół niej budzą się z odrętwienia, zauważają się nawzajem i łączą w pary. Renck nakręcił ten krótki film dla kolekcji Primavera, którą Demna przygotował dla Gucci.",
+      "embed": {
+        "p": "yt",
+        "id": "e2uoZOaH1cw"
+      },
+      "dur": 270,
+      "img": "https://d3q27bh1u24u2o.cloudfront.net/resized/1200/news/2026-09/gucci-primavera-kate-moss.mk5r5f3z.jpg",
+      "src": "https://lbbonline.com/news/gucci-kate-moss-demna-primavera-chris-isaak-short-film",
+      "srcName": "LBB Online"
+    },
+    {
+      "id": "2026-12-27-rosyjski-dron-hrubieszow",
+      "date": "2026-12-27",
+      "type": "news",
+      "lang": "pl",
+      "title": "Rosyjski dron spadł pod Hrubieszowem",
+      "text": "W sobotę wieczorem prawdopodobnie rosyjski dron wleciał na ok. 2,5 minuty w polską przestrzeń powietrzną i spadł ok. 13 km na południe od Hrubieszowa, z dala od zabudowań. Według wojska jego lot zakłóciła ukraińska walka radioelektroniczna, a RCB wysłało na Lubelszczyźnie alert o zagrożeniu z powietrza.",
+      "src": "https://www.rp.pl/konflikty-zbrojne/art45684321-przestrzen-powietrzna-polski-naruszona-kosiniak-kamysz-znaleziono-dron",
+      "srcName": "Rzeczpospolita"
+    },
+    {
+      "date": "2026-12-27",
+      "type": "photo",
+      "id": "2026-12-27-wm-01",
+      "title": "Paryż: rue Tirechape od strony rue de Rivoli",
+      "by": "Charles Marville, ok. 1853–70",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Charles_Marville,_Rue_Tirechape,_de_la_rue_de_Rivoli,_ca._1853%E2%80%9370.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Charles_Marville,_Rue_Tirechape,_de_la_rue_de_Rivoli,_ca._1853%E2%80%9370.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "date": "2026-12-27",
+      "type": "photo",
+      "id": "2026-12-27-wm-02",
+      "title": "Paryż: rue Grégoire-de-Tours",
+      "by": "Charles Marville, ok. 1853–70",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Charles_Marville,_Rue_Gr%C3%A9goire_de_Tours,_ca._1853%E2%80%9370.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Charles_Marville,_Rue_Gr%C3%A9goire_de_Tours,_ca._1853%E2%80%9370.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "id": "2026-12-27-il-20-nad-baltykiem",
+      "date": "2026-12-27",
+      "type": "news",
+      "lang": "pl",
+      "title": "Polskie myśliwce przechwyciły rosyjski Ił-20",
+      "text": "Para myśliwców z Malborka przechwyciła nad Bałtykiem, ok. 140 km na północ od Łeby, rosyjski samolot rozpoznawczy lecący bez planu lotu i identyfikacji. Szef MON zaznaczył, że polska przestrzeń powietrzna nie została naruszona.",
+      "src": "https://www.polsatnews.pl/wiadomosc/2026-12-26/kolejna-prowokacja-rosyjski-samolot-przechwycony-nad-baltykiem/",
+      "srcName": "Polsat News"
+    },
+    {
+      "id": "2026-12-27-pinaffo-pluvinage-kaplica",
+      "date": "2026-12-27",
+      "type": "article",
+      "lang": "en",
+      "title": "Kaplica, która nadaje sygnały jedwabiem",
+      "by": "Kate Mothes",
+      "text": "Marion Pinaffo i Raphaël Pluvinage wypełnili zabytkową kaplicę w Châteaugiron siedmioma zsynchronizowanymi automatami, które machają długimi, dwubarwnymi płachtami jedwabiu. Instalacja Fanion Locomotion nawiązuje do studiów ruchu Muybridge'a, sygnałów dymnych i telegrafu Chappe'a, a jej konstrukcje przypominają maszty i anteny przesyłające niewidzialne wiadomości.",
+      "img": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/pinaffo-6.gif",
+      "src": "https://www.thisiscolossal.com/2026/12/pinaffo-pluvinage-fanion-locomotion-kinetic-installation/",
+      "srcName": "Colossal"
+    },
+    {
+      "date": "2026-12-27",
+      "type": "photo",
+      "id": "2026-12-27-wm-03",
+      "title": "Waszyngton: lekcja w szkolnej klasie",
+      "by": "Frances Benjamin Johnston, ok. 1899",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Classroom_with_students_and_teacher,_Washington,_D.C._LCCN2001703720.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Classroom_with_students_and_teacher,_Washington,_D.C._LCCN2001703720.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "id": "2026-12-27-sondaz-wyjscie-z-ue",
+      "date": "2026-12-27",
+      "type": "news",
+      "lang": "pl",
+      "title": "Sondaż: co piąty Polak za wyjściem z UE",
+      "text": "W badaniu United Surveys dla WP 74 proc. ankietowanych zagłosowałoby w referendum za pozostaniem Polski w Unii, a 20 proc. za wyjściem. Wśród wyborców opozycji za opuszczeniem UE opowiada się 38 proc.",
+      "src": "https://www.polsatnews.pl/wiadomosc/2026-12-26/polacy-zapytani-o-wyjscie-z-unii-europejskiej-najnowszy-sondaz/",
+      "srcName": "Polsat News"
+    },
+    {
+      "id": "2026-12-27-beastie-boys-sabotage",
+      "date": "2026-12-27",
+      "type": "video",
+      "kind": "Teledysk · klasyka",
+      "title": "Beastie Boys – „Sabotage”",
+      "by": "reż. Spike Jonze",
+      "text": "Jonze przebrał zespół w tanie peruki i wąsy, robiąc z klipu czołówkę nieistniejącego serialu policyjnego z lat 70. – z pościgami, wyważaniem drzwi i napisami przedstawiającymi bohaterów. Pięć nominacji do MTV VMA w 1994 roku nic nie dało, ale po latach stacja przyznała mu specjalną statuetkę dla klipu, który powinien był wygrać.",
+      "embed": {
+        "p": "yt",
+        "id": "z5rRZdiu1UE"
+      },
+      "dur": 180,
+      "src": "https://en.wikipedia.org/wiki/Sabotage_(Beastie_Boys_song)",
+      "srcName": "Wikipedia"
+    },
+    {
+      "date": "2026-12-27",
+      "type": "photo",
+      "id": "2026-12-27-wm-04",
+      "title": "Chłopiec z fletnią Pana",
+      "by": "Clarence H. White, 1905",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Clarence_H._White_-_The_Pipes_of_Pan._Camera_Work_no._23.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Clarence_H._White_-_The_Pipes_of_Pan._Camera_Work_no._23.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "id": "2026-12-27-wachlarz-tutanchamona",
+      "date": "2026-12-27",
+      "type": "article",
+      "lang": "en",
+      "title": "Osobisty wachlarz Tutanchamona po raz pierwszy na widoku",
+      "by": "Soumya Sagar",
+      "text": "Wielkie Muzeum Egipskie w Gizie pokazuje wachlarz z kości słoniowej, złota i strusich piór, który po roku konserwacji trafił do gablotki wypełnionej azotem. W przeciwieństwie do innych wachlarzy z grobowca ma krótką, wygiętą rączkę i zachowane pióra, więc był raczej codziennym przedmiotem w dłoni faraona niż ceremonialnym atrybutem.",
+      "img": "https://th-thumbnailer.cdn-si-edu.com/n6Cn1mT2WpscdEmEZW9t9gCrktQ=/fit-in/1600x0/filters:focal(640x482:641x483)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/dc/6d/dc6d7fa8-d394-410b-aead-6e8c0be4947f/tut_3.jfif",
+      "src": "https://www.smithsonianmag.com/smart-news/this-fragile-3300-year-old-ostrich-feather-fan-was-crafted-for-tutankhamun-himself-to-hold-its-a-rare-look-at-the-pharaoh-everyday-life-180990095/",
+      "srcName": "Smithsonian"
+    },
+    {
+      "id": "2026-12-27-sondaz-kto-wygra-wybory",
+      "date": "2026-12-27",
+      "type": "news",
+      "lang": "pl",
+      "title": "Sondaż: większość stawia na wygraną KO w 2027",
+      "text": "W badaniu SW Research dla rp.pl 32,5 proc. respondentów uważa, że wybory w 2027 roku wygra KO, a 22,3 proc. wskazuje PiS. Najmłodsi częściej typują zwycięstwo PiS, starsi – KO.",
+      "src": "https://www.rp.pl/polityka/art45683271-sondaz-najmlodsi-uwazaja-ze-wybory-wygra-pis-starsi-stawiaja-na-ko",
+      "srcName": "Rzeczpospolita"
+    },
+    {
+      "date": "2026-12-27",
+      "type": "photo",
+      "id": "2026-12-27-wm-05",
+      "title": "Springfield: chłopięca banda na rogu ulic",
+      "by": "Lewis Hine, ok. 1916",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/5/59/(Street_gang_-_cor(ner)_Margaret_and_Water_Streets_-_4-30_P.M.)_Location-_Springfield,_Massachusetts._LOC_7985821930.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:(Street_gang_-_cor(ner)_Margaret_and_Water_Streets_-_4-30_P.M.)_Location-_Springfield,_Massachusetts._LOC_7985821930.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "date": "2026-12-27",
+      "type": "photo",
+      "id": "2026-12-27-wm-06",
+      "title": "Paryż: róg rue de Seine i rue de l'Échaudé",
+      "by": "Eugène Atget, 1924",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Eug%C3%A8ne_Atget,_Corner_of_the_rue_de_Seine_and_the_rue_de_l%27Echaud%C3%A9_-_Getty_Museum.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Eug%C3%A8ne_Atget,_Corner_of_the_rue_de_Seine_and_the_rue_de_l%27Echaud%C3%A9_-_Getty_Museum.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "id": "2026-12-27-mandat-zaoczny-skarbowka",
+      "date": "2026-12-27",
+      "type": "news",
+      "lang": "pl",
+      "title": "Mandat od skarbówki bez wizyty w urzędzie",
+      "text": "Od 26 grudnia urzędy skarbowe mogą wystawiać zaoczne mandaty za wykroczenia skarbowe, także osobom mieszkającym za granicą. Zapłata w ciągu 14 dni od doręczenia oznacza przyjęcie mandatu.",
+      "src": "https://www.rmf24.pl/fakty/polska/news-od-soboty-wazna-zmiana-juz-nie-trzeba-z-tym-isc-do-urzedu,nIdn,1031743",
+      "srcName": "RMF24"
+    },
+    {
+      "id": "2026-12-27-swiecace-jelenie",
+      "date": "2026-12-27",
+      "type": "article",
+      "lang": "en",
+      "title": "Jelenie świecą o zmierzchu – tylko my tego nie widzimy",
+      "by": "Sarah Kuta",
+      "text": "Badacze odkryli, że ogony i niektóre gruczoły jeleni wirginijskich fluoryzują w świetle przypominającym świt i zmierzch, w zakresie, który zwierzęta prawdopodobnie dostrzegają. Poświata jest najsilniejsza jesienią, w okresie godowym, więc może służyć komunikacji – choć hipotezę trzeba jeszcze sprawdzić w terenie.",
+      "img": "https://th-thumbnailer.cdn-si-edu.com/jWBAkrsDOKOCqri8E0lXmzt_SrQ=/fit-in/1600x0/filters:focal(800x533:801x534)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/a3/87/a387d450-211d-45d9-b1de-f131c5400d43/c355fcaf-c8b1-369c-9e9af9cde84de352original.jpg",
+      "src": "https://www.smithsonianmag.com/smart-news/rudolph-the-red-nosed-reindeer-isnt-that-far-fetched-white-tailed-deer-seem-to-glow-at-twilight-but-humans-typically-cant-see-it-180990093/",
+      "srcName": "Smithsonian"
+    },
+    {
+      "id": "2026-12-27-ken-carson-deaf-note",
+      "date": "2026-12-27",
+      "type": "video",
+      "kind": "Teledysk",
+      "title": "Ken Carson feat. Playboi Carti – „deaf note”",
+      "by": "reż. Gunner Stahl",
+      "text": "Ken Carson i Playboi Carti wymieniają się zwrotkami w magazynie pełnym kabli, migoczących lamp i zepsutych ekranów, a szybki montaż miesza ziarniste czarno-białe ujęcia ze zbliżeniami łańcuchów. Wydany w Boże Narodzenie klip zamyka rok Carsona we współpracy z jego stałym reżyserem i fotografem.",
+      "embed": {
+        "p": "yt",
+        "id": "IheUzodzG3w"
+      },
+      "img": "https://themusicuniverse.com/wp-content/uploads/2026/12/kencarson.jpg",
+      "src": "https://themusicuniverse.com/ken-carson-closes-2026-with-deaf-note-featuring-playboi-carti/",
+      "srcName": "The Music Universe"
+    },
+    {
+      "id": "2026-12-27-zelenski-ostrzega-przed-atakiem",
+      "date": "2026-12-27",
+      "type": "news",
+      "lang": "pl",
+      "title": "Po rozejmie ataki na Kijów, Zełenski ostrzega",
+      "text": "Tuż po zakończeniu świątecznego rozejmu Rosja uderzyła w elektrownię w Kijowie, zostawiając tysiące budynków bez ogrzewania, a sztab generalny Ukrainy naliczył ponad 7 tys. naruszeń przerwy w walkach. Zełenski ostrzega, że Rosja gromadzi rakiety do zmasowanego ataku przed Nowym Rokiem.",
+      "src": "https://tvn24.pl/swiat/wojna-w-ukrainie-wolodymyr-zelenski-ostrzega-przed-zmasowanymi-atakami-st9406393",
+      "srcName": "TVN24"
+    },
+    {
+      "date": "2026-12-27",
+      "type": "photo",
+      "id": "2026-12-27-wm-07",
+      "title": "Paryż: gwardziści przed Pałacem Sprawiedliwości",
+      "by": "Eugène Atget, ok. 1900",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/3/38/Eug%C3%A8ne_Atget,_Republican_Guards_in_Front_of_the_Palais_de_Justice_-_Getty_Museum.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Eug%C3%A8ne_Atget,_Republican_Guards_in_Front_of_the_Palais_de_Justice_-_Getty_Museum.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "date": "2026-12-27",
+      "type": "photo",
+      "id": "2026-12-27-wm-08",
+      "title": "Nowy Jork: szałasy bezrobotnych przy West Houston i Mercer Street",
+      "by": "Berenice Abbott, 1935",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/5/59/Huts_and_unemployed,_West_Houston_and_Mercer_St.,_Manhattan_(NYPL_b13668355-482853).jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Huts_and_unemployed,_West_Houston_and_Mercer_St.,_Manhattan_(NYPL_b13668355-482853).jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "id": "2026-12-27-kuba-sprzeciw-kongresu",
+      "date": "2026-12-27",
+      "type": "news",
+      "lang": "pl",
+      "title": "Ponadpartyjny sprzeciw wobec ataku na Kubę",
+      "text": "Politycy obu partii w USA ostrzegają, że ewentualne uderzenie na Kubę wymagałoby zgody Kongresu, bo wyspa nie zagraża Stanom. Trump zapowiedział decyzję w ciągu kilku tygodni, a armia przesuwa w region tankowce i okręty.",
+      "src": "https://tvn24.pl/swiat/donald-trump-politycy-usa-przeciwko-nowym-glupim-wojnom-ostrzezenia-przed-atakiem-na-kube-st9406413",
+      "srcName": "TVN24"
+    },
+    {
+      "id": "2026-12-27-szum-sztuka-europy-srodkowo-wschodniej-2026",
+      "date": "2026-12-27",
+      "type": "article",
+      "lang": "pl",
+      "title": "Sztuka Europy Środkowo-Wschodniej w 2026 roku",
+      "by": "Tomáš Klička, Lýdia Pribišová, Agnė Narušytė i in.",
+      "text": "Redaktorzy magazynów z Czech, Słowacji, krajów bałtyckich, Ukrainy, Węgier i Rumunii podsumowują rok w sztuce regionu – od konfliktów wokół czeskiej Galerii Narodowej po demontaż słowackiej Rady ds. Sztuki i zmiany na Węgrzech po Orbánie. Mimo presji politycznej i niedofinansowania sceny artystyczne wciąż okazują się zaskakująco żywe.",
+      "img": "https://magazynszum.pl/wp-content/uploads/2026/12/foto-c-filip-pavlac-protest-19092024-1-edited-1440x960.jpg",
+      "src": "https://magazynszum.pl/2026-pl/",
+      "srcName": "Magazyn SZUM"
+    },
+    {
+      "date": "2026-12-27",
+      "type": "photo",
+      "id": "2026-12-27-wm-09",
+      "title": "Nowy Jork: kamienica przy Gansevoort Street 53",
+      "by": "Berenice Abbott, ok. 1936",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Gansevoort_Street,_No._53,_Manhattan_(NYPL_b13668355-482675).jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Gansevoort_Street,_No._53,_Manhattan_(NYPL_b13668355-482675).jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "id": "2026-12-27-ebola-kongo-7-tysiecy",
+      "date": "2026-12-27",
+      "type": "news",
+      "lang": "pl",
+      "title": "Ebola w Kongu: ponad 7 tys. ofiar",
+      "text": "Liczba zgonów w epidemii eboli w DR Konga przekroczyła 7 tys. przy blisko 14 tys. potwierdzonych zakażeń. To druga największa epidemia tej choroby w historii, a na wywołujący ją szczep Bundibugyo nie ma zatwierdzonej szczepionki.",
+      "src": "https://www.polsatnews.pl/wiadomosc/2026-12-26/tragiczny-bilans-epidemii-w-afryce-liczba-ofiar-przekroczyla-7-tysiecy/",
+      "srcName": "Polsat News"
+    },
+    {
+      "id": "2026-12-27-mia-bad-girls",
+      "date": "2026-12-27",
+      "type": "video",
+      "kind": "Teledysk · nagroda",
+      "title": "M.I.A. – „Bad Girls”",
+      "by": "reż. Romain Gavras (Iconoclast)",
+      "text": "Na pustynnej drodze w Maroku samochody jadą bokiem na dwóch kołach, a M.I.A. spokojnie maluje paznokcie przy otwartym oknie – przewrotny komentarz do zakazu prowadzenia aut przez kobiety w Arabii Saudyjskiej. Klip zdobył MTV VMA 2012 za najlepszą reżyserię i zdjęcia, a w 2013 roku był nominowany do Grammy w kategorii Best Music Video.",
+      "embed": {
+        "p": "yt",
+        "id": "2uYs0gJD-LE"
+      },
+      "img": "https://admin.promonews.tv/sites/default/files/styles/bmvd_list/public/M.I.A.-Bad-Girls-by-Romain-Gavras.jpg?itok=9jNjlLsF",
+      "src": "https://www.promonews.tv/videos/2012/02/07/mia-bad-girls-romain-gavras/11758",
+      "srcName": "Promonews"
+    },
+    {
+      "date": "2026-12-27",
+      "type": "photo",
+      "id": "2026-12-27-wm-10",
+      "title": "Berlin: wesołe miasteczko",
+      "by": "Heinrich Zille, 1905",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Heinrich_Zille_Rummelplatz_1905.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Heinrich_Zille_Rummelplatz_1905.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "id": "2026-12-27-szkola-arystotelesa-mieza",
+      "date": "2026-12-27",
+      "type": "article",
+      "lang": "en",
+      "title": "Odkopano szkołę, w której Arystoteles uczył Aleksandra",
+      "by": "Colin Marshall",
+      "text": "W greckiej Miezie archeolodzy odsłonili miejsce, gdzie w latach 343–340 p.n.e. Arystoteles był nauczycielem młodego Aleksandra Wielkiego. Największym skarbem jest niemal nienaruszona, 150-metrowa mozaika z tysięcy kamyków – największe znane dzieło tego typu z epoki klasycznej.",
+      "img": "https://cdn8.openculture.com/2026/12/22222749/mieza-mosaic-cleaning-top-1-1024x501.jpg",
+      "src": "https://www.openculture.com/2026/12/the-ancient-school-where-aristotle-taught-alexander-the-great-has-been-unearthed-in-greece.html",
+      "srcName": "Open Culture"
+    },
+    {
+      "id": "2026-12-27-pozar-domu-opieki-brazylia",
+      "date": "2026-12-27",
+      "type": "news",
+      "lang": "pl",
+      "title": "Pożar domu opieki w Brazylii",
+      "text": "W pożarze domu spokojnej starości w Porto Belo w stanie Santa Catarina zginęło co najmniej 13 pensjonariuszy. Władze wszczęły śledztwo w sprawie przyczyn i ewentualnych zaniedbań.",
+      "src": "https://www.rmf24.pl/fakty/swiat/news-tragiczny-pozar-w-domu-spokojnej-starosci-kilkanascie-osob-n,nIdn,1031740",
+      "srcName": "RMF24"
+    },
+    {
+      "id": "2026-12-27-dazed-fotoreportaze-2026",
+      "date": "2026-12-27",
+      "type": "article",
+      "lang": "en",
+      "title": "Dziesięć fotoreportaży, które zabrały nas w świat w 2026",
+      "by": "Ayla Angelos",
+      "text": "Dazed wybiera długofalowe projekty fotograficzne roku: od berlińskiego basenu Sommerbad Kreuzberg i ulicznych portretów z Meksyku po czarne rodeo w USA, monsun w Indiach i codzienność wojennej Ukrainy. To pochwała fotografii, która zostaje z miejscem dłużej niż jedno szybkie ujęcie do mediów społecznościowych.",
+      "img": "https://images-prod.dazeddigital.com/1200/22-368-2430-1620/azure/dazed-prod/1450/7/1457739.jpeg",
+      "src": "https://www.dazeddigital.com/art-photography/article/71559/1/photo-stories-global-2026-photography-mexico-myriam-booulos-ukraine",
+      "srcName": "Dazed"
+    },
+    {
+      "id": "2026-12-27-nie-ai-nas-wykonczy",
+      "date": "2026-12-27",
+      "type": "article",
+      "lang": "pl",
+      "title": "To nie sztuczna inteligencja wypycha tłumaczy z zawodu",
+      "by": "Aga Zano",
+      "text": "Autorka przekonuje, że tłumaczki i tłumacze literatury odchodzą z rynku książki przez głodowe stawki, niepewne umowy i wydawców, którzy ich nie chronią – a nie przez maszyny. Według europejskiego badania z 2026 roku niemal 40 procent z nich rozważało już zmianę profesji.",
+      "src": "https://www.dwutygodnik.com/artykul/12829-nie-ai-nas-wykonczy.html",
+      "srcName": "Dwutygodnik"
+    },
+    {
+      "id": "2026-12-27-cerkiew-kanonizuje-suworowa",
+      "date": "2026-12-27",
+      "type": "news",
+      "lang": "pl",
+      "title": "Cerkiew ogłosiła Suworowa świętym",
+      "text": "Synod Rosyjskiej Cerkwi Prawosławnej kanonizował Aleksandra Suworowa, dowódcę odpowiedzialnego za stłumienie insurekcji kościuszkowskiej i rzeź Pragi w 1794 roku. Prośbę o kanonizację przekazał patriarsze Cyrylowi Władimir Putin.",
+      "src": "https://www.rmf24.pl/fakty/swiat/news-odpowiedzialny-za-rzez-pragi-uznany-za-swietego-rosyjska-cer,nIdn,1031727",
+      "srcName": "RMF24"
+    },
     {
       "id": "2026-12-26-dior-a24-zamiri",
       "date": "2026-12-26",
@@ -10666,373 +11014,6 @@
       "text": "Zmarła w wieku 92 lat rzeźbiarka, projektantka i aktywistka, która razem z mężem Emilem tworzyła duet artystyczny i w latach 1973–1978 prowadziła warszawską galerię Repassage. Tekst przypomina jej drogę od uczennicy Jarnuszkiewicza i Hansena do jednej z kluczowych postaci polskiej neoawangardy lat 70.",
       "img": "https://magazynszum.pl/wp-content/uploads/2026/11/1.-1977-05-09-el-cieslar-na-wyst-stembery-fot-j-malicki-dia-001-1440x960.jpg",
       "src": "https://magazynszum.pl/bisia-elzbieta-cieslar-1934-2026/",
-      "srcName": "Magazyn SZUM"
-    },
-    {
-      "date": "2026-11-26",
-      "type": "video",
-      "id": "2026-11-26-nectar-woode-only-want-you",
-      "kind": "Teledysk",
-      "title": "Nectar Woode – „Only Want You”",
-      "by": "reż. Lea Otovic (The Banquet)",
-      "text": "Lea Otovic splata trzy kameralne historie o miłości, samotności i tęsknocie, rozgrywające się w ciągu jednej londyńskiej nocy. Czuły, aktorsko prowadzony klip do soulowego utworu brytyjskiej wokalistki.",
-      "embed": {
-        "p": "yt",
-        "id": "ZT3BcUbOp1M"
-      },
-      "img": "https://admin.promonews.tv/sites/default/files/styles/bmvd_list/public/webform/Nectar%20Woode0.jpg?itok=6FBl0Zxu",
-      "src": "https://www.promonews.tv/videos/2026/11/25/nectar-woode-only-want-you-lea-otovic/97102",
-      "srcName": "Promonews"
-    },
-    {
-      "date": "2026-11-26",
-      "type": "photo",
-      "id": "2026-11-26-wm-01",
-      "title": "Paryż, Place du Châtelet",
-      "by": "Charles Marville, ok. 1865",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Charles_Marville,_Place_du_Châtelet,_ca._1853–70.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Charles_Marville,_Place_du_Châtelet,_ca._1853–70.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-26",
-      "type": "news",
-      "id": "2026-11-26-usa-cla-14-partnerow",
-      "lang": "pl",
-      "title": "USA ogłosiły nowe cła na 14 partnerów, w tym UE i Chiny",
-      "text": "Biuro Przedstawiciela Handlowego USA zapowiedziało cła za nadwyżki mocy produkcyjnych, a najwyższą stawkę, 20 proc., mają dostać Chiny i Wietnam. Dla UE, Japonii i Korei Płd. obowiązuje limit 15 proc. z wcześniejszych porozumień, a Meksyk i Norwegia na razie uniknęły ceł.",
-      "src": "https://www.aljazeera.com/news/2026/11/25/trump-announces-new-trade-tariffs-which-countries-will-they-target",
-      "srcName": "Al Jazeera"
-    },
-    {
-      "date": "2026-11-26",
-      "type": "photo",
-      "id": "2026-11-26-wm-02",
-      "title": "Ellis Island, rodzina imigrantów w przechowalni bagażu",
-      "by": "Lewis Hine, 1905",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Lewis_W._Hine_-_Immigrant_Family_in_the_Baggage_Room_of_Ellis_Island_-_Google_Art_Project.jpg/1280px-Lewis_W._Hine_-_Immigrant_Family_in_the_Baggage_Room_of_Ellis_Island_-_Google_Art_Project.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Lewis_W._Hine_-_Immigrant_Family_in_the_Baggage_Room_of_Ellis_Island_-_Google_Art_Project.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-26",
-      "type": "article",
-      "id": "2026-11-26-alison-luchs-museum-rizzler",
-      "lang": "en",
-      "title": "The 78-year-old curator fluent in Gen Z slang",
-      "by": "Rhea Nayyar",
-      "text": "Alison Luchs, a sculpture specialist at the National Gallery of Art in Washington, has gone viral explaining ancient objects and myths through Gen Z slang and pop culture in short videos. She and the museum's comms head talk about the series' millions of views, two Webbys and how each clip gets made.",
-      "img": "https://storage.ghost.io/c/51/f8/51f871d8-b6be-4a73-b958-0ca4fff0110a/content/images/size/w1200/2026/11/Alison-Luchs_Sydni-Myers_National-Gallery--2-.jpg",
-      "src": "https://hyperallergic.com/how-alison-luchs-the-museum-rizzler-became-gen-zs-goated-art-historian/",
-      "srcName": "Hyperallergic"
-    },
-    {
-      "date": "2026-11-26",
-      "type": "news",
-      "id": "2026-11-26-rzad-uchwala-tk-nbp",
-      "lang": "pl",
-      "title": "Rząd przyjął uchwałę, by ratować finanse Trybunału przed blokadą NBP",
-      "text": "Rada Ministrów ostrzega, że wstrzymanie przez NBP zleceń płatniczych zagraża działaniu Trybunału Konstytucyjnego. Premier i minister finansów mają chronić interes Skarbu Państwa, a minister Żurek zapowiada plan B dla finansowania sądu.",
-      "src": "https://www.polsatnews.pl/wiadomosc/2026-11-25/funkcjonowanie-tk-zagrozone-pilny-komunikat-rzadu/",
-      "srcName": "Polsat News"
-    },
-    {
-      "date": "2026-11-26",
-      "type": "photo",
-      "id": "2026-11-26-wm-03",
-      "title": "Nowy Jork, wnętrze Penn Station",
-      "by": "Berenice Abbott, 1936",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Penn_Station,_Interior,_Manhattan_(NYPL_b13668355-482562).jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Penn_Station,_Interior,_Manhattan_(NYPL_b13668355-482562).jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-26",
-      "type": "article",
-      "id": "2026-11-26-visa-base-design-refresh",
-      "lang": "en",
-      "title": "Visa gets a standalone V and its own typeface",
-      "by": "Rob Alderson",
-      "text": "Base Design has given Visa a new V symbol taken from the wordmark's wingtip, a system of horizontal bands and a narrow typeface, Visa Sans, made with Displaay and covering 115 languages. The aim is to catch younger eyes while keeping the familiar blue and yellow, and the project even includes a new sound for a successful payment.",
-      "img": "https://m.itsnicethat.com/original_images/16_PRESS_Visa.jpg?class=w1440",
-      "src": "https://www.itsnicethat.com/articles/base-design-visa-brand-refresh-graphic-design-project-241126",
-      "srcName": "It's Nice That"
-    },
-    {
-      "date": "2026-11-26",
-      "type": "video",
-      "id": "2026-11-26-verve-bitter-sweet-symphony",
-      "kind": "Teledysk · klasyka",
-      "title": "The Verve – „Bitter Sweet Symphony”",
-      "by": "reż. Walter Stern (Academy Films)",
-      "text": "Richard Ashcroft idzie jednym ujęciem przez londyński chodnik i nie ustępuje nikomu, wpadając na przechodniów i nie zwalniając ani na chwilę. Debiut Sterna w Academy Films z 1997 roku stał się jednym z najczęściej przywoływanych teledysków brytyjskiego britpopu.",
-      "embed": {
-        "p": "yt",
-        "id": "1lyu1KKwC74"
-      },
-      "img": "https://i.ytimg.com/vi/1lyu1KKwC74/hqdefault.jpg",
-      "src": "https://en.wikipedia.org/wiki/Walter_Stern_(director)",
-      "srcName": "Wikipedia"
-    },
-    {
-      "date": "2026-11-26",
-      "type": "photo",
-      "id": "2026-11-26-wm-04",
-      "title": "Welch (Wirginia Zachodnia), sobotnie popołudnie na ulicy",
-      "by": "Russell Lee, 1946",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/0/00/Saturday_afternoon_street_scene._Welch,_McDowell_County,_West_Virginia._-_NARA_-_541004.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Saturday_afternoon_street_scene._Welch,_McDowell_County,_West_Virginia._-_NARA_-_541004.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-26",
-      "type": "news",
-      "id": "2026-11-26-ukraina-blackout-piec-obwodow",
-      "lang": "pl",
-      "title": "Rosyjskie ataki pozbawiły prądu pięć obwodów Ukrainy",
-      "text": "Uderzenia zabiły co najmniej pięć osób i uszkodziły energetykę m.in. w obwodach dniprowskim i zaporoskim. Zaporoska elektrownia atomowa po raz 17. w tym roku straciła zasilanie zewnętrzne i działa na generatorach.",
-      "src": "https://www.aljazeera.com/news/2026/11/25/russian-strikes-on-ukraine-cause-power-outages-in-five-regions",
-      "srcName": "Al Jazeera"
-    },
-    {
-      "date": "2026-11-26",
-      "type": "photo",
-      "id": "2026-11-26-wm-05",
-      "title": "Paryż, wnętrze mieszkania",
-      "by": "Eugène Atget, ok. 1910",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Eugène_Atget,_Paris_Interior,_ca._1910.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Eugène_Atget,_Paris_Interior,_ca._1910.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-26",
-      "type": "news",
-      "id": "2026-11-26-tusk-apel-pit-cit",
-      "lang": "pl",
-      "title": "Tusk apeluje do Nawrockiego o podpis pod zmianami w PIT i CIT",
-      "text": "Ustawa podnosi pierwszy próg podatkowy do 130 tys. zł, wprowadza stawkę 24 proc. do 150 tys. zł i wyższy CIT dla dużych firm. Premier przypomina, że prezydent zawetował już 50 ustaw, a zmiany objęłyby ok. 3,5 mln podatników.",
-      "src": "https://www.polsatnews.pl/wiadomosc/2026-11-25/donald-tusk-zaapelowal-do-karola-nawrockiego-chodzi-o-zmiany-w-podatkach/",
-      "srcName": "Polsat News"
-    },
-    {
-      "date": "2026-11-26",
-      "type": "photo",
-      "id": "2026-11-26-wm-06",
-      "title": "Chicago, naprawa wagonów na torach Illinois Central",
-      "by": "Jack Delano, 1942",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/5/50/Frank_Williams,_working_on_the_car_repair_tracks_at_an_Illinois_Central_Railroad_yard.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Frank_Williams,_working_on_the_car_repair_tracks_at_an_Illinois_Central_Railroad_yard.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-26",
-      "type": "article",
-      "id": "2026-11-26-johnnie-shand-kydd-ramsholt",
-      "lang": "en",
-      "title": "Johnnie Shand Kydd trades the YBAs for Suffolk marshes",
-      "by": "Daisy Woodward",
-      "text": "The photographer best known for chronicling the Young British Artists has published Ramsholt, black-and-white landscapes of reedbeds and trees shot on a daily 50-minute walk with a Rolleiflex and a 5x4 camera. His accompanying text ties the village to his family history and to how easily such a landscape can vanish.",
-      "img": "https://images-prod.anothermag.com/1075/0-24-1075-716/azure/another-prod/480/0/480506.jpg",
-      "src": "https://www.anothermag.com/art-photography/17657/from-the-ybas-to-the-suffolk-marshes-johnnie-shand-kydd-new-perspective",
-      "srcName": "AnOther"
-    },
-    {
-      "date": "2026-11-26",
-      "type": "news",
-      "id": "2026-11-26-strefa-zakazu-lotow-wschod",
-      "lang": "pl",
-      "title": "MON chce strefy zakazu lotów przy wschodniej granicy",
-      "text": "Wiceminister Cezary Tomczyk zapowiada wąski pas zakazu lotów przy granicy, który ułatwi pilotom zestrzeliwanie obcych obiektów. Przepisy mają wejść w życie na przełomie grudnia i stycznia, po zeszłotygodniowym wlocie trzech rosyjskich obiektów.",
-      "src": "https://www.polsatnews.pl/wiadomosc/2026-11-25/tomczyk-mowil-o-strefie-zakazu-lotow-padla-data/",
-      "srcName": "Polsat News"
-    },
-    {
-      "date": "2026-11-26",
-      "type": "video",
-      "id": "2026-11-26-kendrick-lamar-humble",
-      "kind": "Teledysk · nagroda",
-      "title": "Kendrick Lamar – „HUMBLE.”",
-      "by": "reż. Dave Meyers i the little homies",
-      "text": "Klip, który zdobył nagrodę Grammy za najlepszy teledysk w 2018 roku (60. gala), pokonując m.in. Becka i JAY-Z. Seria precyzyjnie skomponowanych, surrealnych obrazów – od parafrazy Ostatniej Wieczerzy po płonące głowy – zamienia się w wizualny manifest.",
-      "embed": {
-        "p": "yt",
-        "id": "tvTRZJ-4EyI"
-      },
-      "img": "https://i.ytimg.com/vi/tvTRZJ-4EyI/hqdefault.jpg",
-      "src": "https://www.grammy.com/awards/categories/best-music-video/2018/",
-      "srcName": "GRAMMY.com"
-    },
-    {
-      "date": "2026-11-26",
-      "type": "photo",
-      "id": "2026-11-26-wm-07",
-      "title": "Nowy Jork, Mulberry Bend",
-      "by": "Jacob Riis, ok. 1888",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Mulberry_Bend-Jacob_Riis.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Mulberry_Bend-Jacob_Riis.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-26",
-      "type": "article",
-      "id": "2026-11-26-zvyagintsev-minotaur",
-      "lang": "en",
-      "title": "Zvyagintsev's Minotaur, a revenge thriller about the war",
-      "by": "Nick Chen",
-      "text": "Andrey Zvyagintsev's first film since leaving Russia, a Cannes Grand Prix winner loosely based on a Chabrol thriller, follows a businessman forced to pick which employees get sent to the front as his marriage collapses. The director rejects the propaganda label, though some Ukrainian critics object to what they see as a both-sides framing.",
-      "img": "https://images-prod.dazeddigital.com/1200/azure/dazed-prod/1450/9/1459748.jpg",
-      "src": "https://www.dazeddigital.com/film-tv/article/71381/1/andrey-zvyagintsev-minotaur-director-iris-lebedeva-film-interview",
-      "srcName": "Dazed"
-    },
-    {
-      "date": "2026-11-26",
-      "type": "photo",
-      "id": "2026-11-26-wm-08",
-      "title": "Alabama, wiejska szkoła",
-      "by": "Walker Evans, 1936",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/0/05/Alabama_schoolhouse_by_Walker_Evans.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Alabama_schoolhouse_by_Walker_Evans.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-26",
-      "type": "news",
-      "id": "2026-11-26-irak-sad-kurdystan-granice",
-      "lang": "pl",
-      "title": "Sąd w Iraku: Bagdad może przejąć granice i ropę Kurdystanu",
-      "text": "Federalny Sąd Najwyższy pozwolił rządowi wysłać wojsko na przejścia graniczne regionu kurdyjskiego i nadzorować pola naftowe. Władze Kurdystanu nazwały to zamachem na swoje konstytucyjne prawa.",
-      "src": "https://www.aljazeera.com/news/2026/11/25/iraqs-top-court-rules-government-can-take-over-kurdish-borders-oil-fields",
-      "srcName": "Al Jazeera"
-    },
-    {
-      "date": "2026-11-26",
-      "type": "photo",
-      "id": "2026-11-26-wm-09",
-      "title": "Paryż, plac przed Operą",
-      "by": "Charles Marville, 1878",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/1/12/Charles_Marville,_Place_de_l'Opéra,_1878.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Charles_Marville,_Place_de_l'Opéra,_1878.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-26",
-      "type": "news",
-      "id": "2026-11-26-kair-pozar-autostrada",
-      "lang": "pl",
-      "title": "Pożar na autostradzie w Kairze, co najmniej 30 zabitych",
-      "text": "Według egipskich mediów państwowych przewróciła się cysterna z paliwem, a ogień objął auta w dzielnicy Warrak. Minister zdrowia uprzedza, że bilans ofiar może jeszcze wzrosnąć.",
-      "src": "https://www.euronews.com/2026/11/25/at-least-30-killed-in-highway-fire-in-cairo-district",
-      "srcName": "Euronews"
-    },
-    {
-      "date": "2026-11-26",
-      "type": "photo",
-      "id": "2026-11-26-wm-10",
-      "title": "Nowy Jork, MacDougal Alley",
-      "by": "Berenice Abbott, 1936",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/5/5b/MacDougal_Alley,_between_West_8th_Street_and_Washington_Square_North,_Manhattan_(NYPL_b13668355-482859).jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:MacDougal_Alley,_between_West_8th_Street_and_Washington_Square_North,_Manhattan_(NYPL_b13668355-482859).jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-26",
-      "type": "video",
-      "id": "2026-11-26-stella-mccartney-wild-horses",
-      "kind": "Film modowy",
-      "title": "Stella McCartney – „Wild Horses” z Kylie Jenner",
-      "by": "reż. Gia Coppola",
-      "text": "Kylie Jenner brodzi w oceanie u boku wytresowanego konia w krótkim filmie promującym zimową kolekcję Stelli McCartney. Zdjęcia nakręciła Autumn Durald Arkapaw, a kampania ma zwracać uwagę na los dzikich koni w Ameryce.",
-      "embed": {
-        "p": "vimeo",
-        "id": "1238448330"
-      },
-      "dur": 77,
-      "img": "https://r.fashionunited.com/t7MszFEhRdZ6Ox1JOiBsqy0opiY0i_LBJXSEgOpjS_0/resize:fit:1200:630:0/gravity:ce/aHR0cHM6Ly9mYXNoaW9udW5pdGVkLmNvbS9pbWcvdXBsb2FkLzIwMjYvMTAvMjYvc21jMjYtd2kxNi1jYW1wYWlnbi0xNng5LTIxNWJqY2xiLTIwMjYtMTAtMjYuanBlZw.jpeg",
-      "src": "https://fashionunited.uk/news/fashion/stella-mccartney-casts-kylie-jenner-in-short-film-wild-horses/2026102691032",
-      "srcName": "FashionUnited"
-    },
-    {
-      "date": "2026-11-26",
-      "type": "article",
-      "id": "2026-11-26-ancient-tavern-baghdad",
-      "lang": "en",
-      "title": "A 3,800-year-old tavern near Baghdad?",
-      "by": "Jessica Esther Saraceni",
-      "text": "At Tell Muhammad on the Tigris, archaeologists found a room with a curved mudbrick counter, a basin possibly used for brewing, and a cuneiform tablet recording a witnessed loan of barley and beer. The team has also traced a stretch of the city's massive outer wall and reed-and-clay pipes that fed a cistern.",
-      "img": "https://archaeology.org/wp-content/uploads/2026/11/News-20261120-Iraq-Tell-Muhammad-Fortification.jpg",
-      "src": "https://archaeology.org/news/2026/11/20/possible-ancient-tavern-investigated-near-baghdad/",
-      "srcName": "Archaeology Magazine"
-    },
-    {
-      "date": "2026-11-26",
-      "type": "news",
-      "id": "2026-11-26-izrael-eisenkot-lieberman",
-      "lang": "pl",
-      "title": "Eisenkot ma pierwszego koalicjanta, Netanjahu wciąż premierem",
-      "text": "Partia Jaszar Gadiego Eisenkota podpisze umowę z ugrupowaniem Awigdora Liebermana, to pierwszy sojusz od październikowych wyborów. Eisenkot ma czas do 6 grudnia, by zbudować rząd, inaczej szansę dostanie Netanjahu.",
-      "src": "https://www.aljazeera.com/news/2026/11/25/israels-eisenkot-secures-first-coalition-partner-in-bid-to-form-government",
-      "srcName": "Al Jazeera"
-    },
-    {
-      "date": "2026-11-26",
-      "type": "photo",
-      "id": "2026-11-26-wm-11",
-      "title": "Paryż, dawna Szkoła Medyczna przy rue de la Bûcherie",
-      "by": "Eugène Atget, ok. 1900",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/4/49/Eugène_Atget,_Ancienne_école_de_Médecine_rue_de_la_Bûcherie_15_(03)_-_Gallica.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Eugène_Atget,_Ancienne_école_de_Médecine_rue_de_la_Bûcherie_15_(03)_-_Gallica.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-26",
-      "type": "article",
-      "id": "2026-11-26-nic-nie-widac-lublin",
-      "lang": "pl",
-      "title": "Niewidzialne choroby na wystawie w lubelskiej UTOPII",
-      "text": "Zbiorowa wystawa „Nic nie widać” w Centrum Kultury w Lublinie zajmuje się chorobami psychicznymi, psychosomatycznymi i cywilizacyjnymi, których nie widać, a które dotykają ludzi i całe społeczeństwo. Nowe media i malarstwo traktują chorobę zarówno dosłownie, jak i jako metaforę kryzysu współczesnych relacji.",
-      "img": "https://magazynszum.pl/wp-content/uploads/2026/11/nic-nie-widac-34-1440x960.jpg",
-      "src": "https://magazynszum.pl/nic-nie-widac-w-utopii-laboratorium-idei-i-form-w-centrum-kultury-w-lublinie/",
-      "srcName": "Magazyn SZUM"
-    },
-    {
-      "date": "2026-11-26",
-      "type": "photo",
-      "id": "2026-11-26-wm-12",
-      "title": "Chicago, warsztat lokomotyw Chicago and North Western",
-      "by": "Jack Delano, 1942",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Chicago_and_Northwestern_railroad_locomotive_shop_fsac.1a34676u.jpg/1280px-Chicago_and_Northwestern_railroad_locomotive_shop_fsac.1a34676u.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Chicago_and_Northwestern_railroad_locomotive_shop_fsac.1a34676u.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-26",
-      "type": "news",
-      "id": "2026-11-26-posel-krol-areszt",
-      "lang": "pl",
-      "title": "Poseł Wojciech Król zostaje w areszcie",
-      "text": "Sąd Okręgowy w Katowicach prawomocnie utrzymał areszt dla zawieszonego posła KO i szefa Rady Mediów Narodowych. Prokuratura Europejska zarzuca mu korupcję przy modernizacji torowisk w metropolii śląskiej.",
-      "src": "https://www.polsatnews.pl/wiadomosc/2026-11-25/posel-ko-wojciech-krol-w-areszcie-zapadla-nowa-decyzja-sadu/",
-      "srcName": "Polsat News"
-    },
-    {
-      "date": "2026-11-26",
-      "type": "news",
-      "id": "2026-11-26-oligarchowie-pozew-polska",
-      "lang": "pl",
-      "title": "Rosyjscy oligarchowie pozwali Polskę na ponad 460 mln zł",
-      "text": "Właściciele grupy Technonicol domagają się w moskiewskim sądzie odszkodowania za przejętą fabrykę wełny mineralnej w Wykrotach. Rozprawę odroczono do 15 kwietnia.",
-      "src": "https://www.polsatnews.pl/wiadomosc/2026-11-25/rosyjscy-oligarchowie-pozwali-polske-zadaja-prawie-pol-miliarda-zlotych/",
-      "srcName": "Polsat News"
-    },
-    {
-      "date": "2026-11-26",
-      "type": "article",
-      "id": "2026-11-26-silent-swiatlo-elblag",
-      "lang": "pl",
-      "title": "Malarstwo i poezja o świetle w elbląskiej Galerii EL",
-      "text": "Wystawa „SILENT ŚWIATŁO” zestawia obrazy Grażyny Smalej z tekstem poetki Małgorzaty Lebdy, traktując światło jako doświadczenie, a nie motyw. Autorki próbują uchwycić rzeczy ulotne, takie jak błysk, powidok czy tęcza.",
-      "img": "https://magazynszum.pl/wp-content/uploads/2026/11/silent-swiatlo-galeria-el-2-fot.-bartek-zalewski-1440x1080.jpg",
-      "src": "https://magazynszum.pl/silent-swiatlo-grazyny-smalej-i-malgorzaty-lebdy-w-centrum-sztuki-galeria-el-w-elblagu/",
       "srcName": "Magazyn SZUM"
     }
   ]
