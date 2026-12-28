@@ -1,6 +1,301 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "items": [
+    {
+      "id": "2026-12-28-miu-miu-nightwalk",
+      "date": "2026-12-28",
+      "type": "video",
+      "kind": "Film modowy",
+      "title": "Miu Miu Women's Tales #19 – „Nightwalk”",
+      "by": "reż. Małgorzata Szumowska (zdjęcia Michał Englert)",
+      "text": "Jedna noc w Warszawie: chłopak, od którego ojciec oczekuje bycia „prawdziwym mężczyzną”, i dziewczyna, która nie przypomina swojej matki, wymykają się z domów i po drodze zrzucają narzucone im ubrania. Film bez słów, z Raffey Cassidy, Filipem Rutkowskim i Mają Ostaszewską, Szumowska nakręciła dla cyklu Miu Miu Women's Tales.",
+      "embed": {
+        "p": "yt",
+        "id": "9-aNR_3ZbgI"
+      },
+      "dur": 540,
+      "img": "https://theimpression.com/wp-content/uploads/2020/02/Nightwalk-Miu-Miu-short-film-Pictures-the-impression-header-002-scaled.jpg",
+      "src": "https://theimpression.com/miu-miu-womens-tales-19-short-film/",
+      "srcName": "The Impression"
+    },
+    {
+      "id": "2026-12-28-serbia-saiczic",
+      "date": "2026-12-28",
+      "type": "news",
+      "lang": "pl",
+      "title": "Kandydat studentów wygrywa w Serbii",
+      "text": "Profesor chemii Radomir Saiczić z listy studenckiej zdobył prawie 83 proc. głosów w przedterminowych wyborach prezydenckich, wynika z danych komisji po przeliczeniu ponad połowy lokali. Frekwencja wyniosła ok. 30 proc., bo partia Aleksandara Vučicia zbojkotowała głosowanie.",
+      "src": "https://www.rmf24.pl/fakty/swiat/news-miazdzaca-przewaga-kandydata-studentow-oficjalne-wyniki-wybo,nIdn,1031884",
+      "srcName": "RMF24"
+    },
+    {
+      "date": "2026-12-28",
+      "type": "photo",
+      "id": "2026-12-28-wm-01",
+      "title": "Hongkong: ulica w dzielnicy chińskiej",
+      "by": "John Thomson, ok. 1868",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/e/e7/A_STREET_IN_HONG-KONG.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:A_STREET_IN_HONG-KONG.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "id": "2026-12-28-mucha-epopeja-slowianska",
+      "date": "2026-12-28",
+      "type": "article",
+      "lang": "en",
+      "title": "Epopeja słowiańska Muchy wreszcie dostanie dom",
+      "by": "Christian Thorsberg",
+      "text": "Mucha podarował Pradze 20 ogromnych płócien pod warunkiem, że miasto zbuduje dla nich osobne miejsce – przez prawie sto lat obrazy krążyły jednak między tymczasowymi salami, a sprawę blokowały odrzucone projekty i procesy z rodziną. Ugoda sądowa otwiera wreszcie drogę do rozbudowy Lapidarium na terenie Výstaviště.",
+      "img": "https://th-thumbnailer.cdn-si-edu.com/KzxKgsDdt_fkD3S22zvm6yusm6I=/fit-in/1600x0/filters:focal(1891x1333:1892x1334)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/c0/30/c030bcda-ccb9-4e7f-bb03-1f045b621edb/zavedeni_slovanske_liturgie_na_velke_morave.jpg",
+      "src": "https://www.smithsonianmag.com/smart-news/czech-painter-alphonse-mucha-slav-epic-shows-the-history-and-mythology-of-a-people-after-a-century-his-20-grand-canvases-are-finally-getting-a-permanent-home-in-prague-180990110/",
+      "srcName": "Smithsonian"
+    },
+    {
+      "id": "2026-12-28-baza-usa-spor",
+      "date": "2026-12-28",
+      "type": "news",
+      "lang": "pl",
+      "title": "Spór w rządzie o stałą bazę USA",
+      "text": "Według doniesień prasy szef MON i szef MSZ starli się na posiedzeniu rządu o koszty stałej amerykańskiej bazy w Polsce, a szef BBN zażądał ujawnienia zapisu rozmowy. Wicemarszałek Piotr Zgorzelski przyznał, że temat był omawiany, ale nazwał całą sprawę burzą w szklance wody.",
+      "src": "https://www.polsatnews.pl/wiadomosc/2026-12-27/spor-o-baze-usa-na-radzie-ministrow-zgorzelski-burza-w-szklance-wody/",
+      "srcName": "Polsat News"
+    },
+    {
+      "date": "2026-12-28",
+      "type": "photo",
+      "id": "2026-12-28-wm-02",
+      "title": "Chicago: wielkanocny poranek w South Side",
+      "by": "Russell Lee, 1941",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/a/ac/No_Known_Restrictions_Easter_morning_on_the_Southside_of_Chicago,_Illinois_by_Russell_Lee,_1941_(LOC)_(290626707).jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:No_Known_Restrictions_Easter_morning_on_the_Southside_of_Chicago,_Illinois_by_Russell_Lee,_1941_(LOC)_(290626707).jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "id": "2026-12-28-rhcp-cant-stop",
+      "date": "2026-12-28",
+      "type": "video",
+      "kind": "Teledysk · klasyka",
+      "title": "Red Hot Chili Peppers – „Can't Stop”",
+      "by": "reż. Mark Romanek",
+      "text": "Muzycy trzymają butelki z wodą w dziwnych pozach i balansują wiadrami na głowach – Romanek zamienił zespół w żywe „rzeźby jednominutowe” austriackiego artysty Erwina Wurma. Klip z 2003 roku to jeden z najbardziej rozpoznawalnych teledysków grupy i hołd dla sztuki konceptualnej.",
+      "embed": {
+        "p": "yt",
+        "id": "8DyziWtkfBw"
+      },
+      "img": "https://i.ytimg.com/vi/8DyziWtkfBw/hqdefault.jpg",
+      "src": "https://en.wikipedia.org/wiki/Can%27t_Stop_(Red_Hot_Chili_Peppers_song)",
+      "srcName": "Wikipedia"
+    },
+    {
+      "id": "2026-12-28-trump-ustawa-chipy",
+      "date": "2026-12-28",
+      "type": "news",
+      "lang": "pl",
+      "title": "Trump nie podpisze ustawy o eksporcie chipów",
+      "text": "Prezydent USA odmówił podpisania przyjętej niemal jednogłośnie ustawy ograniczającej Chinom dostęp do zaawansowanych chipów AI, twierdząc, że zaszkodzi relacjom z Pekinem. Nie zawetuje jej jednak, więc na początku stycznia wejdzie w życie automatycznie; Chiny zapowiadają odwet.",
+      "src": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china",
+      "srcName": "Al Jazeera"
+    },
+    {
+      "date": "2026-12-28",
+      "type": "photo",
+      "id": "2026-12-28-wm-03",
+      "title": "Santa Fe: cennik na stacji benzynowej",
+      "by": "Dorothea Lange, 1938",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/8/85/Dorothea_Lange,_Gas_station_price_analysis,_Santa_Fe,_New_Mexico,_1938.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Dorothea_Lange,_Gas_station_price_analysis,_Santa_Fe,_New_Mexico,_1938.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "id": "2026-12-28-swietlicki-etyka-pasikonika",
+      "date": "2026-12-28",
+      "type": "article",
+      "lang": "pl",
+      "title": "Świetlicki: nowe wiersze to przypisy do starych",
+      "by": "Jarosław Borowiec",
+      "text": "Marcin Świetlicki opowiada o poczuciu, że najważniejsze już powiedział, o trzymaniu się z dala od literackiego środowiska i o tym, jak jego wiersze żyją wyrwane z kontekstu. Wyjaśnia też, dlaczego wybór swoich wierszy ułożył chronologicznie.",
+      "src": "https://www.dwutygodnik.com/artykul/12847-etyka-pasikonika.html",
+      "srcName": "Dwutygodnik"
+    },
+    {
+      "id": "2026-12-28-sondaz-nawrocki-tusk",
+      "date": "2026-12-28",
+      "type": "news",
+      "lang": "pl",
+      "title": "Nawrocki oceniany lepiej niż Tusk",
+      "text": "W sondażu United Surveys dla WP 46 proc. badanych lepiej ocenia prezydenta Karola Nawrockiego, a 40 proc. premiera Donalda Tuska. Wśród niezdecydowanych i niegłosujących przewaga prezydenta jest jeszcze wyraźniejsza.",
+      "src": "https://wiadomosci.onet.pl/kraj/karol-nawrocki-czy-donald-tusk-polacy-wskazali-kogo-oceniaja-lepiej/c4j7xt9",
+      "srcName": "Onet"
+    },
+    {
+      "date": "2026-12-28",
+      "type": "photo",
+      "id": "2026-12-28-wm-04",
+      "title": "Belle Glade (Floryda): szyld piwa przy barze robotników sezonowych",
+      "by": "Marion Post Wolcott, 1941",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/3/33/%22ATLANTIC_ALE_and_BEER%22_%22Full_of_Good_Cheer%22_sign,_from-_African_American_migratory_workers_by_a_%27juke_joint%27._Belle_Glade,_Florida,_February_1941_(cropped).jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:%22ATLANTIC_ALE_and_BEER%22_%22Full_of_Good_Cheer%22_sign,_from-_African_American_migratory_workers_by_a_%27juke_joint%27._Belle_Glade,_Florida,_February_1941_(cropped).jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "id": "2026-12-28-beyonce-single-ladies",
+      "date": "2026-12-28",
+      "type": "video",
+      "kind": "Teledysk · nagroda",
+      "title": "Beyoncé – „Single Ladies (Put a Ring on It)”",
+      "by": "reż. Jake Nava",
+      "text": "Trzy tancerki, czarno-białe tło i choreografia z charakterystycznym ruchem dłoni, którą naśladował potem cały świat. Klip zdobył na MTV VMA 2009 statuetkę za Teledysk Roku, a także za choreografię i montaż.",
+      "embed": {
+        "p": "yt",
+        "id": "4m1EFMoRFvY"
+      },
+      "img": "https://i.ytimg.com/vi/4m1EFMoRFvY/hqdefault.jpg",
+      "src": "https://ir.viacom.com/news-releases/news-release-details/beyonce-green-day-lady-gaga-lead-way-three-moonmen-2009-video",
+      "srcName": "Viacom (MTV)"
+    },
+    {
+      "id": "2026-12-28-izrael-zamieszki-tel-awiw",
+      "date": "2026-12-28",
+      "type": "news",
+      "lang": "pl",
+      "title": "Zamieszki zwolenników Netanjahu w Tel Awiwie",
+      "text": "Tysiące przeciwników nowego rządu Gadiego Eisenkota starło się z policją, a ratownicy pomogli ponad 120 osobom, w tym kilkudziesięciu funkcjonariuszom. Zatrzymano ok. 100 osób, a autostrada Ajalon była zablokowana przez ponad siedem godzin.",
+      "src": "https://www.thenationalnews.com/news/mena/2026/12/27/31-police-injured-as-netanyahu-backed-protests-turn-violent-in-israel/",
+      "srcName": "The National"
+    },
+    {
+      "date": "2026-12-28",
+      "type": "photo",
+      "id": "2026-12-28-wm-05",
+      "title": "Gee's Bend (Alabama): potomkowie niewolników z plantacji Pettway",
+      "by": "Arthur Rothstein, 1937",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Descendants_of_former_slaves_of_the_Pettway_plantation.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Descendants_of_former_slaves_of_the_Pettway_plantation.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "id": "2026-12-28-zhongwen-hu-pejzaze",
+      "date": "2026-12-28",
+      "type": "article",
+      "lang": "en",
+      "title": "Medytacyjne ogrody Zhongwen Hu",
+      "by": "Kate Mothes",
+      "text": "Szanghajska malarka maluje akrylem trawniki, baseny i ogrody, w których ledwie widać drobne postacie. Inspiracją są dla niej medytacja w ruchu i taoizm, a obrazy mają być wspólną, cichą przestrzenią dla widza.",
+      "img": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/hu-9.jpg",
+      "src": "https://www.thisiscolossal.com/2026/12/zhongwen-hu-walking-meditation-taoist-landscape-paintings/",
+      "srcName": "Colossal"
+    },
+    {
+      "id": "2026-12-28-dron-gieran-kowal",
+      "date": "2026-12-28",
+      "type": "news",
+      "lang": "pl",
+      "title": "Dron spod Hrubieszowa to najpewniej Gierań",
+      "text": "Według wstępnych ustaleń prokuratury obiekt, który spadł w Miętkiem-Kolonii, był odrzutowym dronem z głowicą bojową. Paweł Kowal przekonywał w TVN24, że Polska wydaje na bezpieczeństwo czołowe w Europie kwoty, w tym ok. 100 mld zł na obronę cywilną.",
+      "src": "https://tvn24.pl/polska/sytuacja-na-wschodniej-granicy-pawel-kowal-o-przygotowaniu-polski-do-kryzysu-st9407234",
+      "srcName": "TVN24"
+    },
+    {
+      "date": "2026-12-28",
+      "type": "photo",
+      "id": "2026-12-28-wm-06",
+      "title": "Pekin: główna ulica dzielnicy chińskiej",
+      "by": "John Thomson, ok. 1871",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/3/35/VIEW_OF_THE_CENTRAL_STREET_IN_THE_CHINESE_QUARTER_OF_PEKING.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:VIEW_OF_THE_CENTRAL_STREET_IN_THE_CHINESE_QUARTER_OF_PEKING.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "id": "2026-12-28-hyperallergic-rok-w-liczbach",
+      "date": "2026-12-28",
+      "type": "article",
+      "lang": "en",
+      "title": "Świat sztuki 2026 w liczbach",
+      "text": "Hyperallergic podsumowuje rok kilkunastoma liczbami – od proporcji prac Lee Krasner i Jacksona Pollocka na wystawie w Met po 111 artystów, którzy wycofali się z nagród Biennale w Wenecji. To złośliwy, ale treściwy przegląd najgłośniejszych spraw sezonu.",
+      "img": "https://storage.ghost.io/c/51/f8/51f871d8-b6be-4a73-b958-0ca4fff0110a/content/images/size/w1200/2026/12/number-lede.jpg",
+      "src": "https://hyperallergic.com/the-art-world-in-numbers-in-2026-we-counted/",
+      "srcName": "Hyperallergic"
+    },
+    {
+      "id": "2026-12-28-che-million-dollar-mansion",
+      "date": "2026-12-28",
+      "type": "video",
+      "kind": "Teledysk",
+      "title": "Che – „MILLION DOLLAR MANSION”",
+      "by": "reż. Poppygavin i Wopstarr (Black Orchid Creative Posse)",
+      "text": "Nowy klip rapera Che ukazał się w tygodniu świątecznym, tuż przed końcem roku. Wyreżyserował go duet Poppygavin i Wopstarr z kolektywu Black Orchid Creative Posse.",
+      "embed": {
+        "p": "yt",
+        "id": "9zBtKbbUeuU"
+      },
+      "img": "https://i.ytimg.com/vi/9zBtKbbUeuU/hqdefault.jpg",
+      "src": "https://neonmusic.co.uk/new-music-videos-27-december-2026",
+      "srcName": "Neon Music"
+    },
+    {
+      "id": "2026-12-28-noreaster-usa",
+      "date": "2026-12-28",
+      "type": "news",
+      "lang": "pl",
+      "title": "Bombowy cyklon nad wschodnim wybrzeżem USA",
+      "text": "Ponad 60 milionów Amerykanów od Waszyngtonu po Boston jest zagrożonych ulewami, powodziami, silnym wiatrem i śniegiem, bo nadciągający nor'easter może gwałtownie się pogłębić. Ostrzeżenia przed powodzią obowiązują do wtorku.",
+      "src": "https://www.foxweather.com/weather-news/super-el-nino-noreaster-rain-snow-bomb-cyclone-2026",
+      "srcName": "Fox Weather"
+    },
+    {
+      "date": "2026-12-28",
+      "type": "photo",
+      "id": "2026-12-28-wm-07",
+      "title": "Hrabstwo McIntosh (Oklahoma): pary na potańcówce",
+      "by": "Russell Lee, 1939–40",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Couples_at_square_dance._McIntosh_County,_Oklahoma,_1939_or_1940.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Couples_at_square_dance._McIntosh_County,_Oklahoma,_1939_or_1940.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "id": "2026-12-28-sykstyna-biale-plamy",
+      "date": "2026-12-28",
+      "type": "article",
+      "lang": "en",
+      "title": "Białe plamy na freskach Kaplicy Sykstyńskiej",
+      "by": "Sarah Kuta",
+      "text": "Kilka miesięcy po oczyszczeniu „Sądu Ostatecznego” przewodnik zauważył białe naloty na XV-wiecznych freskach z przeciwległej ściany. Konserwatorzy wciąż ustalają, czym są i czy przyczynia się do nich klimatyzacja kaplicy.",
+      "img": "https://th-thumbnailer.cdn-si-edu.com/MG0Ggt_t4jdg57pnZ8ec8gsZqng=/fit-in/1600x0/filters:focal(512x346:513x347)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/bd/00/bd004f36-54c1-4acc-ab36-649931c2f188/gettyimages-2263454624.jpg",
+      "src": "https://www.smithsonianmag.com/smart-news/a-tour-guide-spotted-patches-of-white-grime-spreading-on-the-frescoes-of-the-sistine-chapel-months-after-michelangleo-last-judgment-was-cleansed-180990108/",
+      "srcName": "Smithsonian"
+    },
+    {
+      "id": "2026-12-28-huti-dzudda",
+      "date": "2026-12-28",
+      "type": "news",
+      "lang": "pl",
+      "title": "Huti zaatakowali stację energetyczną w Dżuddzie",
+      "text": "Jemeńscy rebelianci przyznali się do ataku na stację przesyłową energii w saudyjskiej Dżuddzie. Koalicja pod wodzą Arabii Saudyjskiej potwierdziła, że celem był transformator.",
+      "src": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-27-2026",
+      "srcName": "Khaleej Times"
+    },
+    {
+      "date": "2026-12-28",
+      "type": "photo",
+      "id": "2026-12-28-wm-08",
+      "title": "Edison (Kalifornia): młoda matka-migrantka z Teksasu",
+      "by": "Dorothea Lange, 1940",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/9/96/Dorothea_Lange,_Young_Migratory_Mother,_originally_from_Texas,_Edison,_California,_1940.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Dorothea_Lange,_Young_Migratory_Mother,_originally_from_Texas,_Edison,_California,_1940.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "id": "2026-12-28-dezeen-hotele-2026",
+      "date": "2026-12-28",
+      "type": "article",
+      "lang": "en",
+      "title": "Najlepsze hotele 2026 roku",
+      "by": "Cajsa Carlson",
+      "text": "Cztery z dziesięciu najpopularniejszych hoteli roku według Dezeen powstały w Japonii, w tym wille z ubijanej ziemi na odległej wyspie i ośrodek Shigeru Bana. Na liście jest też grecki resort z siedmioma apartamentami wykutymi w klifie.",
+      "img": "https://static-2026.dezeen.com/uploads/2026/04/not-a-hotel-setouchi-big-architecture-hotels-villas-japan-rammed-earth_dezeen_2364_sq2.jpg",
+      "src": "https://www.dezeen.com/2026/12/26/best-hotels-2026-review/",
+      "srcName": "Dezeen"
+    },
     {
       "id": "2026-12-27-gucci-and-we-shall-dance-again",
       "date": "2026-12-27",
@@ -10654,367 +10949,6 @@
       "text": "Niezidentyfikowany dron na krótko wleciał w nocy w przestrzeń powietrzną Łotwy przy granicy z Rosją, w regionie Ludza ogłoszono alarm. Łotewska armia ostrzega, że podobne incydenty mogą się powtarzać.",
       "src": "https://tvn24.pl/swiat/dron-w-przestrzeni-powietrznej-lotwy-poderwane-mysliwce-nato-st9360134",
       "srcName": "TVN24"
-    },
-    {
-      "date": "2026-11-27",
-      "type": "video",
-      "id": "2026-11-27-skepta-secrets-of-patriarchy",
-      "kind": "Teledysk",
-      "title": "Skepta – „Secrets Of Patriarchy”",
-      "by": "reż. Alex Acy (Object & Animal)",
-      "text": "Skepta, skupiony i nieporuszony, przemierza ponure, chaotyczne miasto, załatwiając codzienne sprawy – powtarzane ujęcia, ostry montaż i nagłe zwroty oddają presję, jaką niesie jego pozycja. Kanadyjski reżyser Alex Acy, świeżo nagrodzony jako debiutant na UKMVA, robi z rutyny trzymający w napięciu thriller.",
-      "embed": {
-        "p": "yt",
-        "id": "RhSuan_P6z4"
-      },
-      "img": "https://admin.promonews.tv/sites/default/files/styles/bmvd_list/public/Skepta%20%27Secrets%20Of%20Patriarchy%27%20by%20Alex%20Acy.png?itok=kfZbvlG6",
-      "src": "https://www.promonews.tv/videos/2026/11/26/skepta-secrets-patriarchy-alex-acy/97090",
-      "srcName": "Promonews"
-    },
-    {
-      "date": "2026-11-27",
-      "type": "news",
-      "id": "2026-11-27-swieczkowski-zawieszony",
-      "lang": "pl",
-      "title": "Bogdan Święczkowski odsunięty od orzekania na rok",
-      "text": "Sąd dyscyplinarny Trybunału Konstytucyjnego zdecydował o 12-miesięcznej przerwie w czynnościach służbowych prezesa TK Bogdana Święczkowskiego. To pokłosie zarządzenia sędzi Anny Korwin-Piotrowskiej, która od końca października kieruje pracami Trybunału.",
-      "src": "https://tvn24.pl/polska/sad-dyscyplinarny-zdecydowal-w-sprawie-bogdana-swieczkowskiego-st9359469",
-      "srcName": "TVN24"
-    },
-    {
-      "date": "2026-11-27",
-      "type": "photo",
-      "id": "2026-11-27-wm-01",
-      "title": "Berlin, pomnik cesarza i Zamek Miejski",
-      "by": "Heinrich Zille, ok. 1900",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/8/82/Heinrich_Zille,_Nationaldenkmal_und_Stadtschloß,_um_1900.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Heinrich_Zille,_Nationaldenkmal_und_Stadtschloß,_um_1900.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-27",
-      "type": "article",
-      "id": "2026-11-27-mental-illness-culture",
-      "lang": "en",
-      "title": "Does mental illness look the same in every culture?",
-      "by": "Alexander Pereira",
-      "text": "Starting from the 1994 death of a Hong Kong schoolgirl that suddenly made anorexia visible in the region, a Stanford philosopher asks whether psychiatric disorders are universal or shaped by local ideas. He argues that culture does not just colour how distress is expressed but can causally create and reshape illnesses.",
-      "img": "https://images.aeonmedia.co/images/52cd7554-7970-47c1-b2e1-b1f2609d4c56/essay-2011-04-26t120000z_177609120_gm1e74q1iax01_rtrmadp_3_china.jpg?width=1200&quality=75&format=jpeg",
-      "src": "https://aeon.co/essays/are-mental-illnesses-universal-or-are-they-culturally-specific",
-      "srcName": "Aeon"
-    },
-    {
-      "date": "2026-11-27",
-      "type": "photo",
-      "id": "2026-11-27-wm-02",
-      "title": "Londyn, uliczny sprzedawca kart",
-      "by": "John Thomson, 1877",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/e/ed/%22Tickets%22_the_Card-Dealer_(6056577306).jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:%22Tickets%22_the_Card-Dealer_(6056577306).jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-27",
-      "type": "news",
-      "id": "2026-11-27-tk-finansowanie-bgk",
-      "lang": "pl",
-      "title": "Rząd przenosi finansowanie Trybunału do BGK",
-      "text": "Po tym, jak NBP wstrzymał realizację płatności z kont TK, pieniądze dla Trybunału mają płynąć przez pomocniczy rachunek w Banku Gospodarstwa Krajowego. Minister finansów Andrzej Domański zapewnia, że Trybunał będzie mógł działać.",
-      "src": "https://www.rmf24.pl/fakty/polska/news-premier-tusk-zdecydowal-trybunal-konstytucyjny-z-nowym-zrodl,nIdn,1027777",
-      "srcName": "RMF24"
-    },
-    {
-      "date": "2026-11-27",
-      "type": "photo",
-      "id": "2026-11-27-wm-03",
-      "title": "Londyn, życie ulicy",
-      "by": "John Thomson, 1877",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/3/3f/From_'Street_Life_in_London',_1877,_by_John_Thomson_and_Adolphe_Smith._(6257456398).jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:From_'Street_Life_in_London',_1877,_by_John_Thomson_and_Adolphe_Smith._(6257456398).jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-27",
-      "type": "news",
-      "id": "2026-11-27-mon-palantir-umowa",
-      "lang": "pl",
-      "title": "MON ma dziś podpisać umowę z Palantirem na system dowodzenia z AI",
-      "text": "Resort obrony zapowiedział na piątek zawarcie kontraktu na Maven Smart System, który w polskiej armii ma działać pod nazwą Saturn i łączyć dane z dronów, satelitów i radarów we wspólny obraz pola walki. Aktywiści i część polityków domagali się wcześniej audytu i debaty w parlamencie.",
-      "src": "https://radar.rp.pl/wojsko-polskie/art45548401-mon-podpisze-umowe-z-palantir-technologies-jest-data",
-      "srcName": "Rzeczpospolita"
-    },
-    {
-      "date": "2026-11-27",
-      "type": "video",
-      "id": "2026-11-27-kenzo-here-now-gregg-araki",
-      "kind": "Film modowy",
-      "title": "KENZO – „Here Now”",
-      "by": "reż. Gregg Araki (Barnstormer)",
-      "text": "Na kolekcję jesień-zima 2015 Humberto Leon i Carol Lim poprosili Gregga Arakiego o coś w rodzaju dopisanego po 20 latach rozdziału jego „Teenage Apocalypse Trilogy”. Wyszedł neonowy, pulpowy kalifornijski sen o zbuntowanej młodzieży z Avanem Jogią i Jacobem Artistem – kultowe kino queer w modowym przebraniu.",
-      "embed": {
-        "p": "vimeo",
-        "id": "132682691"
-      },
-      "dur": 369,
-      "img": "https://www.interviewmagazine.com/wp-content/uploads/2015/07/img-kenzo-x-gregg-araki_182451751739.jpg",
-      "src": "https://www.interviewmagazine.com/fashion/kenzo-x-gregg-araki-fw-2015",
-      "srcName": "Interview Magazine"
-    },
-    {
-      "date": "2026-11-27",
-      "type": "news",
-      "id": "2026-11-27-cba-enea-totalizator-pkw",
-      "lang": "pl",
-      "title": "CBA przeszukało Eneę, Totalizator Sportowy i PKW",
-      "text": "Śledztwo dotyczy płatnej protekcji i powoływania się na wpływy w instytucjach państwowych, m.in. przy przyspieszaniu decyzji spółek Skarbu Państwa. Zarzuty usłyszało dotąd 11 osób, a prokuratura zażądała od PKW danych o wpłatach na kampanię z lat 2015-2023.",
-      "src": "https://tvn24.pl/biznes/z-kraju/cba-przeszukalo-siedziby-enei-totalizatora-sportowego-i-pkw-st9357564",
-      "srcName": "TVN24"
-    },
-    {
-      "date": "2026-11-27",
-      "type": "photo",
-      "id": "2026-11-27-wm-04",
-      "title": "Wenecja, kanał",
-      "by": "Alfred Stieglitz, 1894",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Stieglitz-Venetian_Canal.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Stieglitz-Venetian_Canal.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-27",
-      "type": "article",
-      "id": "2026-11-27-nan-goldin-hayward",
-      "lang": "en",
-      "title": "Nan Goldin's raw worlds at the Hayward Gallery",
-      "by": "Zak Freeman",
-      "text": "A review of Goldin's London show, which runs from her era-defining photographs of New York's countercultural fringe to her slideshow about opioid addiction. It frames her as both a successor to Eggleston and an activist whose PAIN campaign now rivals her art in fame.",
-      "img": "https://images-prod.anothermag.com/566/0-349-566-377/azure/another-prod/480/0/480483.jpg",
-      "src": "https://www.anothermag.com/art-photography/17653/nan-goldin-you-never-did-anything-wrong-review-exhibition-hayward-gallery",
-      "srcName": "AnOther"
-    },
-    {
-      "date": "2026-11-27",
-      "type": "photo",
-      "id": "2026-11-27-wm-05",
-      "title": "Blythe, uchodźcy z Oklahomy przy drodze",
-      "by": "Dorothea Lange, 1936",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/8/80/Dorothea_Lange,_Drought_refugees_from_Oklahoma_camping_by_the_roadside,_Blythe,_California,_1936.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Dorothea_Lange,_Drought_refugees_from_Oklahoma_camping_by_the_roadside,_Blythe,_California,_1936.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-27",
-      "type": "news",
-      "id": "2026-11-27-islandia-katastrofa-statku-polak",
-      "lang": "pl",
-      "title": "Zatonął kuter u wybrzeży Islandii, zginął Polak",
-      "text": "Islandzki statek rybacki poszedł na dno około 100 km od wschodniego wybrzeża wyspy, a trzy z 17 osób na pokładzie nie przeżyły. MSZ potwierdziło, że wśród ofiar jest obywatel Polski, a drugi Polak z załogi jest bezpieczny.",
-      "src": "https://www.polsatnews.pl/wiadomosc/2026-11-26/katastrofa-statku-u-wybrzezy-islandii-zginal-polak-drugi-jest-ranny/",
-      "srcName": "Polsat News"
-    },
-    {
-      "date": "2026-11-27",
-      "type": "photo",
-      "id": "2026-11-27-wm-06",
-      "title": "Oakland, sklep z napisem „I am an American”",
-      "by": "Dorothea Lange, 1942",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/8/83/JapaneseAmericanGrocer1942.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:JapaneseAmericanGrocer1942.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-27",
-      "type": "news",
-      "id": "2026-11-27-trump-putin-agresja-europa",
-      "lang": "pl",
-      "title": "Trump: prosiłem Putina o koniec agresji wobec Europy",
-      "text": "Prezydent USA napisał, że podczas rozmów w Chinach wezwał Putina do wycofania się z wszelkich militarnych działań wobec Europy i że wierzy w realną szansę na porozumienie Rosji z Ukrainą. O rozmowach poinformował też sekretarza generalnego NATO Marka Ruttego podczas spotkania w Mar-a-Lago.",
-      "src": "https://tvn24.pl/swiat/donald-trump-zaapelowal-do-wladimira-putina-o-zaprzestanie-agresji-w-europie-st9359509",
-      "srcName": "TVN24"
-    },
-    {
-      "date": "2026-11-27",
-      "type": "video",
-      "id": "2026-11-27-radiohead-karma-police",
-      "kind": "Teledysk · klasyka",
-      "title": "Radiohead – „Karma Police”",
-      "by": "reż. Jonathan Glazer",
-      "text": "Kamera z tylnego siedzenia samochodu, w którym siedzi Thom Yorke, nocą ściga uciekającego przez pustkowie mężczyznę – aż role nagle się odwracają. Glazer chciał opowieści, którą da się zamknąć w jednym zdaniu, i stworzył jeden z najbardziej hipnotycznych klipów lat 90.",
-      "embed": {
-        "p": "yt",
-        "id": "1uYWYWPc9HU"
-      },
-      "dur": 264,
-      "img": "https://i.ytimg.com/vi/1uYWYWPc9HU/hqdefault.jpg",
-      "src": "https://en.wikipedia.org/wiki/Karma_Police",
-      "srcName": "Wikipedia"
-    },
-    {
-      "date": "2026-11-27",
-      "type": "news",
-      "id": "2026-11-27-zelenski-ostrzega-atak-energetyka",
-      "lang": "pl",
-      "title": "Zełenski ostrzega przed kolejnym zmasowanym atakiem Rosji",
-      "text": "Według ukraińskiego wywiadu Moskwa kończy przygotowania do dużego uderzenia w energetykę i infrastrukturę krytyczną, a po nocnych atakach ekipy przywracały prąd w sześciu obwodach. Kijów naciska na partnerów w sprawie dostaw rakiet do Patriotów, sam zaś uderzył m.in. w rosyjskie lotnisko wojskowe.",
-      "src": "https://www.pbs.org/newshour/world/zelenskyy-warns-of-imminent-major-russian-attack-on-ukraines-power-grid",
-      "srcName": "AP / PBS NewsHour"
-    },
-    {
-      "date": "2026-11-27",
-      "type": "photo",
-      "id": "2026-11-27-wm-07",
-      "title": "Waszyngton, witryna lombardu",
-      "by": "Esther Bubley, 1943",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Washington,_D.C._A_pawnshop_window_8d41637v.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Washington,_D.C._A_pawnshop_window_8d41637v.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-27",
-      "type": "article",
-      "id": "2026-11-27-yilki-horses-anatolia",
-      "lang": "en",
-      "title": "Photographing the semi-wild Yilki horses of Anatolia",
-      "by": "Kate Mothes",
-      "text": "British-Turkish photographer Nur Tucker follows the herds of horses that were set loose once tractors and trucks made them redundant, and the people who still drive them across rugged terrain. Her new book with Hemeria treats the animals as living heritage caught between freedom and loss.",
-      "img": "https://www.thisiscolossal.com/wp-content/uploads/2026/11/yilki-4.jpeg",
-      "src": "https://www.thisiscolossal.com/2026/11/the-untold-story-of-the-yilki-horse-nur-tucker-book/",
-      "srcName": "Colossal"
-    },
-    {
-      "date": "2026-11-27",
-      "type": "photo",
-      "id": "2026-11-27-wm-08",
-      "title": "Waszyngton, marynarz fotografuje dziewczynę przed Kapitolem",
-      "by": "Esther Bubley, 1943",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/8/84/Sailor_taking_a_picture_of_his_girlfriend_8d26783v.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Sailor_taking_a_picture_of_his_girlfriend_8d26783v.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-27",
-      "type": "news",
-      "id": "2026-11-27-iran-kuwejt-wlosi",
-      "lang": "pl",
-      "title": "Irańskie drony nad Kuwejtem, zginęło dwóch Włochów",
-      "text": "Odłamki zestrzelonych dronów śmiertelnie raniły dwóch Włochów pracujących dla Rheinmetallu przy systemach obrony powietrznej Kuwejtu. Kuwejckie wojsko nazwało atak irańską agresją, a premier Meloni złożyła kondolencje rodzinom ofiar.",
-      "src": "https://www.polsatnews.pl/wiadomosc/2026-11-26/iran-zaatakowal-w-kuwejcie-nie-zyje-dwoch-wlochow/",
-      "srcName": "Polsat News"
-    },
-    {
-      "date": "2026-11-27",
-      "type": "photo",
-      "id": "2026-11-27-wm-09",
-      "title": "Chiny, maszerujący żołnierze",
-      "by": "Arthur Rothstein, 1946",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/4/40/Arthur_Rothstein_-_marching_Chinese_troops_ppmsca.07799.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Arthur_Rothstein_-_marching_Chinese_troops_ppmsca.07799.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-27",
-      "type": "news",
-      "id": "2026-11-27-usa-sad-obywatelstwo-urodzenie",
-      "lang": "pl",
-      "title": "Sąd w USA blokuje nowe ograniczenia obywatelstwa z urodzenia",
-      "text": "Sędzia federalny Christopher Cooper uznał, że prezydent nie może tworzyć nowych wyjątków od konstytucyjnej zasady obywatelstwa dla dzieci urodzonych w USA. Rozporządzenia Trumpa z sierpnia celowały m.in. w tzw. turystykę porodową, a Biały Dom zapowiada sprzeciw wobec wyroku.",
-      "src": "https://www.aljazeera.com/news/2026/11/26/judge-strikes-down-trumps-latest-restrictions-on-us-birthright-citizenship",
-      "srcName": "Al Jazeera"
-    },
-    {
-      "date": "2026-11-27",
-      "type": "video",
-      "id": "2026-11-27-johnny-cash-hurt",
-      "kind": "Teledysk · nagroda",
-      "title": "Johnny Cash – „Hurt”",
-      "by": "reż. Mark Romanek",
-      "text": "Nagroda Grammy 2004 za najlepszy krótki teledysk (Best Short Form Music Video) oraz statuetka MTV VMA 2003 za zdjęcia przy sześciu nominacjach. Romanek zestawia schorowanego Casha w zamkniętym muzeum jego imienia z archiwalnymi kadrami z młodości – to poruszające pożegnanie nagrane na kilka miesięcy przed śmiercią artysty.",
-      "embed": {
-        "p": "yt",
-        "id": "8AHCfZTRGiI"
-      },
-      "dur": 228,
-      "img": "https://i.ytimg.com/vi/8AHCfZTRGiI/hqdefault.jpg",
-      "src": "https://www.grammy.com/awards/categories/best-music-video/2004/",
-      "srcName": "Grammy.com / Wikipedia"
-    },
-    {
-      "date": "2026-11-27",
-      "type": "news",
-      "id": "2026-11-27-egipt-pozar-cysterny",
-      "lang": "pl",
-      "title": "Pożar cysterny w Kairze: 31 ofiar śmiertelnych",
-      "text": "Na obwodnicy Kairu w Gizie przewróciła się cysterna z paliwem, a ogień strawił 27 pojazdów w godzinach szczytu. Prokuratura zatrzymała 21-letniego kierowcę, który miał w nią uderzyć, a opozycja domaga się rozliczenia odpowiedzialnych.",
-      "src": "https://www.aljazeera.com/news/2026/11/26/egypt-detains-driver-over-cairo-fuel-tanker-fire-that-killed-31",
-      "srcName": "Al Jazeera"
-    },
-    {
-      "date": "2026-11-27",
-      "type": "photo",
-      "id": "2026-11-27-wm-10",
-      "title": "Chiny, matka z dziećmi",
-      "by": "Arthur Rothstein, 1946",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/2/24/Arthur_Rothstein_-_Chinese_mother_with_children_ppmsca.07798.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Arthur_Rothstein_-_Chinese_mother_with_children_ppmsca.07798.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-27",
-      "type": "article",
-      "id": "2026-11-27-kanal-museum-brussels",
-      "lang": "en",
-      "title": "Brussels' old Citroën garage reopens as the Kanal museum",
-      "by": "Amy Peacock",
-      "text": "A 1930s industrial car garage has become a 40,000-square-metre museum of modern art and architecture, programmed together with the Centre Pompidou. The Atelier Kanal consortium of EM2N, NoAarchitecten and Sergison Bates restored the building and slotted three new volumes inside it.",
-      "img": "https://static-2026.dezeen.com/uploads/2026/11/kanal-museum-brussels-renovation-atelier-kanal-sq2_dezeen_2364_col_0.jpg",
-      "src": "https://www.dezeen.com/2026/11/26/kanal-museum-brussels-renovation-atelier-kanal/",
-      "srcName": "Dezeen"
-    },
-    {
-      "date": "2026-11-27",
-      "type": "photo",
-      "id": "2026-11-27-wm-11",
-      "title": "Waszyngton, szkolna klasa z wiatraczkami",
-      "by": "Frances Benjamin Johnston, 1899",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Children_in_a_classroom_blowing_pinwheels_in_a_Washington,_D.C.,_grade_school_LCCN2001703714.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Children_in_a_classroom_blowing_pinwheels_in_a_Washington,_D.C.,_grade_school_LCCN2001703714.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-27",
-      "type": "article",
-      "id": "2026-11-27-swanson-tv-dinner",
-      "lang": "en",
-      "title": "How leftover Thanksgiving turkey gave birth to the TV dinner",
-      "by": "Colin Marshall",
-      "text": "In 1953 Swanson found itself with some 260 tons of unsold frozen turkey, and a salesman inspired by airline meal trays proposed packing it into ready-to-heat trays. The idea rode the explosive spread of television sets in American homes, selling ten million units the following year.",
-      "img": "https://cdn8.openculture.com/2026/11/25223251/Swanson_Turkey_Dinner_Horizontal-1024x576.png",
-      "src": "https://www.openculture.com/2026/11/how-a-thanksgiving-crisis-inspired-the-invention-of-swansons-tv-dinner-1953.html",
-      "srcName": "Open Culture"
-    },
-    {
-      "date": "2026-11-27",
-      "type": "article",
-      "id": "2026-11-27-philadelphia-ballroom-kareem-bah",
-      "lang": "en",
-      "title": "Inside Philadelphia's kiki ballroom scene",
-      "by": "Laura Pitcher",
-      "text": "Launching Dazed's State of Youth series, 22-year-old Philadelphia photographer Kareem Bah documents a Halloween kiki ball in his hometown. Bah learned ballroom by studying old tapes online and now sees his own camera as a way to keep that archive going.",
-      "img": "https://images-prod.dazeddigital.com/1200/123-41-2877-1918/azure/dazed-prod/1460/0/1460284.jpg",
-      "src": "https://www.dazeddigital.com/art-photography/article/71420/1/these-photos-capture-the-raw-energy-of-philadelphia-s-ballroom-scene",
-      "srcName": "Dazed"
-    },
-    {
-      "date": "2026-11-27",
-      "type": "article",
-      "id": "2026-11-27-elzbieta-cieslar-wspomnienie",
-      "lang": "pl",
-      "title": "Wspomnienie o Elżbiecie Cieślar, współtwórczyni Galerii Repassage",
-      "by": "Maryla Sitkowska",
-      "text": "Zmarła w wieku 92 lat rzeźbiarka, projektantka i aktywistka, która razem z mężem Emilem tworzyła duet artystyczny i w latach 1973–1978 prowadziła warszawską galerię Repassage. Tekst przypomina jej drogę od uczennicy Jarnuszkiewicza i Hansena do jednej z kluczowych postaci polskiej neoawangardy lat 70.",
-      "img": "https://magazynszum.pl/wp-content/uploads/2026/11/1.-1977-05-09-el-cieslar-na-wyst-stembery-fot-j-malicki-dia-001-1440x960.jpg",
-      "src": "https://magazynszum.pl/bisia-elzbieta-cieslar-1934-2026/",
-      "srcName": "Magazyn SZUM"
     }
   ]
 }
