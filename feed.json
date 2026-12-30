@@ -1,6 +1,356 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-30",
   "items": [
+    {
+      "id": "2026-12-30-prada-simple-stories",
+      "date": "2026-12-30",
+      "type": "video",
+      "kind": "Film modowy",
+      "title": "Prada – „Simple Stories” (kampania jesień-zima 2026)",
+      "by": "reż. Barry Jenkins (zdjęcia James Laxton)",
+      "text": "Czworo samotnych lokatorów – Hunter Schafer, Kelvin Harrison Jr., Troye Sivan i Chen Haoyu – dzieli jeden surowy dom, ale nigdy się nie spotyka. Autor „Moonlight” debiutuje w modzie krótkim, wyciszonym filmem do kolekcji Miucci Prady i Rafa Simonsa.",
+      "embed": {
+        "p": "yt",
+        "id": "V4B4YTvC6tg"
+      },
+      "dur": 60,
+      "img": "https://theimpression.com/wp-content/uploads/2026/07/prada-fall-2026-ad-campaign-the-impression-002.jpg",
+      "src": "https://theimpression.com/prada-fall-2026-ad-campaign-review/",
+      "srcName": "The Impression"
+    },
+    {
+      "date": "2026-12-30",
+      "type": "news",
+      "id": "2026-12-30-kuba-zrywa-stosunki-z-usa",
+      "lang": "pl",
+      "title": "Kuba zrywa stosunki z USA po nalocie",
+      "text": "Po poniedziałkowym ataku amerykańskich F-35 na stocznię marynarki wojennej w Hawanie kubański rząd ogłosił zerwanie stosunków dyplomatycznych z Waszyngtonem. Trump mówi o zniszczeniu kubańskich dronów i rakiet, Hawana zaprzecza, by miała taki program.",
+      "src": "https://www.polsatnews.pl/wiadomosc/2026-12-28/kuba-zrywa-stosunki-dyplomatyczne-z-usa/",
+      "srcName": "Polsat News"
+    },
+    {
+      "date": "2026-12-30",
+      "type": "photo",
+      "id": "2026-12-30-wm-01",
+      "title": "„Poranek” – piktorialistyczne studium światła",
+      "by": "Clarence H. White, ok. 1905",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Clarence_H._White,_Morning,_c.1905,_NGA_150208.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Clarence_H._White,_Morning,_c.1905,_NGA_150208.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "date": "2026-12-30",
+      "type": "article",
+      "id": "2026-12-30-disneyland-w-rok",
+      "lang": "pl",
+      "title": "Disneyland zbudowany w rok",
+      "text": "Colin Marshall opowiada, jak w zaledwie rok od 1954 roku powstał park, który ukształtował amerykańską wyobraźnię, korzystając z archiwalnych zdjęć zebranych w dokumencie Leslie Iwerks. Main Street miała być wspomnieniem miasteczka z dzieciństwa Disneya.",
+      "src": "https://www.openculture.com/2026/12/disneyland-was-built-in-just-one-year-original-footage-takes-you-from-start-to-finish.html",
+      "srcName": "Open Culture",
+      "img": "https://cdn8.openculture.com/2026/12/27222831/disneyhandcrafted-1024x576.jpg"
+    },
+    {
+      "date": "2026-12-30",
+      "type": "news",
+      "id": "2026-12-30-wymiana-1400-jencow",
+      "lang": "pl",
+      "title": "Największa wymiana jeńców i noworoczny rozejm",
+      "text": "Rosja i Ukraina wymienią 30 i 31 grudnia na Białorusi po 700 jeńców – wynegocjowano to z amerykańskim zespołem w Abu Zabi. Trump zapowiedział też rozejm od 31 grudnia, licząc, że obie strony go dotrzymają.",
+      "src": "https://www.rmf24.pl/fakty/swiat/news-trump-dziekuje-sobie-lukaszence-putinowi-i-zelenskiemu-padly,nIdn,1032136",
+      "srcName": "RMF24"
+    },
+    {
+      "date": "2026-12-30",
+      "type": "photo",
+      "id": "2026-12-30-wm-02",
+      "title": "Daytona Beach: Mary McLeod Bethune żegna się ze studentami",
+      "by": "Gordon Parks, 1943",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/8/86/Daytona_Beach,_Florida._Bethune-Cookman_College._Dr._Bethune_saying_goodbye_to_a_group_of_students_after_resigning_as_president_of_the_college_LCCN2017843192.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Daytona_Beach,_Florida._Bethune-Cookman_College._Dr._Bethune_saying_goodbye_to_a_group_of_students_after_resigning_as_president_of_the_college_LCCN2017843192.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "date": "2026-12-30",
+      "type": "news",
+      "id": "2026-12-30-tusk-dron-rosyjski",
+      "lang": "pl",
+      "title": "Tusk: dron spod Hrubieszowa jest rosyjski",
+      "text": "Premier poinformował na posiedzeniu rządu, że kontrwywiad wojskowy i prokuratura potwierdziły rosyjskie pochodzenie drona, który spadł w Polsce w sobotę. Dowody mają trafić na Kreml, który oskarża Warszawę o kłamstwo.",
+      "src": "https://tvn24.pl/polska/donald-tusk-dron-ktory-spadl-w-polsce-jest-rosyjski-dowody-wysle-na-kreml-st9409170",
+      "srcName": "TVN24"
+    },
+    {
+      "date": "2026-12-30",
+      "type": "photo",
+      "id": "2026-12-30-wm-03",
+      "title": "Arlington: czekanie na autobus przed akademikiem Arlington Farms",
+      "by": "Esther Bubley, 1943",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Waiting_for_the_bus_at_Arlington_Farms_LC-USW3-026037-E.jpg/1280px-Waiting_for_the_bus_at_Arlington_Farms_LC-USW3-026037-E.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Waiting_for_the_bus_at_Arlington_Farms_LC-USW3-026037-E.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "id": "2026-12-30-flavour-igwe",
+      "date": "2026-12-30",
+      "type": "video",
+      "kind": "Teledysk",
+      "title": "Flavour – „Igwe”",
+      "by": "reż. TG Omori",
+      "text": "Nigeryjski gwiazdor highlife zamienia piosenkę o „królu” w barwny, uroczysty pochód w rytmach Igbo. Klip wyreżyserował TG Omori, jeden z najbardziej rozchwytywanych twórców afrobeatowych teledysków.",
+      "embed": {
+        "p": "yt",
+        "id": "m-w-Dj8ebvk"
+      },
+      "img": "https://i.ytimg.com/vi/m-w-Dj8ebvk/hqdefault.jpg",
+      "src": "https://www.unrulymusik.com/article/video-flavour-igwe",
+      "srcName": "Unruly Musik"
+    },
+    {
+      "date": "2026-12-30",
+      "type": "news",
+      "id": "2026-12-30-tankowce-ormuz",
+      "lang": "pl",
+      "title": "Dwa tankowce trafione w cieśninie Ormuz",
+      "text": "Brytyjska agencja UKMTO poinformowała o dwóch statkach trafionych pociskami u wybrzeży Omanu; jeden członek załogi został ranny. Iran zapowiada, że nie usiądzie do rozmów z USA, dopóki trwa amerykańska blokada morska.",
+      "src": "https://www.jpost.com/middle-east/iran-news/article-919633",
+      "srcName": "The Jerusalem Post (Reuters)"
+    },
+    {
+      "date": "2026-12-30",
+      "type": "article",
+      "id": "2026-12-30-dwutygodnik-peja",
+      "lang": "pl",
+      "title": "Droga Pei do „Głuchej nocy”",
+      "text": "Piotr Szwed śledzi drogę Ryszarda „Pei” Andrzejewskiego od pierwszych poznańskich nagrań i słynnego dissu „Anty” po przełomowe „Na legalu?” Slums Attack. To kawał historii polskiego hip-hopu lat 90.",
+      "src": "https://www.dwutygodnik.com/artykul/12833-podroz-do-gluchej-nocy.html",
+      "srcName": "Dwutygodnik"
+    },
+    {
+      "date": "2026-12-30",
+      "type": "photo",
+      "id": "2026-12-30-wm-04",
+      "title": "Paryż: szyld „À la Tour d'Argent” przy rue Saint-Germain-l'Auxerrois",
+      "by": "Eugène Atget, ok. 1900",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/a/af/A_la_Tour_d%27Argent_-_Rue_S.t_Germain_L%27Auxerrois_-_btv1b10516629j_(1_of_2).jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:A_la_Tour_d%27Argent_-_Rue_S.t_Germain_L%27Auxerrois_-_btv1b10516629j_(1_of_2).jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "date": "2026-12-30",
+      "type": "news",
+      "id": "2026-12-30-pasywne-radary-granica",
+      "lang": "pl",
+      "title": "Pasywne radary dla wschodniej granicy",
+      "text": "Agencja Uzbrojenia podpisała z polską firmą XY-Sensing umowę za 89 mln zł na radary, które nie emitują własnych fal, tylko wykorzystują sygnały radia i telewizji. Mają trafić do wojska w pierwszym kwartale 2028 roku.",
+      "src": "https://www.rmf24.pl/fakty/polska/news-polska-kupuje-ciche-radary-beda-strzec-wschodniej-granicy,nIdn,1032128",
+      "srcName": "RMF24"
+    },
+    {
+      "date": "2026-12-30",
+      "type": "photo",
+      "id": "2026-12-30-wm-05",
+      "title": "Kolej Chicago and North Western: pociąg towarowy w drodze do Clinton",
+      "by": "Jack Delano, 1942–43",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Jack_Delano_-_Freight_train_operations_on_the_Chicago_and_Northwestern_Railroad_between_Chicago_and_Northwestern_Railroad_between_Chicago_and_Clinton,_Iowa.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Jack_Delano_-_Freight_train_operations_on_the_Chicago_and_Northwestern_Railroad_between_Chicago_and_Northwestern_Railroad_between_Chicago_and_Clinton,_Iowa.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "date": "2026-12-30",
+      "type": "news",
+      "id": "2026-12-30-ukraina-propozycje-nato",
+      "lang": "pl",
+      "title": "Ukraina proponuje NATO pięć zmian w obronie",
+      "text": "Dowódca ukraińskich Sił Systemów Bezzałogowych przedstawił sojusznikom propozycje m.in. strefy buforowej przy froncie, silniejszej obrony powietrznej i rozbudowy jednostek dronowych. Kijów chce w 2027 roku całkowicie zneutralizować rosyjski potencjał wojskowy na Krymie.",
+      "src": "https://www.rmf24.pl/fakty/swiat/news-ukraina-chce-zmienic-obrone-nato-sa-pierwsze-konkrety,nIdn,1032139",
+      "srcName": "RMF24"
+    },
+    {
+      "date": "2026-12-30",
+      "type": "article",
+      "id": "2026-12-30-hyperallergic-rok-2026",
+      "lang": "en",
+      "title": "Rok uważnego patrzenia",
+      "text": "Lisa Yin Zhang podsumowuje artystyczny 2026: od Biennale w Wenecji i Biennale Whitney po wystawy o Krasner i Pollocku, Abramović, Duchampie i Arthurze Jafie.",
+      "src": "https://hyperallergic.com/in-2026-we-paid-attention/",
+      "srcName": "Hyperallergic",
+      "img": "https://storage.ghost.io/c/51/f8/51f871d8-b6be-4a73-b958-0ca4fff0110a/content/images/size/w1200/2026/12/DSC04428-1.jpg"
+    },
+    {
+      "id": "2026-12-30-radiohead-karma-police",
+      "date": "2026-12-30",
+      "type": "video",
+      "kind": "Teledysk · klasyka",
+      "title": "Radiohead – „Karma Police”",
+      "by": "reż. Jonathan Glazer",
+      "text": "Kamera patrzy oczami kierowcy, który nocą ściga uciekającego mężczyznę, a Thom Yorke śpiewa z tylnego siedzenia – aż ścigany odwraca role jedną zapałką. Klip z 1997 roku przyniósł Glazerowi nagrodę MTV VMA za reżyserię.",
+      "embed": {
+        "p": "yt",
+        "id": "1uYWYWPc9HU"
+      },
+      "img": "https://i.ytimg.com/vi/1uYWYWPc9HU/hqdefault.jpg",
+      "src": "https://en.wikipedia.org/wiki/Karma_Police",
+      "srcName": "Wikipedia"
+    },
+    {
+      "date": "2026-12-30",
+      "type": "photo",
+      "id": "2026-12-30-wm-06",
+      "title": "Nowy Jork: chłopiec niosący kapelusze na Bleecker Street",
+      "by": "Lewis Hine, ok. 1912",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Boy_carrying_hats._Blee-c-ker_St.,_N.Y._MET_DP237959.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Boy_carrying_hats._Blee-c-ker_St.,_N.Y._MET_DP237959.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "date": "2026-12-30",
+      "type": "news",
+      "id": "2026-12-30-korea-polnocna-kryptowaluty",
+      "lang": "pl",
+      "title": "Rekordowy rok hakerów z Korei Północnej",
+      "text": "Według południowokoreańskiego wywiadu reżim w Pjongjangu ukradł w 2026 roku kryptowaluty warte blisko 7 mld dolarów. Większość pochodzi z październikowego ataku na giełdę Binance.",
+      "src": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/korea-polnocna-bije-rekord-hakerzy-ukradli-niemal-7-mld-dolarow",
+      "srcName": "CyberDefence24"
+    },
+    {
+      "date": "2026-12-30",
+      "type": "photo",
+      "id": "2026-12-30-wm-07",
+      "title": "Paryż: rue Basse-des-Ursins na wyspie Cité",
+      "by": "Charles Marville, ok. 1853–70",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/d/da/Charles_Marville,_Rue_Basse-des-Ursins,_ca._1853%E2%80%9370.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Charles_Marville,_Rue_Basse-des-Ursins,_ca._1853%E2%80%9370.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "date": "2026-12-30",
+      "type": "article",
+      "id": "2026-12-30-dazed-nocne-zycie",
+      "lang": "en",
+      "title": "Najlepsze fotoreportaże z nocnego życia 2026",
+      "text": "Dazed wybrał dziesięć historii z klubów i imprez – od legendarnej Haçiendy po nowojorskie tancerki go-go i podziemną scenę Barcelony. Łączy je radość z przebywania razem.",
+      "src": "https://www.dazeddigital.com/art-photography/article/71519/1/nightlife-best-photo-stories-2026-clubbing-new-york-london-barcelona",
+      "srcName": "Dazed",
+      "img": "https://images-prod.dazeddigital.com/1200/azure/dazed-prod/1440/9/1449535.jpeg"
+    },
+    {
+      "date": "2026-12-30",
+      "type": "news",
+      "id": "2026-12-30-rentownosci-obligacji",
+      "lang": "pl",
+      "title": "Drogi dług: USA powyżej 5, Polska 6,1 proc.",
+      "text": "Rentowność amerykańskich obligacji 10-letnich wzrosła do 5,07 proc., a polskich do 6,10 proc. W ciągu roku koszt długu wzrósł w niemal wszystkich krajach z zestawienia, z wyjątkiem Węgier.",
+      "src": "https://forsal.pl/finanse/aktualnosci/artykuly/11423100,rentownosci-obligacji-na-swiecie-polska-ponownie-na-poziomie-610-proc-usa-przekroczyly-5-proc-29122026.html",
+      "srcName": "Forsal.pl"
+    },
+    {
+      "date": "2026-12-30",
+      "type": "photo",
+      "id": "2026-12-30-wm-08",
+      "title": "Kanton: dżonki handlowe na rzece Perłowej",
+      "by": "John Thomson, ok. 1869",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Mercantile_Junks_at_Canton_MET_DP165612.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Mercantile_Junks_at_Canton_MET_DP165612.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "id": "2026-12-30-johnny-cash-hurt",
+      "date": "2026-12-30",
+      "type": "video",
+      "kind": "Teledysk · nagroda",
+      "title": "Johnny Cash – „Hurt”",
+      "by": "reż. Mark Romanek",
+      "text": "Schorowany Cash śpiewa piosenkę Nine Inch Nails w zamkniętym muzeum własnej legendy, a Romanek przeplata to archiwalnymi ujęciami z młodości i June Carter. Klip zdobył Grammy 2004 za najlepszy krótki teledysk oraz MTV VMA 2003 za zdjęcia.",
+      "embed": {
+        "p": "yt",
+        "id": "8AHCfZTRGiI"
+      },
+      "img": "https://i.ytimg.com/vi/8AHCfZTRGiI/hqdefault.jpg",
+      "src": "https://en.wikipedia.org/wiki/Hurt_(Nine_Inch_Nails_song)",
+      "srcName": "Wikipedia"
+    },
+    {
+      "date": "2026-12-30",
+      "type": "news",
+      "id": "2026-12-30-rekord-farm-wiatrowych",
+      "lang": "pl",
+      "title": "Rekord produkcji z wiatru",
+      "text": "W nocy z 28 na 29 grudnia polskie farmy wiatrowe osiągnęły 9366 MW mocy, poprawiając rekord sprzed trzech tygodni o ponad 200 MW. Morskie wiatraki na Bałtyku dołożyły do tego 680 MW.",
+      "src": "https://www.rmf24.pl/fakty/polska/news-polskie-farmy-wiatrowe-pobily-rekord-produkcji-energii,nIdn,1032071",
+      "srcName": "RMF24"
+    },
+    {
+      "date": "2026-12-30",
+      "type": "article",
+      "id": "2026-12-30-pawilon-tanca",
+      "lang": "pl",
+      "title": "Pawilon Tańca po pierwszym roku",
+      "text": "Kuratorki warszawskiego Pawilonu Tańca, filii Muzeum Sztuki Nowoczesnej, opowiadają o pilotażowym sezonie, otwartych naborach i rosnącej publiczności. Mówią też o sporze wokół pomysłu połączenia z TR Warszawa.",
+      "src": "https://www.dwutygodnik.com/artykul/12819-samouczacy-sie-organizm.html",
+      "srcName": "Dwutygodnik"
+    },
+    {
+      "date": "2026-12-30",
+      "type": "photo",
+      "id": "2026-12-30-wm-09",
+      "title": "Autoportret fotografa z gazeciarzem",
+      "by": "Lewis Hine, ok. 1908",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Lewis_W._Hine_(American_-_Self-Portrait_with_Newsboy_-_Google_Art_Project.jpg/1280px-Lewis_W._Hine_(American_-_Self-Portrait_with_Newsboy_-_Google_Art_Project.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Lewis_W._Hine_(American_-_Self-Portrait_with_Newsboy_-_Google_Art_Project.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "date": "2026-12-30",
+      "type": "news",
+      "id": "2026-12-30-sudan-odwoluje-ambasadora",
+      "lang": "pl",
+      "title": "Sudan odwołuje ambasadora z Etiopii",
+      "text": "Chartum wezwał swojego ambasadora w Addis Abebie na konsultacje po walkach przy granicy z Etiopią. Sudański rząd od tygodni twierdzi, że rebelianci z RSF gromadzą siły po etiopskiej stronie.",
+      "src": "https://www.thestar.com.my/news/world/2026/12/28/sudan-says-it-recalled-ambassador-in-ethiopia039s-addis-ababa-after-border-conflict",
+      "srcName": "The Star (Reuters)"
+    },
+    {
+      "date": "2026-12-30",
+      "type": "article",
+      "id": "2026-12-30-colossal-ksiazki-2026",
+      "lang": "en",
+      "title": "Niszowe książki roku według Colossal",
+      "text": "Dziewięć tytułów dla ciekawskich: o kulturze czarnego rodeo, wernakularnej architekturze północnej Kalifornii, tradycji pikowanych kołder i nawet encyklopedia filmowych kotów.",
+      "src": "https://www.thisiscolossal.com/2026/12/colossals-best-books-of-2026/",
+      "srcName": "Colossal",
+      "img": "https://www.thisiscolossal.com/wp-content/uploads/2026/12/2-960x540.png"
+    },
+    {
+      "date": "2026-12-30",
+      "type": "news",
+      "id": "2026-12-30-lekarze-limity-wynagrodzen",
+      "lang": "pl",
+      "title": "Lekarze idą do Trybunału przeciw limitom",
+      "text": "Naczelna Rada Lekarska chce zaskarżyć do TK ustawę ograniczającą wynagrodzenia i czas pracy medyków, podpisaną przez prezydenta. Rozważa też skargę do Komisji Europejskiej i monitoring zamykanych oddziałów.",
+      "src": "https://www.polsatnews.pl/wiadomosc/2026-12-28/lekarze-sprzeciwiaja-sie-nowym-przepisom-zapowiadaja-dzialania-prawne/",
+      "srcName": "Polsat News"
+    },
+    {
+      "date": "2026-12-30",
+      "type": "article",
+      "id": "2026-12-30-itsnicethat-fotoksiazki",
+      "lang": "en",
+      "title": "Fotoksiążka jako przyszłość fotografii",
+      "text": "Ellis Tree po wizycie na Paris Photo przekonuje, że drukowana książka daje bliższy i bardziej dostępny kontakt z fotografią niż targowe stoiska galerii. Przywołuje m.in. nagrodzone „Passports” Keishy Scarville.",
+      "src": "https://www.itsnicethat.com/features/paris-photo-2026-photobooks-photography-spotlight-231126",
+      "srcName": "It's Nice That",
+      "img": "https://m.itsnicethat.com/original_images/Julie_Joubert_Patria_Nostra_01.jpg?class=w1440"
+    },
+    {
+      "date": "2026-12-30",
+      "type": "photo",
+      "id": "2026-12-30-wm-10",
+      "title": "Paryż: rue des Poitevins od strony rue Hautefeuille",
+      "by": "Charles Marville, ok. 1853–70",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Charles_Marville,_Rue_des_Poitevins,_de_la_rue_Hautefeuille,_ca._1853%E2%80%9370.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Charles_Marville,_Rue_des_Poitevins,_de_la_rue_Hautefeuille,_ca._1853%E2%80%9370.jpg",
+      "srcName": "Wikimedia Commons"
+    },
     {
       "id": "2026-12-28-miu-miu-nightwalk",
       "date": "2026-12-28",
@@ -10291,664 +10641,6 @@
       "img": "https://krytykapolityczna.pl/wp-content/uploads/2026/11/The_Ladies_home_journal_1948_14764187131.jpg",
       "src": "https://krytykapolityczna.pl/kultura/yesteryear-caro-claire-burke-tradwife/",
       "srcName": "Krytyka Polityczna"
-    },
-    {
-      "date": "2026-11-29",
-      "type": "video",
-      "id": "2026-11-29-evani-fata-lui-tata",
-      "kind": "Teledysk",
-      "title": "evani – „Fata Lui Tata”",
-      "by": "reż. Mihai Feflea",
-      "text": "Rumuńska gwiazda hyperpopu przenosi się między zalanym deszczem stadionem, sypialnią i klubem, a wyostrzone, błyszczące zdjęcia zamieniają występ w baśniową fantazję. Mihai Feflea składa z tych światów jeden pewny siebie, efektowny klip.",
-      "embed": {
-        "p": "yt",
-        "id": "IP57pAlgf-c"
-      },
-      "img": "https://admin.promonews.tv/sites/default/files/styles/bmvd_list/public/EVANI_FLT_PRORES_422.00_00_04_20.Still001%20Large.jpeg?itok=VxeOFuo8",
-      "src": "https://www.promonews.tv/videos/2026/11/27/evani-fata-lui-tata-mihai-feflea/97160",
-      "srcName": "Promonews"
-    },
-    {
-      "date": "2026-11-29",
-      "type": "news",
-      "id": "2026-11-29-rzad-chce-obalic-weto-podatkowe",
-      "lang": "pl",
-      "title": "Rząd chce obalenia weta ws. podatków, czas ucieka",
-      "text": "Rzecznik rządu Adam Szłapka zapowiedział próbę odrzucenia w Sejmie prezydenckiego weta wobec zmian w PIT i CIT, przekonując, że decyzja Nawrockiego kosztuje część podatników do 3,5 tys. zł. Termin głosowania zależy od marszałka Czarzastego, a niekorzystne zmiany podatkowe muszą zostać ogłoszone do końca listopada, by weszły w życie od 2027 roku.",
-      "src": "https://www.rmf24.pl/fakty/polska/news-prezydent-zabiera-polakom-nawet-35-tys-zl-sejm-sprobuje-odrz,nIdn,1028101",
-      "srcName": "RMF24"
-    },
-    {
-      "date": "2026-11-29",
-      "type": "photo",
-      "id": "2026-11-29-wm-01",
-      "title": "Nowy Jork, wiosenna ulewa i zamiatacz ulic",
-      "by": "Alfred Stieglitz, 1900",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Alfred_Stieglitz,_Spring_Showers,_New_York,_Museo_Reina_Sof%C3%ADa.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Alfred_Stieglitz,_Spring_Showers,_New_York,_Museo_Reina_Sof%C3%ADa.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-29",
-      "type": "article",
-      "id": "2026-11-29-rankin-contact-sheets",
-      "lang": "en",
-      "title": "Rankin goes back to his 90s contact sheets",
-      "by": "Solomon PM",
-      "text": "After wrestling with what generative AI means for photography, the Dazed co-founder has gathered never-before-seen contact sheets from his best-known shoots into a new book called Contact. He treats the sheets as proof of a real meeting between photographer and sitter, and as a record of a lost golden age of magazine photography.",
-      "img": "https://images-prod.dazeddigital.com/911/53-44-911-607/azure/dazed-prod/1460/0/1460366.jpg",
-      "src": "https://www.dazeddigital.com/art-photography/article/71418/1/rankin-contact-90s-photography-exhibition-photo-book-thom-yorke-bjork-jagger",
-      "srcName": "Dazed"
-    },
-    {
-      "date": "2026-11-29",
-      "type": "news",
-      "id": "2026-11-29-marsz-kobiet-ustawy-aborcyjne",
-      "lang": "pl",
-      "title": "Marsz Kobiet pod Pałacem, prezydent musi zdecydować ws. aborcji",
-      "text": "W sobotę ulicami Warszawy przeszedł marsz domagający się od Karola Nawrockiego podpisania dwóch ustaw: przywracającej aborcję przy ciężkiej wadzie płodu i dekryminalizującej pomoc w przerwaniu ciąży. Na decyzję – podpis, weto lub skierowanie do Trybunału – prezydent miał czas do 28 listopada.",
-      "src": "https://www.polsatnews.pl/wiadomosc/2026-11-28/zadaja-podpisu-od-nawrockiego-ruszyli-pod-palac-prezydencki/",
-      "srcName": "Polsat News"
-    },
-    {
-      "date": "2026-11-29",
-      "type": "article",
-      "id": "2026-11-29-sam-rock-waiting-room",
-      "lang": "en",
-      "title": "Sam Rock asks why he keeps taking pictures",
-      "by": "Madeleine Rothery",
-      "text": "The Waiting Room collects 228 photographs from fifteen years of Sam Rock's daily practice, edited alone in just ten days and threaded with notes from his notebooks. For a companion film, he showed the work to strangers on park benches who had no idea he was the photographer.",
-      "img": "https://images-prod.anothermag.com/1200/0-0-1612-1074/azure/another-prod/480/0/480588.jpg",
-      "src": "https://www.anothermag.com/art-photography/17660/sam-rock-paragraph-the-waiting-room-photo-book-feature",
-      "srcName": "AnOther"
-    },
-    {
-      "date": "2026-11-29",
-      "type": "video",
-      "id": "2026-11-29-maison-margiela-anonymity",
-      "kind": "Film modowy",
-      "title": "Maison Margiela – „Anonymity” z Rebeccą Hall",
-      "by": "reż. Thibaut Grevet",
-      "text": "Kampania jesień–zima 2026 udaje zwiastun nieistniejącego thrillera psychologicznego: Rebecca Hall staje twarzą w twarz z zamaskowaną sobowtórką. Ręcznie robione w paryskim atelier maski i pytanie „kim jesteś?” wracają do najstarszej obsesji domu – anonimowości.",
-      "embed": {
-        "p": "vimeo",
-        "id": "1228694119"
-      },
-      "dur": 141,
-      "img": "https://www.collater.al/wp-content/uploads/2026/09/MM_HPRefresh_090926_Campaign_Hero-scaled.jpg",
-      "src": "https://www.collater.al/en/anonymity-thriller-maison-margiela-fw26-collection-rebecca-hall-thibaut-grevet/",
-      "srcName": "Collater.al"
-    },
-    {
-      "date": "2026-11-29",
-      "type": "photo",
-      "id": "2026-11-29-wm-02",
-      "title": "Paryż, cyrk zwierząt na Fête des Invalides",
-      "by": "Eugène Atget, 1898",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Eug%C3%A8ne_Atget,_Animal_Circus,_F%C3%AAte_des_Invalides_-_Getty_Museum.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Eug%C3%A8ne_Atget,_Animal_Circus,_F%C3%AAte_des_Invalides_-_Getty_Museum.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-29",
-      "type": "news",
-      "id": "2026-11-29-iiss-sabotaz-polska",
-      "lang": "pl",
-      "title": "IISS: Polska i Niemcy głównym celem rosyjskiego sabotażu",
-      "text": "Brytyjski think tank IISS ostrzega, że liczba rosyjskich aktów sabotażu w Europie wzrosła w ciągu roku o 16 proc., a podpaleń i ataków z użyciem materiałów wybuchowych jest dwa razy więcej, co grozi incydentem z wieloma ofiarami. W Polsce odnotowano 29 takich zdarzeń od października 2025 do września 2026 roku.",
-      "src": "https://www.polsatnews.pl/wiadomosc/2026-11-28/rosyjski-sabotaz-w-europie-dwa-najbardziej-narazone-kraje-wsrod-nich-polska/",
-      "srcName": "Polsat News"
-    },
-    {
-      "date": "2026-11-29",
-      "type": "article",
-      "id": "2026-11-29-egyptian-curse-papyri",
-      "lang": "en",
-      "title": "Egyptian curse spells against the serpent Apophis found in a temple rubbish heap",
-      "by": "Jake Currie",
-      "text": "Forty tiny papyrus scraps from a garbage heap in Thebes turn out to be mass-produced copies of a ritual in which priests stabbed, spat on and burned images of the chaos serpent Apophis. At about 3,400 years old, they push the earliest evidence for the ritual back by a thousand years, and they survived only because the ritual demanded that such papyri be destroyed.",
-      "img": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/2026/11/MMA-28.3.113-recto-cropped.jpg",
-      "src": "https://nautil.us/this-ancient-egyptian-curse-ritual-ended-up-in-a-garbage-heap-1287114/",
-      "srcName": "Nautilus"
-    },
-    {
-      "date": "2026-11-29",
-      "type": "article",
-      "id": "2026-11-29-whiteread-brit-trophy",
-      "lang": "en",
-      "title": "Rachel Whiteread pierces the Brit Award statuette with holes",
-      "by": "Jane Englefield",
-      "text": "The sculptor's take on Britannia for the February 2027 Brit Awards is a minimalist resin figure with nickel plating, covered in holes that reveal its hollow interior. She compares this to the way musicians open up their inner lives in their work.",
-      "img": "https://static-2026.dezeen.com/uploads/2026/11/brit-award-2026-rachel-whiteread-news-sq.jpg",
-      "src": "https://www.dezeen.com/2026/11/27/rachel-whiteread-2027-brit-award-trophy/",
-      "srcName": "Dezeen"
-    },
-    {
-      "date": "2026-11-29",
-      "type": "news",
-      "id": "2026-11-29-strefa-buforowa-przedluzona",
-      "lang": "pl",
-      "title": "Strefa buforowa przy granicy z Białorusią na kolejne 90 dni",
-      "text": "Zakaz przebywania przy granicy z Białorusią przedłużono po raz dziesiąty, tym razem na grudzień, styczeń i luty, bez zmian w zasięgu strefy. Od początku roku do 8 listopada Straż Graniczna odnotowała tam 482 próby nielegalnego przekroczenia granicy.",
-      "src": "https://www.polsatnews.pl/wiadomosc/2026-11-28/strefa-buforowa-przy-granicy-z-bialorusia-jest-nowa-decyzja/",
-      "srcName": "Polsat News"
-    },
-    {
-      "date": "2026-11-29",
-      "type": "photo",
-      "id": "2026-11-29-wm-03",
-      "title": "Memphis, Hotel Clark przy Beale Street",
-      "by": "Marion Post Wolcott, 1939",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/2/23/Hotel_Clark,_Beale_Street,_Memphis_TN.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Hotel_Clark,_Beale_Street,_Memphis_TN.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-29",
-      "type": "video",
-      "id": "2026-11-29-lady-gaga-paparazzi",
-      "kind": "Teledysk · klasyka",
-      "title": "Lady Gaga – „Paparazzi”",
-      "by": "reż. Jonas Åkerlund (Oil Factory)",
-      "text": "Siedmiominutowy mini-film noir o gwieździe zrzuconej z balkonu przez kochanka (Alexander Skarsgård), która wraca na wózku, by go otruć i pozować do zdjęć policyjnych. Åkerlund zrobił z popowego singla przypowieść o sławie, która na nowo zdefiniowała teledyski Gagi.",
-      "embed": {
-        "p": "yt",
-        "id": "d2smz_1L2_0"
-      },
-      "img": "https://s3.amazonaws.com/images.imvdb.com/video/209419288936-lady-gaga-paparazzi_music_video_ov.jpg",
-      "src": "https://imvdb.com/video/lady-gaga/paparazzi",
-      "srcName": "IMVDb"
-    },
-    {
-      "date": "2026-11-29",
-      "type": "news",
-      "id": "2026-11-29-polska-apel-wybory-palestyna",
-      "lang": "pl",
-      "title": "Polska wśród ośmiu państw wzywających do wyborów w Palestynie",
-      "text": "Szefowie dyplomacji Polski, Francji, Wielkiej Brytanii, Kanady, Australii, Belgii, Luksemburga i Norwegii zaapelowali do Autonomii Palestyńskiej o przeprowadzenie wyborów w pierwszym kwartale 2027 roku. Mahmud Abbas przesunął wcześniej głosowanie na 11 września 2027 roku.",
-      "src": "https://www.rmf24.pl/fakty/swiat/news-polska-i-siedem-innych-panstw-wzywaja-do-wczesniejszych-wybo,nIdn,1028126",
-      "srcName": "RMF24"
-    },
-    {
-      "date": "2026-11-29",
-      "type": "article",
-      "id": "2026-11-29-map-of-ancient-philosophy",
-      "lang": "en",
-      "title": "An animated map of ancient philosophy, from Thales to the Buddha",
-      "by": "Colin Marshall",
-      "text": "Dominic Walliman of Domain of Science, known for his illustrated maps of the sciences, has drawn one for philosophy, beginning in 600 BC. In an accompanying video he shows where Socrates, Plato, Aristotle, Laozi and Confucius fit in relation to one another.",
-      "img": "https://cdn8.openculture.com/2026/11/24220803/images-11.jpeg",
-      "src": "https://www.openculture.com/2026/11/the-map-of-ancient-philosophy.html",
-      "srcName": "Open Culture"
-    },
-    {
-      "date": "2026-11-29",
-      "type": "news",
-      "id": "2026-11-29-baza-usa-decyzja-przelom-roku",
-      "lang": "pl",
-      "title": "Decyzja o stałej bazie USA w Polsce dopiero na przełomie roku",
-      "text": "Lokalizacja stałej bazy wojsk amerykańskich ma zostać wskazana na przełomie grudnia i stycznia, a nie na początku grudnia, jak wcześniej sugerowano. Za faworytów uchodzą Wielkopolska i Dolny Śląsk, ale ostateczne słowo należy do strony amerykańskiej.",
-      "src": "https://www.rmf24.pl/fakty/polska/news-wielkopolska-czy-dolny-slask-sprawdzamy-gdzie-moze-powstac-s,nIdn,1028073",
-      "srcName": "RMF24"
-    },
-    {
-      "date": "2026-11-29",
-      "type": "photo",
-      "id": "2026-11-29-wm-04",
-      "title": "Hale County, Alabama, Charles i Floyd Burroughs",
-      "by": "Walker Evans, 1936",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/6/66/Charles_Burroughs_and_Floyd_Burroughs,_Hale_County,_Alabama.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Charles_Burroughs_and_Floyd_Burroughs,_Hale_County,_Alabama.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-29",
-      "type": "article",
-      "id": "2026-11-29-monika-borys-bezwstydne-obrazy",
-      "lang": "pl",
-      "title": "Od disco polo do patostreamów: klasy ludowe w książce Moniki Borys",
-      "by": "Aleksy Wójtowicz",
-      "text": "Bezwstydne obrazy śledzą, jak polska popkultura po 1989 roku przedstawiała klasy ludowe, od disco polo i Świata według Kiepskich po filmy Vegi i patostreamy. Recenzent pisze, że książka studzi entuzjazm wokół zwrotu ludowego i pokazuje lud raczej jako polityczny straszak niż jednorodną grupę.",
-      "img": "https://magazynszum.pl/wp-content/uploads/2026/11/borys-bezwstydne-obrazy-dokumentacja-kg-duze-04-1440x1152.jpg",
-      "src": "https://magazynszum.pl/od-disco-do-pato-bezwstydne-obrazy-moniki-borys/",
-      "srcName": "Magazyn SZUM"
-    },
-    {
-      "date": "2026-11-29",
-      "type": "video",
-      "id": "2026-11-29-rihanna-we-found-love",
-      "kind": "Teledysk · nagroda",
-      "title": "Rihanna feat. Calvin Harris – „We Found Love”",
-      "by": "reż. Melina Matsoukas",
-      "text": "Zdobywca Grammy 2013 za najlepszy krótki teledysk i nagrody MTV VMA 2012 za wideo roku. Melina Matsoukas pokazuje toksyczny związek w rytmie rave'u – od euforii przez narkotyki i przemoc aż po samotne odejście.",
-      "embed": {
-        "p": "yt",
-        "id": "HxKAPkzI4o8"
-      },
-      "dur": 276,
-      "src": "https://en.wikipedia.org/wiki/We_Found_Love_(music_video)",
-      "srcName": "Wikipedia"
-    },
-    {
-      "date": "2026-11-29",
-      "type": "article",
-      "id": "2026-11-29-cybernetyczna-przyzwoitka-gorzow",
-      "lang": "pl",
-      "title": "Cybernetyczna przyzwoitka, czyli kto pilnuje bliskości",
-      "by": "Redakcja",
-      "text": "W Miejskim Ośrodku Sztuki w Gorzowie Wielkopolskim Maryna Sakowska i Katarzyna Wyszkowska zbudowały wystawę wokół teoriofikcyjnej postaci, która pośredniczy w relacjach między ludźmi. Taką przyzwoitką może być obyczaj, rodzina, religia, rynek albo algorytm, a jej zadaniem jest zawsze regulowanie bliskości i pożądania.",
-      "img": "https://magazynszum.pl/wp-content/uploads/2026/11/2026-11-mos-gorzow-jpg-compressed-31-1440x960.jpg",
-      "src": "https://magazynszum.pl/cybernetyczna-przyzwoitka-maryny-sakowskiej-i-katarzyny-wyszkowskiej-w-miejskim-osrodku-sztuki-w-gorzowie-wielkopolskim/",
-      "srcName": "Magazyn SZUM"
-    },
-    {
-      "date": "2026-11-29",
-      "type": "news",
-      "id": "2026-11-29-kushner-putin-wywiad",
-      "lang": "pl",
-      "title": "Kushner nazywa Putina mistrzem polityki, wojnę nieporozumieniem",
-      "text": "W długim wywiadzie dla szefa Axel Springer doradca Trumpa Jared Kushner przedstawił wojnę w Ukrainie jako ciąg nieporozumień, obwinił Zachód za rozszerzenie NATO i dopuścił pozostawienie Rosji części zajętych ziem. Kijów i europejskie stolice skrytykowały pomysł nagradzania agresora.",
-      "src": "https://www.rmf24.pl/fakty/swiat/news-glosny-wywiad-kushnera-nazwal-putina-mistrzem-polityki-a-woj,nIdn,1028074",
-      "srcName": "RMF24"
-    },
-    {
-      "date": "2026-11-29",
-      "type": "news",
-      "id": "2026-11-29-netanjahu-rotacja-eisenkot",
-      "lang": "pl",
-      "title": "Netanjahu proponuje Eisenkotowi rotacyjny rząd jedności",
-      "text": "Premier Izraela zaproponował rząd jedności narodowej, w którym jako pierwszy premierem byłby lider opozycji Gadi Eisenkot, a potem on sam. Lapid i Golan odrzucili ofertę, a część dawnych koalicjantów Netanjahu zarzuciła mu grę na zwłokę.",
-      "src": "https://www.rp.pl/polityka/art45558181-netanjahu-proponuje-rotacyjny-rzad-chce-oddac-stanowisko-premiera-eisenkotowi",
-      "srcName": "Rzeczpospolita"
-    },
-    {
-      "date": "2026-11-29",
-      "type": "news",
-      "id": "2026-11-29-tajwan-wybory-lokalne",
-      "lang": "pl",
-      "title": "Wybory lokalne na Tajwanie: Kuomintang utrzymuje Tajpej",
-      "text": "Burmistrz Tajpej Chiang Wan-an z opozycyjnego KMT obronił stanowisko, a rządząca DPP zyskała, odbijając m.in. Taizhong. Wyniki uznawane są za zapowiedź wyborów prezydenckich i parlamentarnych w 2028 roku.",
-      "src": "https://www.aljazeera.com/news/2026/11/28/taiwan-opposition-party-wins-re-election-in-taipei-mayoral-race",
-      "srcName": "Al Jazeera"
-    },
-    {
-      "date": "2026-11-29",
-      "type": "news",
-      "id": "2026-11-29-most-krymski-zniszczenie",
-      "lang": "pl",
-      "title": "Telegraph: Zełenski kazał całkowicie zniszczyć Most Krymski",
-      "text": "Według brytyjskiego dziennika, powołującego się na ukraińskie źródła wojskowe, Kijów szykuje kolejne uderzenia na most łączący okupowany Krym z Rosją, uszkodzony już w ataku z 18 listopada. Ukraiński rozmówca ostrzegł, że celem mogą stać się też inne rosyjskie mosty i elektrownie.",
-      "src": "https://www.polsatnews.pl/wiadomosc/2026-11-28/calkowite-zniszczenie-zelenski-mial-wydac-polecenie/",
-      "srcName": "Polsat News"
-    },
-    {
-      "date": "2026-11-28",
-      "type": "video",
-      "id": "2026-11-28-bina-money-sexy",
-      "kind": "Teledysk",
-      "title": "BINA. – „Money Sexy”",
-      "by": "reż. NIYADRE (Bad Bones Films)",
-      "text": "Południowolondyńska wokalistka i modelka wywozi przyjaciółki z miasta na złomowisko pośród pól, gdzie między stertami starych sprzętów i wrakiem helikoptera dziewczyny w szpilkach rozbijają młotkami mikrofalówki. Lekko dystopijny, przewrotny finał trylogii klipów NIYADRE do mixtape'u „SOFT RAGE”.",
-      "embed": {
-        "p": "yt",
-        "id": "dr8M5OD4UEw"
-      },
-      "img": "https://admin.promonews.tv/sites/default/files/styles/bmvd_list/public/BINA%20Money%20Sexy%20by%20NIYADRE.jpg?itok=QePRbl7r",
-      "src": "https://www.promonews.tv/videos/2026/11/24/bina-money-sexy-niyadre/97082",
-      "srcName": "Promonews"
-    },
-    {
-      "date": "2026-11-28",
-      "type": "news",
-      "id": "2026-11-28-weto-pit-cit",
-      "lang": "pl",
-      "title": "Nawrocki wetuje rządową reformę PIT i CIT",
-      "text": "Prezydent zablokował ustawę, która podnosiła pierwszy próg podatkowy do 130 tys. zł, podwyższała CIT do 22 proc. dla największych firm i mocno obniżała limit ryczałtu. Uznał, że zmiany pomijają większość podatników, a koalicja zapowiada przedstawienie planu B.",
-      "src": "https://tvn24.pl/polska/prezydent-karol-nawrocki-zawetowal-zmiany-w-podatkach-politycy-komentuja-st9361900",
-      "srcName": "TVN24"
-    },
-    {
-      "date": "2026-11-28",
-      "type": "photo",
-      "id": "2026-11-28-wm-01",
-      "title": "Nowy Jork, widok z kolejki nadziemnej",
-      "by": "Paul Strand, 1915",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Photograph-New_York_LCCN90710624.jpg/1280px-Photograph-New_York_LCCN90710624.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Photograph-New_York_LCCN90710624.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-28",
-      "type": "article",
-      "id": "2026-11-28-john-baer-leica",
-      "lang": "en",
-      "title": "A soldier's Leica and a basement full of forgotten street photos",
-      "by": "Scott Schomburg",
-      "text": "John Baer got a Leica from a captured German soldier in 1945 and went on to photograph postwar Europe and midcentury New York for a decade, then the work disappeared from view. His son found boxes of prints and negatives in the family basement in 2021, and the pictures are now on show at The White Loft in Manhattan.",
-      "img": "https://storage.ghost.io/c/51/f8/51f871d8-b6be-4a73-b958-0ca4fff0110a/content/images/size/w1200/2026/11/14.-Paving-Fifth-Avenue.jpg",
-      "src": "https://hyperallergic.com/discovering-john-baer-an-untrained-master-photographer/",
-      "srcName": "Hyperallergic"
-    },
-    {
-      "date": "2026-11-28",
-      "type": "photo",
-      "id": "2026-11-28-wm-02",
-      "title": "Londyn, port nad Tamizą",
-      "by": "Alvin Langdon Coburn, ok. 1905",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Fotoreproductie_van_een_foto_door_Alvin_Langdon_Coburn,_voorstellend_de_haven_van_Londen_Hafen_von_London_(titel_op_object),_RP-F-2001-7-515-25.jpg/1280px-Fotoreproductie_van_een_foto_door_Alvin_Langdon_Coburn,_voorstellend_de_haven_van_Londen_Hafen_von_London_(titel_op_object),_RP-F-2001-7-515-25.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Fotoreproductie_van_een_foto_door_Alvin_Langdon_Coburn,_voorstellend_de_haven_van_Londen_Hafen_von_London_(titel_op_object),_RP-F-2001-7-515-25.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-28",
-      "type": "news",
-      "id": "2026-11-28-szczyt-ue-ets",
-      "lang": "pl",
-      "title": "Szczyt UE bez budżetu, Tusk: wpływy z ETS zostaną w Polsce",
-      "text": "Przywódcy Unii rozjechali się z Brukseli bez porozumienia w sprawie budżetu na lata 2028–2034, choć 24 kraje poparły pożyczkę 45 mld euro dla Ukrainy. Premier ogłosił, że Polska będzie traktowana osobno w sprawie ETS i dostanie ok. 2 mld euro więcej niż w obecnej perspektywie.",
-      "src": "https://www.rmf24.pl/fakty/polityka/news-przelom-na-szczycie-w-brukseli-tusk-oglasza-ws-pieniedzy-z-e,nIdn,1027968",
-      "srcName": "RMF24"
-    },
-    {
-      "date": "2026-11-28",
-      "type": "photo",
-      "id": "2026-11-28-wm-03",
-      "title": "Natchez (Missisipi), pucybut przy pracy",
-      "by": "Ben Shahn, 1935",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Shoe_Shiner_Natchez_MS_1935_by_Ben_Shahn.jpg/1280px-Shoe_Shiner_Natchez_MS_1935_by_Ben_Shahn.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Shoe_Shiner_Natchez_MS_1935_by_Ben_Shahn.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-28",
-      "type": "article",
-      "id": "2026-11-28-alices-restaurant",
-      "lang": "en",
-      "title": "Alice's Restaurant, the Thanksgiving song, as an illustrated film",
-      "by": "Open Culture",
-      "text": "Arlo Guthrie's 1967 talking blues grew out of a real littering arrest over Thanksgiving 1965, which later counted against him at his Vietnam draft board. An illustrated version of the 18-minute song shows how a small-town fine became a deadpan satire of the war machine.",
-      "img": "https://cdn8.openculture.com/2026/11/26090054/Alices-Restaurant-Illustrated-e1511423415184-4-6.jpg",
-      "src": "https://www.openculture.com/2026/11/alices-restaurant-watch-arlo-guthries-thanksgiving-counterculture-classic.html",
-      "srcName": "Open Culture"
-    },
-    {
-      "date": "2026-11-28",
-      "type": "video",
-      "id": "2026-11-28-kenzo-the-realest-real",
-      "kind": "Film modowy",
-      "title": "KENZO – „The Realest Real”",
-      "by": "reż. Carrie Brownstein",
-      "text": "Reżyserski debiut Carrie Brownstein dla KENZO: dziewczyna marzy, by jej idolka została jej matką, życzenie się spełnia – i szybko zaczyna tego żałować. Absurdalna satyra na kult celebrytów w social mediach z Laurą Harrier, Natashą Lyonne, Kim Gordon i Mahershalą Alim.",
-      "embed": {
-        "p": "vimeo",
-        "id": "226175595"
-      },
-      "dur": 401,
-      "img": "https://lede-admin.stereogum.com/wp-content/uploads/sites/64/2016/09/carrie-realestreal.jpg",
-      "src": "https://en.wikipedia.org/wiki/The_Realest_Real",
-      "srcName": "Wikipedia"
-    },
-    {
-      "date": "2026-11-28",
-      "type": "news",
-      "id": "2026-11-28-smolensk-biegli",
-      "lang": "pl",
-      "title": "Prokuratura: Smoleńsk to łańcuch błędów, bez wybuchu",
-      "text": "Międzynarodowi biegli uznali, że do katastrofy doprowadziło zbyt późne i zbyt szybkie zniżanie, błędny odczyt wysokości i spóźniona decyzja o odejściu na drugi krąg, przy współudziale rosyjskich kontrolerów. Wykluczyli awarię techniczną i eksplozję na pokładzie.",
-      "src": "https://www.polsatnews.pl/wiadomosc/2026-11-27/biegli-o-przyczynach-katastrofy-smolenskiej-prokuratura-ujawnia-szczegoly/",
-      "srcName": "Polsat News"
-    },
-    {
-      "date": "2026-11-28",
-      "type": "photo",
-      "id": "2026-11-28-wm-04",
-      "title": "Nowy Orlean, przechodnie na Jackson Square",
-      "by": "Ben Shahn, 1935",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Scene_In_Jackson_Square_1935_Shahn_Man_Woman_with_Glasses.jpg/1280px-Scene_In_Jackson_Square_1935_Shahn_Man_Woman_with_Glasses.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Scene_In_Jackson_Square_1935_Shahn_Man_Woman_with_Glasses.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-28",
-      "type": "article",
-      "id": "2026-11-28-lefebvre-marbled-forests",
-      "lang": "en",
-      "title": "Giant trees painted over hand-marbled paper",
-      "by": "Kate Mothes",
-      "text": "French artist Sylvain Lefebvre paints dreamlike forests where tiny figures wander beneath enormous trees, laying oils over collages of marbled paper he makes himself. The series, linked to France's record-hot summer, is on view at Rebecca Hossack Art Gallery in London until 23 December.",
-      "img": "https://www.thisiscolossal.com/wp-content/uploads/2026/11/lefebvre-9.jpeg",
-      "src": "https://www.thisiscolossal.com/2026/11/sylvain-lefebvre-oil-paintings-marbled-paper/",
-      "srcName": "Colossal"
-    },
-    {
-      "date": "2026-11-28",
-      "type": "photo",
-      "id": "2026-11-28-wm-05",
-      "title": "Manhattan, Siódma Aleja od 35th Street na południe",
-      "by": "Berenice Abbott, 1935",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Seventh_Avenue_looking_south_from_35th_Street,_Manhattan_(NYPL_b13668355-482802).jpg/1280px-Seventh_Avenue_looking_south_from_35th_Street,_Manhattan_(NYPL_b13668355-482802).jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Seventh_Avenue_looking_south_from_35th_Street,_Manhattan_(NYPL_b13668355-482802).jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-28",
-      "type": "news",
-      "id": "2026-11-28-niemcy-budzet-ofiary",
-      "lang": "pl",
-      "title": "Bundestag nie dał pieniędzy dla polskich ofiar okupacji",
-      "text": "Niemiecki budżet na 2027 rok przyjęto bez środków na pomoc dla żyjących polskich ofiar II wojny światowej, mimo wniosku Zielonych. Fundacja Polsko-Niemieckie Pojednanie wyraziła głębokie rozczarowanie.",
-      "src": "https://www.polsatnews.pl/wiadomosc/2026-11-27/niemcy-zdecydowali-ws-polskich-ofiar-jestesmy-gleboko-zasmuceni/",
-      "srcName": "Polsat News"
-    },
-    {
-      "date": "2026-11-28",
-      "type": "photo",
-      "id": "2026-11-28-wm-06",
-      "title": "Manhattan, przystań promowa przy Chambers Street",
-      "by": "Berenice Abbott, 1936",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Ferry,_Chambers_Street,_Manhattan_(NYPL_b13668355-482707).jpg/1280px-Ferry,_Chambers_Street,_Manhattan_(NYPL_b13668355-482707).jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Ferry,_Chambers_Street,_Manhattan_(NYPL_b13668355-482707).jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-28",
-      "type": "article",
-      "id": "2026-11-28-dazed-versailles-winter",
-      "lang": "en",
-      "title": "A fashion shoot in a Versailles mansion with its furniture up for sale",
-      "by": "Elliot Hoste",
-      "text": "For its winter 2026 cover story, Dazed shot inside a private Versailles house whose antique furniture was being sold, with buyers wandering through mid-shoot. Photographer Guilherme Vieira and stylist Toariki Dexter built the story around desire and power, taking cues from erotic cinema from Belle de Jour to Babygirl.",
-      "img": "https://images-prod.dazeddigital.com/1200/0-713-2250-1500/azure/dazed-prod/1460/0/1460289.jpg",
-      "src": "https://www.dazeddigital.com/fashion/article/71373/1/dazed-winter-2026-issue-feel-the-fantasy-guilherme-vieira-toariki-dexter",
-      "srcName": "Dazed"
-    },
-    {
-      "date": "2026-11-28",
-      "type": "video",
-      "id": "2026-11-28-aphex-twin-come-to-daddy",
-      "kind": "Teledysk · klasyka",
-      "title": "Aphex Twin – „Come to Daddy”",
-      "by": "reż. Chris Cunningham",
-      "text": "Na betonowym osiedlu, tym samym, na którym Kubrick kręcił „Mechaniczną pomarańczę”, hordy dzieci w maskach z wyszczerzoną twarzą Richarda D. Jamesa terroryzują staruszkę, a z telewizora wyłania się demon. Klip z 1997 roku, który ustawił Cunninghama jako mistrza teledyskowego horroru.",
-      "embed": {
-        "p": "yt",
-        "id": "TZ827lkktYs"
-      },
-      "img": "https://i.ytimg.com/vi/TZ827lkktYs/hqdefault.jpg",
-      "src": "https://en.wikipedia.org/wiki/Come_to_Daddy_(song)",
-      "srcName": "Wikipedia"
-    },
-    {
-      "date": "2026-11-28",
-      "type": "news",
-      "id": "2026-11-28-tusk-kierwinski",
-      "lang": "pl",
-      "title": "Tusk broni Kierwińskiego po doniesieniach o wpłatach",
-      "text": "Reporterzy TVN ujawnili, że szef MSWiA zebrał w 2023 roku najwięcej na kampanię spośród kandydatów KO, ok. 724 tys. zł. Premier zapowiedział zerwanie współpracy z każdym, kto wymieniał wpłaty na posady, ale nie widzi dowodów takiego procederu.",
-      "src": "https://www.polsatnews.pl/wiadomosc/2026-11-27/tusk-podal-warunek-ws-kierwinskiego-gdyby-tak-sie-mialo-okazac/",
-      "srcName": "Polsat News"
-    },
-    {
-      "date": "2026-11-28",
-      "type": "photo",
-      "id": "2026-11-28-wm-07",
-      "title": "Melrose (Luizjana), sklep, bar i stacja na rozstajach",
-      "by": "Marion Post Wolcott, 1940",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Marion_Post_Wolcott,_A_cross_roads_store,_bar,_juke_joint,_and_gas_station,_Melrose,_Louisiana,_1940.jpg/1280px-Marion_Post_Wolcott,_A_cross_roads_store,_bar,_juke_joint,_and_gas_station,_Melrose,_Louisiana,_1940.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Marion_Post_Wolcott,_A_cross_roads_store,_bar,_juke_joint,_and_gas_station,_Melrose,_Louisiana,_1940.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-28",
-      "type": "article",
-      "id": "2026-11-28-el-nino-history",
-      "lang": "en",
-      "title": "What centuries of El Niño can teach us",
-      "by": "Dagomar Degroot",
-      "text": "Environmental historian Dagomar Degroot reads natural and written archives to show how El Niño has repeatedly brought drought and famine to some places and windfalls to others. His point is that politics, colonialism and rivalry between powers have always decided how much damage the Pacific's warm swings do.",
-      "img": "https://images.aeonmedia.co/images/db143ee5-8693-43d5-a478-870c77a733a7/trevor-farrer-bom-.jpg?width=1200&quality=75&format=jpeg",
-      "src": "https://aeon.co/essays/what-can-we-learn-from-the-past-experience-of-el-nino",
-      "srcName": "Aeon"
-    },
-    {
-      "date": "2026-11-28",
-      "type": "photo",
-      "id": "2026-11-28-wm-08",
-      "title": "Nowy Jork, Times Square w deszczowy dzień",
-      "by": "John Vachon, 1943",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Times_Square_on_a_Rainy_Day_1943_John_Vachon.jpg/1280px-Times_Square_on_a_Rainy_Day_1943_John_Vachon.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Times_Square_on_a_Rainy_Day_1943_John_Vachon.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-28",
-      "type": "news",
-      "id": "2026-11-28-ukraina-pulapka-na-niedzwiedzia",
-      "lang": "pl",
-      "title": "Ukraina odbija tereny na Charkowszczyźnie, odrzuca złe kompromisy",
-      "text": "W operacji nazwanej Pułapką na niedźwiedzia Kijów odzyskał ok. 200 km kw. i 14 miejscowości. Zełenski odrzuca amerykańskie propozycje oddania pasa twierdz w Donbasie w zamian za gwarancje bezpieczeństwa.",
-      "src": "https://www.aljazeera.com/news/2026/11/27/ukraine-rejects-unfavourable-compromises-as-it-frees-more-territory",
-      "srcName": "Al Jazeera"
-    },
-    {
-      "date": "2026-11-28",
-      "type": "photo",
-      "id": "2026-11-28-wm-09",
-      "title": "Woodbine (Iowa), reklamy na ścianie w miasteczku",
-      "by": "John Vachon, 1940",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/John_Vachon,_Advertising,_Woodbine,_Iowa,_1940.jpg/1280px-John_Vachon,_Advertising,_Woodbine,_Iowa,_1940.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:John_Vachon,_Advertising,_Woodbine,_Iowa,_1940.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-28",
-      "type": "article",
-      "id": "2026-11-28-artysci-po-godzinach",
-      "lang": "pl",
-      "title": "Weterynarka od metalu, radca prawny od rapu",
-      "by": "Adela Kiszka",
-      "text": "Dwutygodnik rozmawia z artystami, którzy mają drugi, zupełnie inny zawód, m.in. z wokalistką metalową pracującą jako weterynarka, z raperem będącym radcą prawnym i z aktorką uczącą pilatesu. Druga praca daje im stały dochód i równowagę, ale wymaga ciągłego żonglowania czasem, a przy okazji odsłania nierówności w branży.",
-      "img": "https://dwutygodnik-storage.s3.eu-central-1.amazonaws.com/prod/public/media/uploads/1794740768544-fotoHubertGrygielewicz3.jpg",
-      "src": "https://www.dwutygodnik.com/artykul/12755-po-godzinach-swiaty-rownolegle.html",
-      "srcName": "Dwutygodnik"
-    },
-    {
-      "date": "2026-11-28",
-      "type": "video",
-      "id": "2026-11-28-justin-timberlake-suit-and-tie",
-      "kind": "Teledysk · nagroda",
-      "title": "Justin Timberlake feat. Jay-Z – „Suit & Tie”",
-      "by": "reż. David Fincher (Reset)",
-      "text": "Czarno-biała, elegancka jak smoking rewia: Timberlake z orkiestrą The Tennessee Kids w klubie i art-decowym teatrze, a Jay-Z na kanapie przed telewizorem. Klip zdobył nagrodę Grammy za najlepszy teledysk w 2014 roku oraz MTV VMA 2013 za najlepszą reżyserię.",
-      "embed": {
-        "p": "yt",
-        "id": "IsUsVbTj2AY"
-      },
-      "img": "https://i.ytimg.com/vi/IsUsVbTj2AY/hqdefault.jpg",
-      "src": "https://imvdb.com/video/justin-timberlake/suit-tie",
-      "srcName": "IMVDb"
-    },
-    {
-      "date": "2026-11-28",
-      "type": "news",
-      "id": "2026-11-28-hiszpania-wybory",
-      "lang": "pl",
-      "title": "Hiszpania przed niedzielnymi wyborami",
-      "text": "W sobotę trwa cisza wyborcza przed przedterminowym głosowaniem, w którym Pedro Sánchez liczy na mobilizację lewicy. Większość sondaży dawała jednak przewagę Partii Ludowej i skrajnie prawicowemu Vox.",
-      "src": "https://www.aljazeera.com/news/2026/11/27/spains-pedro-sanchez-bets-on-left-wing-voting-surge-to-defy-election-polls",
-      "srcName": "Al Jazeera"
-    },
-    {
-      "date": "2026-11-28",
-      "type": "photo",
-      "id": "2026-11-28-wm-10",
-      "title": "Cascade (Idaho), na głównej ulicy",
-      "by": "Russell Lee, 1941",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Russell_Lee,_On_main_street_of_Cascade,_Idaho,_1941.jpg/1280px-Russell_Lee,_On_main_street_of_Cascade,_Idaho,_1941.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Russell_Lee,_On_main_street_of_Cascade,_Idaho,_1941.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-28",
-      "type": "article",
-      "id": "2026-11-28-rzezba-po-stabilnosci",
-      "lang": "pl",
-      "title": "Rzeźby, które się rozpadają, w warszawskim MSN",
-      "by": "Zuzanna Stempska",
-      "text": "Wystawa „Rzeźba po stabilności” w Muzeum Sztuki Nowoczesnej gromadzi kruche, niszczejące obiekty, które z założenia trudno sprzedać, choć większość ich autorów reprezentują komercyjne galerie. Recenzentka zwraca uwagę na niewidoczną pracę konserwatorów, dzięki której prace w ogóle przetrwają do końca wystawy, i radzi, by zobaczyć je szybko.",
-      "img": "https://magazynszum.pl/wp-content/uploads/2026/11/rzezba-po-stabilnosci-robert-glowacki-003-1440x1080.jpg",
-      "src": "https://magazynszum.pl/noclip-rzezba-po-stabilnosci-w-muzeum-sztuki-nowoczesnej-w-warszawie/",
-      "srcName": "Magazyn SZUM"
-    },
-    {
-      "date": "2026-11-28",
-      "type": "photo",
-      "id": "2026-11-28-wm-11",
-      "title": "Nowy Orlean, wóz na Royal Street w Dzielnicy Francuskiej",
-      "by": "Arnold Genthe, ok. 1923",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Genthe_-_Royal_Street_French_Quarter_New_Orleans_1920s_-_View_With_Wagon.jpg/1280px-Genthe_-_Royal_Street_French_Quarter_New_Orleans_1920s_-_View_With_Wagon.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Genthe_-_Royal_Street_French_Quarter_New_Orleans_1920s_-_View_With_Wagon.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-28",
-      "type": "news",
-      "id": "2026-11-28-ebc-de-cos",
-      "lang": "pl",
-      "title": "Hernández de Cos ma zastąpić Lagarde w EBC",
-      "text": "Przywódcy strefy euro poparli Hiszpana, obecnego szefa BIS, na prezesa Europejskiego Banku Centralnego. Ostatecznie nominacje mają zapaść w grudniu, a Lagarde odchodzi w lutym 2027 roku.",
-      "src": "https://au.finance.yahoo.com/news/eurozone-leaders-back-hern-ndez-141857617.html",
-      "srcName": "Yahoo Finance (Reuters)"
-    },
-    {
-      "date": "2026-11-28",
-      "type": "photo",
-      "id": "2026-11-28-wm-12",
-      "title": "Coney Island, promenada nad oceanem",
-      "by": "Walker Evans, 1929",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Walker_Evans_Boardwalk.jpg/1280px-Walker_Evans_Boardwalk.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Walker_Evans_Boardwalk.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-28",
-      "type": "news",
-      "id": "2026-11-28-trump-iran-zolnierze",
-      "lang": "pl",
-      "title": "Trump bagatelizuje wsparcie Rosji i Chin dla Iranu",
-      "text": "W święto Dziękczynienia prezydent USA rozmawiał z żołnierzami na Bliskim Wschodzie i ocenił, że Moskwa i Pekin są bardzo mało zaangażowane w pomoc Teheranowi. Zapowiedział, że w razie wznowienia nalotów celem będzie górski kompleks atomowy, ale wciąż daje Iranowi szansę na porozumienie.",
-      "src": "https://www.aljazeera.com/news/2026/11/27/trump-downplays-russia-china-support-for-iran-during-talks-with-us-troops",
-      "srcName": "Al Jazeera"
-    },
-    {
-      "date": "2026-11-28",
-      "type": "news",
-      "id": "2026-11-28-lotwa-dron-nato",
-      "lang": "pl",
-      "title": "Dron nad Łotwą, NATO poderwało myśliwce",
-      "text": "Niezidentyfikowany dron na krótko wleciał w nocy w przestrzeń powietrzną Łotwy przy granicy z Rosją, w regionie Ludza ogłoszono alarm. Łotewska armia ostrzega, że podobne incydenty mogą się powtarzać.",
-      "src": "https://tvn24.pl/swiat/dron-w-przestrzeni-powietrznej-lotwy-poderwane-mysliwce-nato-st9360134",
-      "srcName": "TVN24"
     }
   ]
 }
