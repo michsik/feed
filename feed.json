@@ -1,6 +1,346 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "items": [
+    {
+      "id": "2026-12-31-sza-low",
+      "date": "2026-12-31",
+      "type": "video",
+      "kind": "Teledysk",
+      "title": "SZA feat. Travis Scott – „Low”",
+      "by": "reż. Gibson Hazard",
+      "text": "Spóźniony o cztery lata klip do singla z „SOS”: SZA w skórzanym kombinezonie ściga się z Travisem Scottem, przejmuje tonący okręt USS Solana i kończy z miotaczem ognia. Na koniec roku zamyka nim całą erę płyty.",
+      "embed": {
+        "p": "yt",
+        "id": "4kdaKZnRtLQ"
+      },
+      "img": "https://lede-admin.stereogum.com/wp-content/uploads/sites/64/2026/12/SZA.jpg",
+      "src": "https://stereogum.com/2668190/sza-shares-low-video-with-travis-scott/news",
+      "srcName": "Stereogum"
+    },
+    {
+      "date": "2026-12-31",
+      "type": "news",
+      "id": "2026-12-31-noworoczny-rozejm-ruszyl",
+      "lang": "pl",
+      "title": "Ruszył noworoczny rozejm na Ukrainie",
+      "text": "We wtorek o 22:01 czasu polskiego zaczęło obowiązywać 48-godzinne zawieszenie broni na całej Ukrainie i Morzu Czarnym, wynegocjowane z udziałem USA. Równolegle trwa wymiana jeńców – w środę każda ze stron oddała po 350 osób.",
+      "src": "https://www.rp.pl/konflikty-zbrojne/art45702461-rozpoczal-sie-noworoczny-rozejm-miedzy-ukraina-a-rosja-potrwa-48-godzin",
+      "srcName": "Rzeczpospolita"
+    },
+    {
+      "date": "2026-12-31",
+      "type": "photo",
+      "id": "2026-12-31-wm-01",
+      "title": "Bronx: stacja benzynowa przy Tremont Avenue i Dock Street",
+      "by": "Berenice Abbott, 1936",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Gasoline_station,_Tremont_Avenue_and_Dock_Street,_Bronx_(NYPL_b13668355-482811).jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Gasoline_station,_Tremont_Avenue_and_Dock_Street,_Bronx_(NYPL_b13668355-482811).jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "date": "2026-12-31",
+      "type": "article",
+      "id": "2026-12-31-domena-publiczna-2027",
+      "lang": "en",
+      "title": "Co od jutra trafia do domeny publicznej",
+      "text": "1 stycznia w USA uwalniają się dzieła z 1931 roku: „Frankenstein” i „Dracula”, „M – Morderca” Langa, filmy Chaplina i braci Marx, „Fale” Woolf, Babar i Nancy Drew. Do tego nagrania z 1926 roku, w tym Louis Armstrong i pierwszy zarejestrowany głos Binga Crosby’ego.",
+      "src": "https://www.openculture.com/2026/12/whats-entering-the-public-domain-in-2027.html",
+      "srcName": "Open Culture",
+      "img": "https://cdn8.openculture.com/2026/12/29225644/Public-Domain-Day-2027-Montage-CC-BY-4-FINAL-1024x576.png"
+    },
+    {
+      "date": "2026-12-31",
+      "type": "news",
+      "id": "2026-12-31-charkow-krzywy-rog-bez-pradu",
+      "lang": "pl",
+      "title": "Charków i Krzywy Róg bez prądu przed rozejmem",
+      "text": "Rosyjskie uderzenia w energetykę odcięły zasilanie drugiemu co do wielkości miastu Ukrainy i Krzywemu Rogowi, gdzie pod ziemią utknęło ponad 200 górników. Zaatakowany został też Kijów.",
+      "src": "https://rp.pl/konflikty-zbrojne/art45698311-rosjanie-pograzyli-w-ciemnosciach-drugie-najwieksze-miasto-ukrainy",
+      "srcName": "Rzeczpospolita"
+    },
+    {
+      "date": "2026-12-31",
+      "type": "photo",
+      "id": "2026-12-31-wm-02",
+      "title": "Nowy Jork: prycze w noclegowni za siedem centów przy Pell Street",
+      "by": "Jacob Riis, ok. 1889",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/9/98/Bunks_in_a_Seven-Cent_Lodging-House,_Pell_Street.jpeg",
+      "src": "https://commons.wikimedia.org/wiki/File:Bunks_in_a_Seven-Cent_Lodging-House,_Pell_Street.jpeg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "date": "2026-12-31",
+      "type": "news",
+      "id": "2026-12-31-cpn-do-konca-stycznia",
+      "lang": "pl",
+      "title": "Tańsze paliwo jeszcze przez styczeń",
+      "text": "Rząd przedłużył pakiet „Ceny Paliwa Niżej” do końca stycznia: zostaje obniżony VAT i mechanizm cen maksymalnych, ale akcyza wraca do dawnych stawek. Minister energii zapowiada, że diesel będzie tańszy o ok. 1 zł, a benzyna o prawie 90 gr.",
+      "src": "https://www.polsatnews.pl/wiadomosc/2026-12-29/maksymalne-ceny-paliw-rzad-zdecydowal-w-sprawie-programu-po-nowym-roku/",
+      "srcName": "Polsat News"
+    },
+    {
+      "date": "2026-12-31",
+      "type": "article",
+      "id": "2026-12-31-hyperallergic-najostrzejsze-recenzje",
+      "lang": "en",
+      "title": "Najostrzejsze recenzje roku",
+      "text": "Hyperallergic zebrał 25 najbardziej bezlitosnych zdań swoich krytyków z 2026 roku – o wystawach, które rozbrajają polityczny temat, chwiejnych koncepcjach kuratorskich i po prostu złej sztuce.",
+      "src": "https://hyperallergic.com/hyperallergics-most-scathing-reviews-of-2026/",
+      "srcName": "Hyperallergic",
+      "img": "https://storage.ghost.io/c/51/f8/51f871d8-b6be-4a73-b958-0ca4fff0110a/content/images/size/w1200/2026/12/IMG_2355.jpg"
+    },
+    {
+      "date": "2026-12-31",
+      "type": "photo",
+      "id": "2026-12-31-wm-03",
+      "title": "Durham (Karolina Północna): poczekalnia na dworcu autobusowym",
+      "by": "Jack Delano, 1940",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/5/59/JimCrowInDurhamNC.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:JimCrowInDurhamNC.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "id": "2026-12-31-chet-lo-futile",
+      "date": "2026-12-31",
+      "type": "video",
+      "kind": "Film modowy",
+      "title": "Chet Lo – „Futile”",
+      "by": "reż. Valentina Khodnevich",
+      "text": "Krótki, absurdalny film z kolczastymi dzianinami Cheta Lo, w którym tekstura, ruch i przekora ważą więcej niż fabuła. Pochwała chaosu i radości ze sprzeczności, pokazana na NOWNESS.",
+      "embed": {
+        "p": "vimeo",
+        "id": "1094994755"
+      },
+      "dur": 142,
+      "img": "https://www.nowness.com/media/pded1ng0/futile-valentina-khodnevich.jpg",
+      "src": "https://www.nowness.com/films/futile-valentina-khodnevich/",
+      "srcName": "NOWNESS"
+    },
+    {
+      "date": "2026-12-31",
+      "type": "news",
+      "id": "2026-12-31-leverkusen-osiem-ofiar",
+      "lang": "pl",
+      "title": "Leverkusen: osiem ofiar zawalenia bloku",
+      "text": "Spod gruzów czteropiętrowego budynku znaleziono ósmą ofiarę; strażacy sądzą, że nikt więcej nie jest już zaginiony. Prokuratura sprawdza, czy wybuch celowo wywołał 56-letni mieszkaniec.",
+      "src": "https://www.rp.pl/spoleczenstwo/art45698741-tragedia-w-leverkusen-nie-zyje-osiem-osob-prokuratura-bada-sprawe-eksplozji",
+      "srcName": "Rzeczpospolita"
+    },
+    {
+      "date": "2026-12-31",
+      "type": "photo",
+      "id": "2026-12-31-wm-04",
+      "title": "San Francisco: rozkazy wysiedlenia na ceglanym murze obok plakatu schronu",
+      "by": "Dorothea Lange, 1942",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/7/75/San_Francisco,_California._On_a_brick_wall_beside_air_raid_shelter_poster,_exclusion_orders_were_po_._._._-_NARA_-_536018.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:San_Francisco,_California._On_a_brick_wall_beside_air_raid_shelter_poster,_exclusion_orders_were_po_._._._-_NARA_-_536018.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "date": "2026-12-31",
+      "type": "article",
+      "id": "2026-12-31-dezeen-wnetrza-2026",
+      "lang": "en",
+      "title": "Dziesięć najlepszych domowych wnętrz 2026",
+      "text": "Dezeen wybrał mieszkania projektowane z myślą, a nie z przepychem: od ciągle zmieniającego się loftu Sabine Marcelis w Rotterdamie z trzymetrową lampą lawową po nadmorski dom w Hiszpanii odnowiony dla potomka XIX-wiecznego żeglarza.",
+      "src": "https://www.dezeen.com/2026/12/19/top-home-interiors-2026-review/",
+      "srcName": "Dezeen",
+      "img": "https://static-2026.dezeen.com/uploads/2026/12/sabine-marcelis-home-rotterdam-sq.jpg"
+    },
+    {
+      "date": "2026-12-31",
+      "type": "news",
+      "id": "2026-12-31-trump-cierpliwosc-wobec-kuby",
+      "lang": "pl",
+      "title": "Trump: cierpliwość wobec Kuby się kończy",
+      "text": "Po spotkaniu z przywódcami koalicji Tarcza Ameryk prezydent USA ostrzegł Hawanę i zapowiedział „wolną Kubę”, a Marco Rubio prowadzi rozmowy z kubańską stroną. Brazylia i Meksyk krytykują amerykański atak jako złamanie prawa międzynarodowego.",
+      "src": "https://wiadomosci.onet.pl/swiat/trump-ostrzega-kube-rubio-negocjuje-nigdy-nie-bedziemy-przepraszac/qr1q9zy",
+      "srcName": "Onet"
+    },
+    {
+      "date": "2026-12-31",
+      "type": "photo",
+      "id": "2026-12-31-wm-05",
+      "title": "Nowy Jork: włoski sklep spożywczy braci Ronga",
+      "by": "Marjory Collins, 1942",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/1/17/Italian_grocery_store_owned_by_the_Ronga_brothers_8d12275v.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Italian_grocery_store_owned_by_the_Ronga_brothers_8d12275v.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "date": "2026-12-31",
+      "type": "news",
+      "id": "2026-12-31-rpo-manowska-tk",
+      "lang": "pl",
+      "title": "RPO podważa wniosek Manowskiej w TK",
+      "text": "Rzeczniczka praw obywatelskich chce, by Trybunał zbadał, czy Małgorzata Manowska mogła w 2021 r. skutecznie zaskarżyć ustawę o dostępie do informacji publicznej. Powołuje się na unieważnienie uchwały KRS, na podstawie której została sędzią SN.",
+      "src": "https://www.polsatnews.pl/wiadomosc/2026-12-29/rpo-zwrocila-sie-do-trybunalu-powraca-sprawa-statusu-manowskiej/",
+      "srcName": "Polsat News"
+    },
+    {
+      "date": "2026-12-31",
+      "type": "article",
+      "id": "2026-12-31-dwutygodnik-piesni-z-bosni",
+      "lang": "pl",
+      "title": "Bośniackie pieśni spod Bolesławca",
+      "text": "Jan Błaszczak jedzie do Ołoboku, gdzie potomkowie reemigrantów z Bośni, przybyłych w 1946 roku, wskrzeszają jugosłowiańskie pieśni ludowe. To opowieść o tym, jak muzyka przetrwała ze słuchu i jak zmieniały ją konkursy i polityka.",
+      "src": "https://www.dwutygodnik.com/artykul/12830-weselcie-sie-lub-radujcie.html",
+      "srcName": "Dwutygodnik"
+    },
+    {
+      "date": "2026-12-31",
+      "type": "photo",
+      "id": "2026-12-31-wm-06",
+      "title": "Chaplin (Wirginia Zachodnia): górnicze miasteczko",
+      "by": "Marion Post Wolcott, 1938",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/1/18/Chaplin_West_Virginia_1938.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Chaplin_West_Virginia_1938.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "id": "2026-12-31-solange-losing-you",
+      "date": "2026-12-31",
+      "type": "video",
+      "kind": "Teledysk · klasyka",
+      "title": "Solange – „Losing You”",
+      "by": "reż. Melina Matsoukas",
+      "text": "Solange tańczy w kuchniach, zakładach fryzjerskich i taksówkach kapsztadzkiej dzielnicy Langa, w towarzystwie elegantów z ruchu La Sape. Swobodny, niemal dokumentalny klip z 2012 roku to jedna z najbardziej stylowych prac Matsoukas.",
+      "embed": {
+        "p": "yt",
+        "id": "Hy9W_mrY_Vk"
+      },
+      "img": "https://i.ytimg.com/vi/Hy9W_mrY_Vk/hqdefault.jpg",
+      "src": "https://en.wikipedia.org/wiki/Losing_You_(Solange_song)",
+      "srcName": "Wikipedia"
+    },
+    {
+      "date": "2026-12-31",
+      "type": "news",
+      "id": "2026-12-31-zloty-slabnie-dolar",
+      "lang": "pl",
+      "title": "Dolar najmocniejszy od dekady, złoty słabnie",
+      "text": "Amerykańska waluta zmierza po najlepszy rok od ponad dziesięciu lat, napędzana podwyżkami stóp Fed. W 2026 r. złoty stracił ok. 5 proc. wobec euro i prawie 14 proc. wobec dolara.",
+      "src": "https://tvn24.pl/biznes/pieniadze/zloty-slabnie-dolar-blisko-najlepszego-wyniku-od-dekady-st9410290",
+      "srcName": "TVN24"
+    },
+    {
+      "date": "2026-12-31",
+      "type": "photo",
+      "id": "2026-12-31-wm-07",
+      "title": "Manhattan: transatlantyk „Normandie” przy nabrzeżu 88",
+      "by": "Berenice Abbott, ok. 1936",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Normandie,_North_River,_Manhattan,_from_Pier_88,_French_Line,_Manhattan_(NYPL_b13668355-482604).jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Normandie,_North_River,_Manhattan,_from_Pier_88,_French_Line,_Manhattan_(NYPL_b13668355-482604).jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "date": "2026-12-31",
+      "type": "article",
+      "id": "2026-12-31-siedem-cudow-swiata",
+      "lang": "en",
+      "title": "Jak wyglądało siedem cudów świata",
+      "text": "Colin Marshall pokazuje rekonstrukcje 3D starożytnych cudów i przypomina, że wszystkie stały jednocześnie najwyżej przez około pół wieku. Do dziś przetrwała tylko piramida w Gizie, a istnienie wiszących ogrodów pozostaje niepewne.",
+      "src": "https://www.openculture.com/2026/12/what-happened-to-the-seven-wonders-of-the-ancient-world.html",
+      "srcName": "Open Culture",
+      "img": "https://cdn8.openculture.com/2026/12/28223618/Screenshot-2026-12-28-at-10.48.20-PM-1024x603.png"
+    },
+    {
+      "date": "2026-12-31",
+      "type": "news",
+      "id": "2026-12-31-mozambik-atak-na-kosciol",
+      "lang": "pl",
+      "title": "Atak na kościół w Mozambiku",
+      "text": "Uzbrojeni napastnicy zaatakowali nabożeństwo w wiosce Manlia na północy kraju; według Reutersa zginęło co najmniej 34 osoby, a dziesiątki uprowadzono. Do ataku miało się przyznać Państwo Islamskie.",
+      "src": "https://www.rmf24.pl/fakty/swiat/news-krwawy-atak-na-kosciol-w-mozambiku-dziesiatki-ofiar-smiertel,nIdn,1032119",
+      "srcName": "RMF24"
+    },
+    {
+      "date": "2026-12-31",
+      "type": "photo",
+      "id": "2026-12-31-wm-08",
+      "title": "Chicago: bluesman Lonnie Johnson",
+      "by": "Russell Lee, 1941",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/8/8f/LonnieJohnsonByRussellLee1941Crop.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:LonnieJohnsonByRussellLee1941Crop.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "date": "2026-12-31",
+      "type": "news",
+      "id": "2026-12-31-huti-saudyjskie-porty",
+      "lang": "pl",
+      "title": "Huti każą ewakuować saudyjskie porty",
+      "text": "Wspierani przez Iran rebelianci z Jemenu wezwali do natychmiastowej ewakuacji siedmiu portów Arabii Saudyjskiej nad Morzem Czerwonym, w tym Dżuddy i Janbu. Twierdzą, że w ubiegłym tygodniu naloty koalicji zabiły w Jemenie 65 osób.",
+      "src": "https://www.rp.pl/przeglad-wydarzen-z-nocy/art45698101-krzywy-rog-bez-pradu-po-ataku-rosji-huti-wzywaja-do-ewakuacji-saudyjskich-portow",
+      "srcName": "Rzeczpospolita"
+    },
+    {
+      "date": "2026-12-31",
+      "type": "article",
+      "id": "2026-12-31-dwutygodnik-szara-strefa-opieki",
+      "lang": "pl",
+      "title": "25 zł za godzinę, bez umowy",
+      "text": "Joanna Mikulska, autorka książki o szarej strefie usług opiekuńczych, opowiada o sprzątaczkach i opiekunkach osób starszych pracujących na czarno, często Ukrainkach. Przekonuje, że państwo powinno uregulować tę pracę tak jak zatrudnianie niań.",
+      "src": "https://www.dwutygodnik.com/artykul/12820-25-zl-za-godzine-bez-umowy.html",
+      "srcName": "Dwutygodnik"
+    },
+    {
+      "date": "2026-12-31",
+      "type": "photo",
+      "id": "2026-12-31-wm-09",
+      "title": "Hayward (Kalifornia): rodzina Mochida czeka na wysiedlenie",
+      "by": "Dorothea Lange, 1942",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/0/02/Photograph_of_Members_of_the_Mochida_Family_Awaiting_Evacuation_-_NARA_-_537505.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Photograph_of_Members_of_the_Mochida_Family_Awaiting_Evacuation_-_NARA_-_537505.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "id": "2026-12-31-green-day-boulevard",
+      "date": "2026-12-31",
+      "type": "video",
+      "kind": "Teledysk · nagroda",
+      "title": "Green Day – „Boulevard of Broken Dreams”",
+      "by": "reż. Samuel Bayer",
+      "text": "Trzech muzyków wlecze się pustą autostradą po zepsuciu auta, a Bayer zamienia to w wyblakłą balladę o samotności. Klip zgarnął sześć statuetek MTV VMA 2005, w tym za teledysk roku i reżyserię.",
+      "embed": {
+        "p": "yt",
+        "id": "Soa3gO7tL-c"
+      },
+      "img": "https://i.ytimg.com/vi/Soa3gO7tL-c/hqdefault.jpg",
+      "src": "https://en.wikipedia.org/wiki/Boulevard_of_Broken_Dreams_(Green_Day_song)",
+      "srcName": "Wikipedia"
+    },
+    {
+      "date": "2026-12-31",
+      "type": "news",
+      "id": "2026-12-31-fico-u-putina",
+      "lang": "pl",
+      "title": "Fico u Putina, Kreml: wizyta prywatna",
+      "text": "Premier Słowacji rozmawiał z Putinem w Moskwie przez dwie godziny i wezwał UE do natychmiastowych rozmów z Rosją. Kancelaria prezydenta Pellegriniego nie była uprzedzona o wyjeździe, a opozycja ostro go krytykuje.",
+      "src": "https://www.rp.pl/polityka/art45692961-kreml-wizyta-roberta-ficy-w-moskwie-byla-prywatna",
+      "srcName": "Rzeczpospolita"
+    },
+    {
+      "date": "2026-12-31",
+      "type": "photo",
+      "id": "2026-12-31-wm-10",
+      "title": "Nowy Jork: kucharz lepi ravioli w restauracji Marcobi",
+      "by": "Marjory Collins, 1942",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Cook_making_ravioli_in_Marcobi%27s_restaurant_8d12279v.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Cook_making_ravioli_in_Marcobi%27s_restaurant_8d12279v.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "date": "2026-12-31",
+      "type": "article",
+      "id": "2026-12-31-hyperallergic-art-world-wrapped",
+      "lang": "en",
+      "title": "Świat sztuki 2026 w wersji „Wrapped”",
+      "text": "Hyperallergic po raz trzeci parodiuje streamingowe podsumowania roku: quiz o „wieku w świecie sztuki”, top pięć modnych słówek z artspeaku i teoria, że Hansów Ulrichów Obristów jest więcej niż jeden.",
+      "src": "https://hyperallergic.com/hyperallergics-2026-art-world-wrapped/",
+      "srcName": "Hyperallergic",
+      "img": "https://storage.ghost.io/c/51/f8/51f871d8-b6be-4a73-b958-0ca4fff0110a/content/images/2026/12/Art-World-Wrapped-2026-2.png"
+    },
     {
       "id": "2026-12-30-prada-simple-stories",
       "date": "2026-12-30",
@@ -9901,746 +10241,6 @@
       "img": "https://dwutygodnik-storage.s3.eu-central-1.amazonaws.com/prod/public/media/uploads/1795802839528-MagorzataMycekzGrandPrix47.BiennaleBielskaJesien2025.jpg",
       "src": "https://www.dwutygodnik.com/artykul/12790-lepka-farba-owady-i-wydzieliny.html",
       "srcName": "Dwutygodnik"
-    },
-    {
-      "date": "2026-12-01",
-      "type": "video",
-      "id": "2026-12-01-jungle-heavy-on-my-soul",
-      "kind": "Teledysk",
-      "title": "Jungle – „Heavy On My Soul”",
-      "by": "reż. J Lloyd i Charlie Di Placido",
-      "text": "Kolejny rozdział taneczno-filmowego cyklu do albumu „SUNSHINE”: od samotnej postaci w białym pokoju przechodzimy na mokrą od deszczu nocną ulicę, gdzie jeden tancerz sunie po asfalcie w świetle latarni. Lloyd-Watson i Di Placido znów pokazują, że do wielkiego efektu wystarczy ruch ciała i jedno dobrze wybrane miejsce.",
-      "embed": {
-        "p": "yt",
-        "id": "JGQvHrTMQhg"
-      },
-      "img": "https://neonmusic.co.uk/wp-content/uploads/2026/11/will-west-jungle-heavy-on-my-soul-music-video.webp",
-      "src": "https://neonmusic.co.uk/jungle-heavy-on-my-soul-meaning",
-      "srcName": "Neon Music"
-    },
-    {
-      "date": "2026-12-01",
-      "type": "news",
-      "id": "2026-12-01-weta-aborcja-praworzadnosc",
-      "lang": "pl",
-      "title": "Nawrocki zawetował ustawy aborcyjne i praworządnościową",
-      "text": "Prezydent odrzucił dwie ustawy liberalizujące przepisy o aborcji – o częściowej dekryminalizacji pomocy oraz o dopuszczeniu przerwania ciąży przy ciężkich wadach płodu. Zawetował też ustawę, która miała unieważnić uchwały KRS z lat 2018–2026 dotyczące powołań sędziów.",
-      "src": "https://tvn24.pl/polska/prezydent-karol-nawrocki-zdecydowal-w-sprawie-ustaw-aborcyjnych-st9364035",
-      "srcName": "TVN24"
-    },
-    {
-      "date": "2026-12-01",
-      "type": "photo",
-      "id": "2026-12-01-wm-01",
-      "title": "Paryż, Rue Saint-Christophe na wyspie Cité",
-      "by": "Charles Marville, ok. 1853–70",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Charles_Marville,_Rue_Saint-Christophe,_ca._1853%E2%80%9370.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Charles_Marville,_Rue_Saint-Christophe,_ca._1853%E2%80%9370.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-12-01",
-      "type": "article",
-      "id": "2026-12-01-book-of-miracles",
-      "lang": "en",
-      "title": "Omens and wonders in the 16th-century Book of Miracles",
-      "by": "Kate Mothes",
-      "text": "A hand-painted album from 1550s Augsburg, rediscovered only in 2007, fills nearly 170 pages with comets, dragons, multiple suns, floods and biblical disasters. The volume, attributed to the workshops of Hans Burgkmair the Younger and Heinrich Vogtherr the Younger, is heading to auction at Christie's with an estimate above 1.3 million dollars.",
-      "img": "https://www.thisiscolossal.com/wp-content/uploads/2026/11/miracles-1.jpg",
-      "src": "https://www.thisiscolossal.com/2026/11/the-book-of-miracles-augsburger-wunderzeichenbuch/",
-      "srcName": "Colossal"
-    },
-    {
-      "date": "2026-12-01",
-      "type": "photo",
-      "id": "2026-12-01-wm-02",
-      "title": "Paryż, Rue Chanoinesse od Rue des Chantres",
-      "by": "Charles Marville, ok. 1853–70",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Charles_Marville,_Rue_Chanoinesse,_de_la_rue_des_Chantres,_ca._1853%E2%80%9370.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Charles_Marville,_Rue_Chanoinesse,_de_la_rue_des_Chantres,_ca._1853%E2%80%9370.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-12-01",
-      "type": "news",
-      "id": "2026-12-01-estonia-zamyka-granice",
-      "lang": "pl",
-      "title": "Estonia zamknęła drogowe przejścia graniczne z Rosją",
-      "text": "Od wieczora 30 listopada stoi ruch na pięciu przejściach, m.in. w Narwie i Koidula; Tallin powołuje się na sabotaż, naruszenia granicy i działania rosyjskiego wywiadu. Ograniczenia mają być zweryfikowane po pół roku, a kolejowy transport towarów trwa dalej.",
-      "src": "https://tvn24.pl/biznes/ze-swiata/estonia-zamyka-granice-z-rosja-tallin-wskazuje-na-wzgledy-bezpieczenstwa-st9365201",
-      "srcName": "TVN24"
-    },
-    {
-      "date": "2026-12-01",
-      "type": "photo",
-      "id": "2026-12-01-wm-03",
-      "title": "Paryż, witryna z manekinami, Avenue des Gobelins",
-      "by": "Eugène Atget, 1927",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/8/80/Eug%C3%A8ne_Atget,_Avenue_des_Gobelins,_1927.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Eug%C3%A8ne_Atget,_Avenue_des_Gobelins,_1927.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-12-01",
-      "type": "article",
-      "id": "2026-12-01-old-movie-stunts",
-      "lang": "en",
-      "title": "How old movies pulled off their stunts",
-      "by": "Colin Marshall",
-      "text": "A new video from the Lost in Time channel reverse-engineers classic screen tricks, from Keaton and Lloyd's carefully engineered falls to a 1937 transformation done with nothing but red makeup and a coloured filter. It also shows how Disney used forced perspective to put a full-sized man among leprechauns in Darby O'Gill.",
-      "img": "https://cdn8.openculture.com/2026/11/29222748/images-12.jpeg",
-      "src": "https://www.openculture.com/2026/11/the-genius-secrets-behind-old-movie-stunts.html",
-      "srcName": "Open Culture"
-    },
-    {
-      "date": "2026-12-01",
-      "type": "news",
-      "id": "2026-12-01-tk-pensje-nbp",
-      "lang": "pl",
-      "title": "Trybunał wypłacił pensje mimo blokady w NBP",
-      "text": "Choć Narodowy Bank Polski wstrzymał obsługę części rachunków TK, pracownicy dostali wynagrodzenia, a kontrahenci zapłatę. Sędziowie zapowiadają zawiadomienie do prokuratury wobec członków zarządu NBP.",
-      "src": "https://tvn24.pl/polska/finansowanie-trybunalu-konstytucyjnego-przelewy-z-wynagrodzeniami-wykonane-jest-zapowiedz-zawiadomienia-do-prokuratury-st9365266",
-      "srcName": "TVN24"
-    },
-    {
-      "date": "2026-12-01",
-      "type": "photo",
-      "id": "2026-12-01-wm-04",
-      "title": "Paryż, jarmark Fête Vaugirard z kioskiem",
-      "by": "Eugène Atget, 1925",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/0/01/Eug%C3%A8ne_Atget,_F%C3%AAte_Vaugirard_(Street_Fair_and_Kiosk),_1925.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Eug%C3%A8ne_Atget,_F%C3%AAte_Vaugirard_(Street_Fair_and_Kiosk),_1925.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-12-01",
-      "type": "video",
-      "id": "2026-12-01-bottega-veneta-campana",
-      "kind": "Film modowy",
-      "title": "Bottega Veneta – „Campana” (kampania jesień 2025)",
-      "by": "reż. Jack Davison",
-      "text": "Fotograf i reżyser Jack Davison zamknął filmem „Campana” trzymiesięczną serię kampanii Bottega Veneta, przygotowującą grunt pod debiut nowej dyrektorki kreatywnej Louise Trotter. Powściągliwe, eleganckie kadry stawiają w centrum rzemiosło domu i jego ikoniczne torby, a w kampanii pojawiają się m.in. Julianne Moore, Vicky Krieps i Lauren Hutton.",
-      "embed": {
-        "p": "vimeo",
-        "id": "1117067360"
-      },
-      "dur": 90,
-      "img": "https://theimpression.com/wp-content/uploads/2025/09/bottega-veneta-campana-fall-2025-ad-campaign-the-impression-header-scaled.jpg",
-      "src": "https://theimpression.com/bottega-veneta-campana-fall-2025-ad-campaign-review/",
-      "srcName": "The Impression"
-    },
-    {
-      "date": "2026-12-01",
-      "type": "news",
-      "id": "2026-12-01-sanchez-rezygnuje",
-      "lang": "pl",
-      "title": "Pedro Sánchez odchodzi z kierownictwa PSOE",
-      "text": "Po przegranych wyborach, w których większość zdobyły Partia Ludowa i Vox, ustępujący premier Hiszpanii rezygnuje z funkcji szefa socjalistów. Zapowiedział też, że nie obejmie mandatu w parlamencie.",
-      "src": "https://tvn24.pl/swiat/hiszpania-pedro-sanchez-rezygnuje-z-funkcji-w-partii-po-przegranych-wyborach-parlamentarnych-st9364481",
-      "srcName": "TVN24"
-    },
-    {
-      "date": "2026-12-01",
-      "type": "photo",
-      "id": "2026-12-01-wm-05",
-      "title": "Manhattan, zaułek Charles Lane",
-      "by": "Berenice Abbott, 1938",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Charles_Lane,_between_West_and_Washington_Streets,_Manhattan_(NYPL_b13668355-482711).jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Charles_Lane,_between_West_and_Washington_Streets,_Manhattan_(NYPL_b13668355-482711).jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-12-01",
-      "type": "article",
-      "id": "2026-12-01-energy-of-thought",
-      "lang": "en",
-      "title": "The energy of thought",
-      "by": "David Colaço & Philipp Haueis",
-      "text": "Two philosophers of science argue that our many models of the mind, from computer analogies to predictive processing, leave out metabolism: the work of fuelling, maintaining and cleaning the brain. Ignoring these biological constraints, they say, risks turning theories of cognition into abstractions cut loose from the living body.",
-      "img": "https://images.aeonmedia.co/images/c26f206d-2e06-4e5b-8156-0d964a42cffc/essay-main-gettyimages-2247445825.jpg?width=1200&quality=75&format=jpeg",
-      "src": "https://aeon.co/essays/all-our-models-of-how-the-mind-functions-are-missing-something",
-      "srcName": "Aeon"
-    },
-    {
-      "date": "2026-12-01",
-      "type": "photo",
-      "id": "2026-12-01-wm-06",
-      "title": "Manhattan, Wall Street i East River z dachu Irving Trust",
-      "by": "Berenice Abbott, 1938",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Wall_Street,_showing_East_River_from_roof_of_Irving_Trust_building,_Manhattan_(NYPL_b13668355-482666).jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Wall_Street,_showing_East_River_from_roof_of_Irving_Trust_building,_Manhattan_(NYPL_b13668355-482666).jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-12-01",
-      "type": "news",
-      "id": "2026-12-01-safe-polska-drugi-nabor",
-      "lang": "pl",
-      "title": "Polska nie sięgnie po drugą transzę SAFE",
-      "text": "Według RMF FM Warszawa poinformowała Komisję Europejską, że nie będzie wnioskować o dodatkowe pieniądze z unijnego programu pożyczek obronnych. W pierwszym naborze Polska dostała 43,7 mld euro – najwięcej ze wszystkich państw.",
-      "src": "https://www.rmf24.pl/fakty/swiat/news-polska-nie-wezmie-udzialu-w-drugim-naborze-safe-ustalenia-rm,nIdn,1028284",
-      "srcName": "RMF24"
-    },
-    {
-      "date": "2026-12-01",
-      "type": "photo",
-      "id": "2026-12-01-wm-07",
-      "title": "Hayward (Kalifornia), kiosk z gazetami o upadku Bataanu",
-      "by": "Dorothea Lange, 1942",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Hayward,_California._As_Bataan_fell,_as_recorded_in_these_newspapers_of_April_9,_1942,_evacuation_o_._._._-_NARA_-_536016.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Hayward,_California._As_Bataan_fell,_as_recorded_in_these_newspapers_of_April_9,_1942,_evacuation_o_._._._-_NARA_-_536016.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-12-01",
-      "type": "article",
-      "id": "2026-12-01-african-cities-sinking",
-      "lang": "en",
-      "title": "Lagos and Alexandria are sinking faster than predicted",
-      "by": "Amy Peacock",
-      "text": "Satellite radar data from 20 African coastal cities shows Alexandria subsiding about six millimetres a year and Lagos about five, faster than the UN climate panel estimated. The researchers point to human causes such as groundwater pumping as the likely driver.",
-      "img": "https://static-2026.dezeen.com/uploads/2026/11/africa-cities-sinking-research_dezeen_2364_col_3.jpg",
-      "src": "https://www.dezeen.com/2026/11/30/lagos-alexandria-africa-cities-sinking-research/",
-      "srcName": "Dezeen"
-    },
-    {
-      "date": "2026-12-01",
-      "type": "news",
-      "id": "2026-12-01-kim-jong-un-chiny",
-      "lang": "pl",
-      "title": "Kim Dzong Un z pierwszą wizytą państwową w Chinach",
-      "text": "Przywódca Korei Północnej pojechał swoim pociągiem do Pekinu na zaproszenie Xi Jinpinga; to jego pierwsza formalna wizyta państwowa w ChRL. Spotkanie odbywa się na dwa tygodnie przed szczytem G20, na którym Xi ma rozmawiać z Donaldem Trumpem.",
-      "src": "https://www.koreajoongangdaily.com/korea/kim-jonguns-private-train-crosses-border-into-china-for-state-visit-report/12998908",
-      "srcName": "Korea JoongAng Daily"
-    },
-    {
-      "date": "2026-12-01",
-      "type": "photo",
-      "id": "2026-12-01-wm-08",
-      "title": "Teksas, opuszczona farma dzierżawcy w Panhandle",
-      "by": "Dorothea Lange, 1938",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Tenantless_farm_Texas_panhandle_1938.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Tenantless_farm_Texas_panhandle_1938.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-12-01",
-      "type": "video",
-      "id": "2026-12-01-bjork-its-oh-so-quiet",
-      "kind": "Teledysk · klasyka",
-      "title": "Björk – „It's Oh So Quiet”",
-      "by": "reż. Spike Jonze",
-      "text": "Spike Jonze zamienił zwykłą ulicę w San Fernando Valley w hollywoodzki musical rodem z „Parasolek z Cherbourga” – zwrotki toczą się w zwolnionym, sennym tempie, a na refrenie cała okolica rusza do tańca razem z Björk. Klip z 1995 roku zdobył statuetkę MTV VMA za choreografię i do dziś uchodzi za jeden z najradośniejszych teledysków lat 90.",
-      "embed": {
-        "p": "yt",
-        "id": "htobTBlCvUU"
-      },
-      "dur": 240,
-      "img": "https://i.ytimg.com/vi/htobTBlCvUU/hqdefault.jpg",
-      "src": "https://faroutmagazine.co.uk/spike-jonze-8-best-music-videos/",
-      "srcName": "Far Out Magazine"
-    },
-    {
-      "date": "2026-12-01",
-      "type": "news",
-      "id": "2026-12-01-gaza-sily-stabilizacyjne",
-      "lang": "pl",
-      "title": "Izrael zgodził się na pilotaż sił stabilizacyjnych w Gazie",
-      "text": "Rząd Izraela zatwierdził wejście pierwszego kontyngentu międzynarodowych sił ISF, które mają rozbrajać Hamas; przeciw głosował tylko Itamar Ben-Gwir. Na początek ok. 200 żołnierzy m.in. z Ugandy i Maroka ma działać w strefie wokół Rafah.",
-      "src": "https://www.aljazeera.com/news/2026/11/30/israel-approves-pilot-entry-of-foreign-force-in-gaza-for-disarming-hamas",
-      "srcName": "Al Jazeera"
-    },
-    {
-      "date": "2026-12-01",
-      "type": "photo",
-      "id": "2026-12-01-wm-09",
-      "title": "Omar (Wirginia Zachodnia), osada górnicza",
-      "by": "Ben Shahn, 1935",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Omar,_mining_town,_West_Virginia,_1935._(3110588002).jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Omar,_mining_town,_West_Virginia,_1935._(3110588002).jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-12-01",
-      "type": "article",
-      "id": "2026-12-01-young-barbican-fluoro",
-      "lang": "en",
-      "title": "A neo-kitsch makeover for Young Barbican",
-      "by": "Paul Moore",
-      "text": "The agency Fluoro has rebranded the Barbican's cheap-ticket scheme for 16 to 29 year olds with oversaturated colours and loud, kitschy graphics. The campaign is built around real young regulars and a film that turns the brutalist complex into a welcoming everyday hangout.",
-      "img": "https://m.itsnicethat.com/original_images/fluoro-young-barnican-graphic-design-itsnicethat-9.png?class=w1440",
-      "src": "https://www.itsnicethat.com/articles/fluoro-young-barbican-graphic-design-project-301126",
-      "srcName": "It's Nice That"
-    },
-    {
-      "date": "2026-12-01",
-      "type": "photo",
-      "id": "2026-12-01-wm-10",
-      "title": "Lincoln (Nebraska), tablica „40 dni bez ofiar wypadków”",
-      "by": "John Vachon, 1942",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/8/82/40_days_Lincoln,_Nebraska.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:40_days_Lincoln,_Nebraska.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-12-01",
-      "type": "news",
-      "id": "2026-12-01-trzesienie-meksyk",
-      "lang": "pl",
-      "title": "Silne trzęsienie ziemi w południowym Meksyku",
-      "text": "Wstrząs o magnitudzie 6,8 nawiedził stan Chiapas; ognisko leżało na głębokości 145 km. W stolicy zawyły syreny, na chwilę wstrzymano metro, a Pemex prewencyjnie zamknął rafinerię w Salina Cruz.",
-      "src": "https://tvn24.pl/tvnmeteo/swiat/trzesienie-ziemi-w-meksyku-produkty-spadaly-z-polek-sklepowych-na-ziemie-nagranie-st9365190",
-      "srcName": "TVN24"
-    },
-    {
-      "date": "2026-12-01",
-      "type": "photo",
-      "id": "2026-12-01-wm-11",
-      "title": "Capels (Wirginia Zachodnia), osada z szybem kopalni węgla",
-      "by": "Marion Post Wolcott, 1938",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Capels-coal-tipple-wv1.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Capels-coal-tipple-wv1.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-12-01",
-      "type": "article",
-      "id": "2026-12-01-fluder-nowy-zloty",
-      "lang": "pl",
-      "title": "Kiosk z boginką od mokrych włosów",
-      "by": "Magazyn SZUM",
-      "text": "Joanna Fluder zamieniła warszawski kiosk NOWY ZŁOTY w kapliczkę uzdrawiania, w której króluje figura z gałęzi i papier-mâché z drucianymi włosami odprowadzającymi łzy. Wokół niej stoją hybrydowe stworki z wyrzuconego przez morze drewna, a ludowa wotywność miesza się z językiem reklam kosmetyków.",
-      "img": "https://magazynszum.pl/wp-content/uploads/2026/11/nz-dokumentacja-171026-fot-jerzywypych-0022-1440x960.jpg",
-      "src": "https://magazynszum.pl/wiecznie-mokre-wlosy-joanny-fluder-w-nowym-zlotym/",
-      "srcName": "Magazyn SZUM"
-    },
-    {
-      "date": "2026-12-01",
-      "type": "news",
-      "id": "2026-12-01-dron-polska-misja-medyczna",
-      "lang": "pl",
-      "title": "Rosyjski dron zniszczył auto Polskiej Misji Medycznej w Charkowie",
-      "text": "Oznakowany humanitarnie samochód, służący jako mobilna przychodnia dla przyfrontowych wsi, został trafiony na parkingu; nikogo w nim nie było. PMM zbiera pieniądze na nowy pojazd.",
-      "src": "https://www.rmf24.pl/fakty/swiat/news-rosyjski-dron-uderzyl-w-samochod-polskiej-misji-medycznej-dr,nIdn,1028253",
-      "srcName": "RMF24"
-    },
-    {
-      "date": "2026-12-01",
-      "type": "photo",
-      "id": "2026-12-01-wm-12",
-      "title": "Londyn, uliczni handlarze drobiazgami",
-      "by": "John Thomson, 1877",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/9/93/Dealers_in_Fancy-Ware_(5933982435).jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Dealers_in_Fancy-Ware_(5933982435).jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-12-01",
-      "type": "video",
-      "id": "2026-12-01-asap-rocky-helicopter",
-      "kind": "Teledysk · nagroda",
-      "title": "A$AP Rocky – „HELICOPTER”",
-      "by": "reż. Dan Streit (Somesuch / Grin Machine)",
-      "text": "Zwycięzca kategorii Best Hip Hop / Grime / Rap Video – International na UK Music Video Awards 2026: nocna, chaotyczna ucieczka Rocky'ego przed służbami po mieście wyjętym jak z gry GTA. Streit łączy prawdziwe zdjęcia z wolumetrycznymi skanami i gaussian splattingiem, a raper zawisa nad miastem uczepiony helikoptera.",
-      "embed": {
-        "p": "yt",
-        "id": "g1-46Nu3HxQ"
-      },
-      "dur": 188,
-      "img": "https://admin.promonews.tv/sites/default/files/styles/bmvd_list/public/AsAP%20Rocky%20%27Helicopter%27%20by%20Dan%20Streit.png?itok=wVs_uiqa",
-      "src": "https://www.promonews.tv/videos/2026/01/13/aap-rocky-helicopter-dan-streit/93692",
-      "srcName": "Promonews"
-    },
-    {
-      "date": "2026-12-01",
-      "type": "news",
-      "id": "2026-12-01-wielka-brytania-cyberatak-ai",
-      "lang": "pl",
-      "title": "Cyberatak na brytyjski resort pracy i emerytur",
-      "text": "Premier Andy Burnham przyznał przed komisją Izby Gmin, że atakujący mogli użyć narzędzi sztucznej inteligencji. Miliony osób nie mogą korzystać z usług online dotyczących zasiłków i emerytur, choć wypłaty – jak zapewnia ministerstwo – trwają.",
-      "src": "https://tvn24.pl/biznes/tech/premier-byl-to-atak-z-pomoca-sztucznej-inteligencji-st9365557",
-      "srcName": "TVN24"
-    },
-    {
-      "date": "2026-12-01",
-      "type": "article",
-      "id": "2026-12-01-mcdonagh-dziki-kon",
-      "lang": "pl",
-      "title": "Agenci CIA na Wyspie Wielkanocnej",
-      "by": "Paweł Mossakowski",
-      "text": "Nowy film Martina McDonagha wysyła dwóch agentów CIA, granych przez Johna Malkovicha i Sama Rockwella, na urlop wśród posągów moai tuż przed zamachem Pinocheta w 1973 roku. Recenzent chwali zgrabne połączenie komedii, thrillera, westernu i egzystencjalnego dramatu, którego spoiwem jest rola Malkovicha.",
-      "img": "https://kulturaliberalna.pl/wp-content/uploads/2026/11/3840px-Easter_Island_5.jpg",
-      "src": "https://kulturaliberalna.pl/2026/12/01/agenci-na-wakacjach-recenzja-filmu-dziki-kon-dziewiec-w-rezyserii-martina-mcdonagha/",
-      "srcName": "Kultura Liberalna"
-    },
-    {
-      "date": "2026-11-30",
-      "type": "video",
-      "id": "2026-11-30-glaive-asheghanistan",
-      "kind": "Teledysk",
-      "title": "glaive – „Asheghanistan”",
-      "by": "reż. Fleming Mason",
-      "text": "Banda wesołych, uzbrojonych dzieciaków z prowincji szykuje się do napadu na dom, a sielankowa zabawa na wsi powoli przechodzi w coś znacznie mroczniejszego. Nakręcony na Litwie, stylowy i kinowy dramat Fleminga Masona.",
-      "embed": {
-        "p": "yt",
-        "id": "9JAbdGALaNU"
-      },
-      "img": "https://admin.promonews.tv/sites/default/files/styles/bmvd_list/public/webform/Sequence%2004.00_00_08_13.png_comp.png?itok=ACJ0PtaV",
-      "src": "https://www.promonews.tv/videos/2026/11/12/glaive-asheghanistan-fleming-mason/96887",
-      "srcName": "Promonews"
-    },
-    {
-      "date": "2026-11-30",
-      "type": "photo",
-      "id": "2026-11-30-wm-01",
-      "title": "Nocny klub Hurricane, Nowy Jork – Duke Ellington",
-      "by": "Gordon Parks, 1943",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Duke_Ellington_at_the_Hurricane_Club_1943.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Duke_Ellington_at_the_Hurricane_Club_1943.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-30",
-      "type": "news",
-      "id": "2026-11-30-hiszpania-wybory-prawica",
-      "lang": "pl",
-      "title": "Prawica wygrywa przedterminowe wybory w Hiszpanii",
-      "text": "Według częściowych wyników niedzielnych wyborów Partia Ludowa i skrajnie prawicowy Vox mają razem większość w 350-osobowym Kongresie, przy rekordowej frekwencji. Premierem najpewniej zostanie lider PP Alberto Núñez Feijóo, co kończy rządy socjalisty Pedro Sáncheza.",
-      "src": "https://tvn24.pl/swiat/wybory-w-hiszpanii-sa-sondazowe-wyniki-st9363854",
-      "srcName": "TVN24"
-    },
-    {
-      "date": "2026-11-30",
-      "type": "article",
-      "id": "2026-11-30-ksiega-ludzkiego-ciala",
-      "lang": "en",
-      "title": "'The Book of the Human Body' Surveys 2,000 Years of Remarkable Anatomical Inquiry",
-      "by": "Kate Mothes",
-      "text": "A new Taschen anthology gathers two millennia of anatomical drawings, from Japanese smallpox treatises to Renaissance dissections. It shows how medicine slowly grew out of the barber-surgeon era into a scientific discipline, and how beautiful its images were along the way.",
-      "img": "https://www.thisiscolossal.com/wp-content/uploads/2026/11/human-body-11.jpg",
-      "src": "https://www.thisiscolossal.com/2026/11/the-book-of-the-human-body-taschen-anthology/",
-      "srcName": "Colossal"
-    },
-    {
-      "date": "2026-11-30",
-      "type": "photo",
-      "id": "2026-11-30-wm-02",
-      "title": "Garvey Club w Harlemie",
-      "by": "Gordon Parks, 1943",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/d/da/Garvey_Club_Inc._U._N._I._A._(Universal_Negro_Improvement_Association)_April_1943_in_New_York_City_and_a_follower_of_the_late_Marcus_Garvey_(cropped).jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Garvey_Club_Inc._U._N._I._A._(Universal_Negro_Improvement_Association)_April_1943_in_New_York_City_and_a_follower_of_the_late_Marcus_Garvey_(cropped).jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-30",
-      "type": "news",
-      "id": "2026-11-30-nawrocki-trump-rozmowa",
-      "lang": "pl",
-      "title": "Nawrocki rozmawiał telefonicznie z Trumpem",
-      "text": "Według Kancelarii Prezydenta Donald Trump zapewnił o zobowiązaniach z art. 5 NATO, a rozmowa dotyczyła m.in. obecności wojsk USA, współpracy zbrojeniowej i szczytu G20 w Miami, na który zaproszono polskiego prezydenta. Nawrocki podziękował też za decyzję o ulokowaniu w Polsce pierwszego w Europie centrum serwisowego pocisków PAC-3 do Patriotów.",
-      "src": "https://tvn24.pl/polska/karol-nawrocki-rozmawial-z-donaldem-trumpem-st9363894",
-      "srcName": "TVN24"
-    },
-    {
-      "date": "2026-11-30",
-      "type": "photo",
-      "id": "2026-11-30-wm-03",
-      "title": "Wrotki w Savoy Ballroom, Chicago",
-      "by": "Russell Lee, 1941",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Roller_skating_at_the_Savoy_Ballroom_-_Chicago,_Illinois_-_1941.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Roller_skating_at_the_Savoy_Ballroom_-_Chicago,_Illinois_-_1941.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-30",
-      "type": "news",
-      "id": "2026-11-30-zelenski-rozejm-linia-frontu",
-      "lang": "pl",
-      "title": "Zełenski gotów na rozejm wzdłuż obecnej linii frontu",
-      "text": "W wywiadzie dla Al-Dżaziry prezydent Ukrainy zaproponował zawieszenie broni na obecnych pozycjach i przejście do rozmów, zastrzegając, że nie oznaczałoby to uznania rosyjskiej aneksji. Wezwał zarazem USA do zaostrzenia sankcji wobec Moskwy i nowego pakietu pomocy wojskowej.",
-      "src": "https://www.polsatnews.pl/wiadomosc/2026-11-29/zelenski-z-propozycja-dla-putina-oferuje-bardzo-duzy-kompromis/",
-      "srcName": "Polsat News"
-    },
-    {
-      "date": "2026-11-30",
-      "type": "article",
-      "id": "2026-11-30-muzyka-starozytnego-swiata",
-      "lang": "en",
-      "title": "Listen to the Music of the Ancient World: From 40,000-Year-Old Flutes to Ancient Greek Songs",
-      "by": "Colin Marshall",
-      "text": "An archaeology video walks through the oldest surviving instruments, starting with Ice Age flutes carved from bird bone and mammoth ivory. Played as replicas, they let us hear something close to what our distant ancestors heard.",
-      "img": "https://cdn8.openculture.com/2026/11/26220924/Screenshot-2026-11-26-at-10.20.37-PM-1024x516.png",
-      "src": "https://www.openculture.com/2026/11/listen-to-the-music-of-the-ancient-world-from-40000-year-old-flutes-to-ancient-greek-songs.html",
-      "srcName": "Open Culture"
-    },
-    {
-      "date": "2026-11-30",
-      "type": "video",
-      "id": "2026-11-30-gucci-lido-il-gioco",
-      "kind": "Film modowy",
-      "title": "Gucci – „Il Gioco” (kampania Gucci Lido) z Daisy Edgar-Jones",
-      "by": "reż. rubberband. – Jason Sondock i Simon Davis (SMUGGLER / Amazed)",
-      "text": "Letnia kampania Gucci Lido 2025 to nastrojowa pocztówka z Riwiery: nadmorskie wille, stare żaglówki i spalone słońcem balkony, po których krążą Daisy Edgar-Jones, David Jonsson i Aliocha Schneider. Zamiast fabuły – klimat wakacyjnego romansu i dziennika z podróży, nagrodzony srebrem w kategorii mody na 1.4 Awards.",
-      "embed": {
-        "p": "vimeo",
-        "id": "1081354060"
-      },
-      "dur": 136,
-      "img": "https://theimpression.com/wp-content/uploads/2025/04/Gucci-Spring-2025-Ad-Campaign-The-Impression-001.jpg",
-      "src": "https://theimpression.com/gucci-lido-spring-2025-ad-campaign-review/",
-      "srcName": "The Impression"
-    },
-    {
-      "date": "2026-11-30",
-      "type": "photo",
-      "id": "2026-11-30-wm-04",
-      "title": "Chłopiec przy lunchu, San Antonio",
-      "by": "Russell Lee, 1939",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Mexican_boy_eating_lunch._San_Antonio,_Texas.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Mexican_boy_eating_lunch._San_Antonio,_Texas.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-30",
-      "type": "news",
-      "id": "2026-11-30-ormuz-tankowiec-mina",
-      "lang": "pl",
-      "title": "Kolejny tankowiec wszedł na minę w cieśninie Ormuz",
-      "text": "Strażnicy Rewolucji poinformowali, że trzeci już tankowiec eksplodował i stanął w ogniu po uderzeniu w minę u wybrzeży wyspy Ghanam; nie podano bandery ani losu załogi. Napięcie między Iranem a USA, które blokują irański eksport ropy, rośnie, a irański rial spadł do rekordowo niskiego poziomu.",
-      "src": "https://www.rudaw.net/english/categories/iran/1080386",
-      "srcName": "Rudaw"
-    },
-    {
-      "date": "2026-11-30",
-      "type": "photo",
-      "id": "2026-11-30-wm-05",
-      "title": "Przerwa w południe, Río Piedras",
-      "by": "Jack Delano, 1941",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Sugar_cane_workers_resting_at_the_noon_hour,_Rio_Piedras,_Puerto_Rico.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Sugar_cane_workers_resting_at_the_noon_hour,_Rio_Piedras,_Puerto_Rico.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-30",
-      "type": "news",
-      "id": "2026-11-30-kim-wizyta-chiny",
-      "lang": "pl",
-      "title": "Kim Dzong Un z wizytą państwową w Chinach",
-      "text": "Chińskie i północnokoreańskie media państwowe ogłosiły, że przywódca KRLD wkrótce uda się do Chin na zaproszenie Xi Jinpinga, nie podając daty. Byłaby to jego druga podróż do Chin w ciągu nieco ponad miesiąca.",
-      "src": "https://www.koreaherald.com/article/10953660",
-      "srcName": "The Korea Herald"
-    },
-    {
-      "date": "2026-11-30",
-      "type": "article",
-      "id": "2026-11-30-nan-goldin-siedem-glosow",
-      "lang": "en",
-      "title": "Seven Artists and Writers on the Genius of Nan Goldin",
-      "by": "Will Ferreira Dyke",
-      "text": "As a new Nan Goldin exhibition opens at London's Hayward Gallery, seven admirers, Alec Soth among them, reflect on what her work changed. They return to The Ballad of Sexual Dependency and to her way of turning the slideshow into an intimate, ever-shifting form.",
-      "img": "https://images-prod.anothermag.com/933/33-80-933-621/azure/another-prod/480/0/480499.jpg",
-      "src": "https://www.anothermag.com/art-photography/17661/nan-goldin-photography-artists-writers-legacy-hayward-gallery",
-      "srcName": "AnOther"
-    },
-    {
-      "date": "2026-11-30",
-      "type": "photo",
-      "id": "2026-11-30-wm-06",
-      "title": "Budka cyrkowa na jarmarku",
-      "by": "Jack Delano, 1941",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/1/19/Freak_show_1941.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Freak_show_1941.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-30",
-      "type": "news",
-      "id": "2026-11-30-kaczynski-protest-tk",
-      "lang": "pl",
-      "title": "Kaczyński na manifestacji przed Trybunałem Konstytucyjnym",
-      "text": "Prezes PiS przemawiał na niedzielnym proteście pod TK, który zgromadził co najmniej kilkaset osób, nazywając Trybunał ostatnią zaporą praworządności i oskarżając rywali o chęć podporządkowania Polski Niemcom i Rosji. Zapowiedział, że po wyborach w 2027 roku Trybunałem pokieruje prezes uznawany przez jego obóz za legalnego.",
-      "src": "https://www.polsatnews.pl/wiadomosc/2026-11-29/kaczynski-przemowil-pod-tk-wspomnial-o-niemcach-i-rosjanach/",
-      "srcName": "Polsat News"
-    },
-    {
-      "date": "2026-11-30",
-      "type": "photo",
-      "id": "2026-11-30-wm-07",
-      "title": "Hooverville w Portland",
-      "by": "Arthur Rothstein, 1936",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Hooverville_Portland_Oregon_1936.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Hooverville_Portland_Oregon_1936.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-30",
-      "type": "video",
-      "id": "2026-11-30-depeche-mode-enjoy-the-silence",
-      "kind": "Teledysk · klasyka",
-      "title": "Depeche Mode – „Enjoy the Silence”",
-      "by": "reż. Anton Corbijn",
-      "text": "Dave Gahan w królewskim płaszczu i koronie wędruje z leżakiem przez alpejskie śniegi, plaże Algarve i szkockie wzgórza, szukając miejsca, by po prostu usiąść w ciszy. Corbijn zrobił z tego obrazu przypowieść o kimś, kto ma wszystko, a pragnie tylko spokoju – to jeden z najbardziej rozpoznawalnych klipów 1990 roku.",
-      "embed": {
-        "p": "yt",
-        "id": "aGSKrC7dGcY"
-      },
-      "img": "https://i.ytimg.com/vi/aGSKrC7dGcY/hqdefault.jpg",
-      "src": "https://en.wikipedia.org/wiki/Enjoy_the_Silence",
-      "srcName": "Wikipedia"
-    },
-    {
-      "date": "2026-11-30",
-      "type": "news",
-      "id": "2026-11-30-sondaz-zerwanie-relacji-rosja",
-      "lang": "pl",
-      "title": "Prawie połowa Polaków za zerwaniem stosunków z Rosją",
-      "text": "W sondażu SW Research dla Rzeczpospolitej 47,4 proc. badanych opowiedziało się za zerwaniem relacji dyplomatycznych z Rosją po naruszeniu polskiej przestrzeni przez rosyjskie pociski, a przeciw było 26,8 proc. To pokłosie incydentu z 20 listopada, gdy rakiety spadły na Podkarpaciu i Lubelszczyźnie.",
-      "src": "https://www.polsatnews.pl/wiadomosc/2026-11-29/co-zrobic-w-reakcji-na-rosyjskie-pociski-jasny-wynik-sondazu/",
-      "srcName": "Polsat News"
-    },
-    {
-      "date": "2026-11-30",
-      "type": "article",
-      "id": "2026-11-30-big-girls-dont-cry",
-      "lang": "en",
-      "title": "Big Girls Don't Cry Will Make You Rethink Your Adolescence",
-      "by": "Nick Levine",
-      "text": "Paloma Schneideman talks about her debut feature, produced by Jane Campion, about a 14-year-old in mid-2000s New Zealand fixated on the local cool girl. The film treats teenage shame and desire with unusual tenderness, showing a girl who wants to be seen as an adult but still needs to be loved like a child.",
-      "img": "https://images-prod.anothermag.com/1200/0-0-1350-900/azure/another-prod/480/0/480472.jpg",
-      "src": "https://www.anothermag.com/design-living/17651/big-girls-dont-cry-paloma-schniedeman-interview",
-      "srcName": "AnOther"
-    },
-    {
-      "date": "2026-11-30",
-      "type": "photo",
-      "id": "2026-11-30-wm-08",
-      "title": "Chłopcy z sortowni węgla, Pittston",
-      "by": "Lewis Hine, 1911",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/6/60/Group_of_breaker_boys._Smallest_is_Sam_Beloma.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Group_of_breaker_boys._Smallest_is_Sam_Beloma.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-30",
-      "type": "news",
-      "id": "2026-11-30-petersburg-brak-paliwa",
-      "lang": "pl",
-      "title": "W Petersburgu brakuje paliwa po ukraińskich atakach",
-      "text": "Stacje w Petersburgu limitują sprzedaż benzyny i oleju napędowego po tym, jak ukraińskie drony poważnie uszkodziły rafinerię w Kiriszi, drugą co do wielkości w Rosji. Ukraina w niecały miesiąc uderzyła w co najmniej 20 rosyjskich rafinerii, a Rosja zwiększa import benzyny.",
-      "src": "https://www.rmf24.pl/fakty/swiat/news-w-petersburgu-wyschly-dystrybutory-ukrainskie-uderzenia-spar,nIdn,1028183",
-      "srcName": "RMF24"
-    },
-    {
-      "date": "2026-11-30",
-      "type": "photo",
-      "id": "2026-11-30-wm-09",
-      "title": "Dzieci przędzalni, Newton (Karolina Płn.)",
-      "by": "Lewis Hine, 1908",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Child_workers_in_Newton,_NC.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Child_workers_in_Newton,_NC.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-30",
-      "type": "news",
-      "id": "2026-11-30-ue-podatek-plastikowy",
-      "lang": "pl",
-      "title": "Polska zapłaci więcej do budżetu UE za plastik",
-      "text": "Nowa propozycja na lata 2028–2034 podnosi unijną opłatę od niepoddanych recyklingowi opakowań plastikowych z 0,80 do 1,25 euro za kilogram. Roczna składka Polski wzrosłaby z ok. 277 do ponad 433 mln euro, a Warszawa będzie zabiegać o utrzymanie przysługującej jej ulgi.",
-      "src": "https://www.rmf24.pl/fakty/polityka/news-kolejny-wzrost-polskiej-daniny-do-budzetu-ue-tym-razem-chodz,nIdn,1028127",
-      "srcName": "RMF24"
-    },
-    {
-      "date": "2026-11-30",
-      "type": "article",
-      "id": "2026-11-30-pompidou-massy",
-      "lang": "en",
-      "title": "Timber grid and external stair offer \"a wink\" to Centre Pompidou at its annexe in Massy",
-      "by": "Jon Astbury",
-      "text": "PCA-Stream has completed Centre Pompidou Francilien in Massy, a storage and exhibition building for the museum's collection. Its gridded timber deck and outdoor staircase nod to the high-tech look of the famous Paris original.",
-      "img": "https://static-2026.dezeen.com/uploads/2026/11/centre-pompidou-francilien-pca-stream-architecture-storage-exhibitions-france-cultural-infrastructure_dezeen_2364_hero.jpg",
-      "src": "https://www.dezeen.com/2026/11/28/centre-pompidou-francilien-pca-stream/",
-      "srcName": "Dezeen"
-    },
-    {
-      "date": "2026-11-30",
-      "type": "photo",
-      "id": "2026-11-30-wm-10",
-      "title": "Włóczęga w nowojorskiej piwnicy",
-      "by": "Jacob Riis, ok. 1890",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/3/36/Jacob_Riis_-_The_Tramp.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Jacob_Riis_-_The_Tramp.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-30",
-      "type": "video",
-      "id": "2026-11-30-doechii-anxiety",
-      "kind": "Teledysk · nagroda",
-      "title": "Doechii – „Anxiety”",
-      "by": "reż. James Mackel (Adele Drive / More Avenue)",
-      "text": "Zdobywca nagrody Grammy 2026 za najlepszy teledysk (Best Music Video). W słonecznym podmiejskim domu pilnowanym przez bliźniaczki rodem z „Lśnienia” chaos narasta z każdym ujęciem, aż Doechii ucieka na ulicę – mija słonia i rozkręca wielki taneczny finał.",
-      "embed": {
-        "p": "yt",
-        "id": "riCP9x31Kuk"
-      },
-      "img": "https://admin.promonews.tv/sites/default/files/styles/bmvd_list/public/Doechii%20%27Anxiety%27%20by%20James%20Mackel.png?itok=--AX4gau",
-      "src": "https://en.wikipedia.org/wiki/Grammy_Award_for_Best_Music_Video",
-      "srcName": "Wikipedia / IMVDb"
-    },
-    {
-      "date": "2026-11-30",
-      "type": "news",
-      "id": "2026-11-30-mroz-ostrzezenia-imgw",
-      "lang": "pl",
-      "title": "Silny mróz na południu kraju, IMGW ostrzega",
-      "text": "Na Śląsku, w Małopolsce i na Podkarpaciu nocą temperatura może spaść do ok. -15, a miejscami -17 stopni, ostrzeżenia obowiązują do wtorku. Od czwartku z zachodu nadejdzie cieplejsze powietrze z marznącymi opadami i ryzykiem gołoledzi.",
-      "src": "https://www.rmf24.pl/fakty/pogoda/news-siarczysty-mroz-gololedz-na-drogach-niebezpiecznie-co-szykuj,nIdn,1028141",
-      "srcName": "RMF24"
-    },
-    {
-      "date": "2026-11-30",
-      "type": "photo",
-      "id": "2026-11-30-wm-11",
-      "title": "Podwórze w Scheunenviertel, Berlin",
-      "by": "Heinrich Zille, ok. 1900",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/5/59/Heinrich_Zille_Im_Scheunenviertel.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Heinrich_Zille_Im_Scheunenviertel.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-30",
-      "type": "article",
-      "id": "2026-11-30-fiona-quadri-billboardy",
-      "lang": "en",
-      "title": "Fiona Quadri takes billboards out of the business of selling",
-      "by": "Ellis Tree",
-      "text": "In The Abundance of Being, London artist Fiona Quadri swaps adverts on city billboards for dense, colourful collages of everyday life. Each piece responds to its site, making local people and communities visible on the commute.",
-      "img": "https://m.itsnicethat.com/original_images/jam_afternoon.png",
-      "src": "https://www.itsnicethat.com/articles/fiona-quadri-the-abundance-of-being-art-project-261126",
-      "srcName": "It's Nice That"
-    },
-    {
-      "date": "2026-11-30",
-      "type": "photo",
-      "id": "2026-11-30-wm-12",
-      "title": "Poranek w plenerze",
-      "by": "Clarence H. White, 1905",
-      "img": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Clarence_H._White_-_Morning._Camera_Work_no._23.jpg",
-      "src": "https://commons.wikimedia.org/wiki/File:Clarence_H._White_-_Morning._Camera_Work_no._23.jpg",
-      "srcName": "Wikimedia Commons"
-    },
-    {
-      "date": "2026-11-30",
-      "type": "article",
-      "id": "2026-11-30-tradmaxxing-yesteryear",
-      "lang": "pl",
-      "title": "Tradmaxxing, czyli jak skomercjalizować trend tradycyjnych żon",
-      "by": "Aleksandra Kumala",
-      "text": "Recenzja powieści „Yesteryear” Caro Claire Burke o influencerce tradwife z farmy w Idaho, która musi zderzyć instagramową wizję przeszłości z prawdziwą. Autorka tekstu zarzuca książce, że zamiast zmierzyć się z rosnącą normalizacją nierówności płci, wykonuje tylko ruchy pozorowane.",
-      "img": "https://krytykapolityczna.pl/wp-content/uploads/2026/11/The_Ladies_home_journal_1948_14764187131.jpg",
-      "src": "https://krytykapolityczna.pl/kultura/yesteryear-caro-claire-burke-tradwife/",
-      "srcName": "Krytyka Polityczna"
     }
   ]
 }
