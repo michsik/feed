@@ -1,6 +1,348 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "items": [
+    {
+      "id": "2027-01-01-prada-ritual-identities",
+      "date": "2027-01-01",
+      "type": "video",
+      "kind": "Film modowy",
+      "title": "Prada – „Ritual Identities” ze Scarlett Johansson",
+      "by": "reż. Yorgos Lanthimos (Superprime; zdjęcia Robbie Ryan)",
+      "text": "Lanthimos w kampanii torebki Galleria każe Scarlett Johansson odprawiać dziwne rytuały po Nowym Jorku, aż z czarnej kuli wyłania się kolejna wersja bohaterki. Niespełna dwuminutowa, surrealistyczna miniatura o zmienności tożsamości, pod dyrekcją kreatywną Miuccii Prady i Rafa Simonsa.",
+      "embed": {
+        "p": "yt",
+        "id": "COkmL5Y5GdA"
+      },
+      "dur": 110,
+      "img": "https://images-prod.dazeddigital.com/960/177-27-960-640/azure/dazed-prod/1420/2/1422511.jpg",
+      "src": "https://www.dazeddigital.com/fashion/article/68649/1/yorgos-lanthimos-prada-scarlett-johansson-galleria-2025-campaign",
+      "srcName": "Dazed"
+    },
+    {
+      "date": "2027-01-01",
+      "type": "news",
+      "id": "2027-01-01-oredzie-nawrockiego",
+      "lang": "pl",
+      "title": "Noworoczne orędzie Nawrockiego",
+      "text": "Prezydent podsumował rok, wspominając m.in. pierwszy udział Polski w szczycie G20, i wezwał Sejm do zajęcia się jego projektem obniżki cen prądu o jedną trzecią. Skrytykował też rząd za deficyt budżetowy i spór o Trybunał Konstytucyjny.",
+      "src": "https://www.onet.pl/informacje/onetwiadomosci/noworoczne-oredzie-karola-nawrockiego-zaapelowal-do-rzadu/fszm6rz,79cfc278",
+      "srcName": "Onet"
+    },
+    {
+      "id": "2027-01-01-wm-01",
+      "date": "2027-01-01",
+      "type": "photo",
+      "title": "Nowy Jork: Flatiron Building zza zimowych drzew",
+      "by": "Alfred Stieglitz, 1903",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/The_Flatiron_MET_DP233039.jpg/1280px-The_Flatiron_MET_DP233039.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:The_Flatiron_MET_DP233039.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "id": "2027-01-01-szekspir-pozew-1593",
+      "date": "2027-01-01",
+      "type": "article",
+      "lang": "en",
+      "title": "Szekspir w długach: odnaleziony pozew z 1593 roku",
+      "text": "Historyk Benjamin Breen, przeszukując z pomocą narzędzia AI angielskie akta sądowe z XVI wieku, trafił na sprawę o niespłacone 40 funtów, w której obok Szekspira pozwanymi byli aktorzy Richard Burbage i Samuel Crosse. Dokument o ponad rok wyprzedza najstarszy znany ślad współpracy Szekspira z Burbage'em, a dług mógł wiązać się z inwestycją teatralną w roku, gdy zaraza zamknęła londyńskie sceny.",
+      "img": "https://th-thumbnailer.cdn-si-edu.com/vUK9UgfKaz9foJ1ZPk2uRBdkbSs=/fit-in/1600x0/filters:focal(750x500:751x501)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/84/df/84df22f3-43fa-4cc0-b894-1df45b92b5ef/shakespeare.jpg",
+      "src": "https://www.smithsonianmag.com/smart-news/a-historian-unearthed-a-1593-lawsuit-against-william-shakespeare-who-had-been-in-debt-during-a-bubonic-plague-outbreak-180990107/",
+      "srcName": "Smithsonian"
+    },
+    {
+      "date": "2027-01-01",
+      "type": "news",
+      "id": "2027-01-01-rozejm-tysiace-naruszen",
+      "lang": "pl",
+      "title": "Rozejm trwa, ale strony liczą naruszenia",
+      "text": "Ukraiński sztab mówi o blisko 4 tys. rosyjskich naruszeń 48-godzinnego zawieszenia broni, w tym atakach dronów, w których zginęli cywile. Moskwa twierdzi, że to Ukraina złamała rozejm ponad 400 razy; kolejny ma objąć prawosławne Boże Narodzenie (5–7 stycznia).",
+      "src": "https://wiadomosci.wp.pl/rozejm-w-ukrainie-kijow-mowi-o-4-tys-naruszen-trzy-osoby-zginely-7367649389009376a",
+      "srcName": "Wirtualna Polska"
+    },
+    {
+      "id": "2027-01-01-wm-02",
+      "date": "2027-01-01",
+      "type": "photo",
+      "title": "Nowy Jork: wiosenny deszcz, zamiatacz ulic i drzewko",
+      "by": "Alfred Stieglitz, ok. 1900",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Alfred_Stieglitz,_Spring_Showers,_New_York,_Museo_Reina_Sof%C3%ADa.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Alfred_Stieglitz,_Spring_Showers,_New_York,_Museo_Reina_Sof%C3%ADa.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "id": "2027-01-01-krucyfiks-za-portretem-cortesa",
+      "date": "2027-01-01",
+      "type": "article",
+      "lang": "en",
+      "title": "Ukrzyżowanie ukryte na odwrocie portretu Cortésa",
+      "text": "Konserwatorka z Gilcrease Museum w Tulsie odkryła, że do tylnej strony XIX-wiecznego portretu Hernána Cortésa przyklejono płótno z malowanym krucyfiksem, prawdopodobnie meksykańskim, sprzed około 200 lat. Muzeum sądzi, że dawni restauratorzy użyli mniej cennego obrazu jako wzmocnienia, a odzyskane dzieło jest teraz czyszczone przed ponownym otwarciem placówki w marcu 2027.",
+      "img": "https://th-thumbnailer.cdn-si-edu.com/d62TxTlI6SJp-khwzucD690Ub4c=/fit-in/1600x0/filters:focal(700x527:701x528)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/15/4c/154c524e-7cb2-4666-ae5c-62f7d21e80aa/untitled_design_35.png",
+      "src": "https://www.smithsonianmag.com/smart-news/a-200-year-old-crucifix-painting-was-found-hidden-behind-a-portrait-of-spanish-conquistador-hernan-cortes-180990123/",
+      "srcName": "Smithsonian"
+    },
+    {
+      "date": "2027-01-01",
+      "type": "news",
+      "id": "2027-01-01-usa-zakaz-chinskich-aut",
+      "lang": "pl",
+      "title": "USA zamykają rynek przed chińskimi autami",
+      "text": "Trump podpisał ustawę zakazującą sprzedaży, importu i produkcji chińskich samochodów w Stanach co najmniej do 2042 roku, uzasadniając ją m.in. ochroną danych kierowców. Pekin ostro zaprotestował, a krytycy ostrzegają przed utratą dostępu do tanich elektryków.",
+      "src": "https://tvn24.pl/biznes/ze-swiata/usa-sprzedaz-i-produkcja-aut-z-chin-zakazana-donald-trump-zdecydowal-st9411666",
+      "srcName": "TVN24"
+    },
+    {
+      "id": "2027-01-01-depeche-mode-enjoy-the-silence",
+      "date": "2027-01-01",
+      "type": "video",
+      "kind": "Teledysk · klasyka",
+      "title": "Depeche Mode – „Enjoy the Silence”",
+      "by": "reż. Anton Corbijn (producent Richard Bell)",
+      "text": "Dave Gahan jako król w koronie i płaszczu wędruje z leżakiem przez szkockie wzgórza, portugalskie wybrzeże i szwajcarskie Alpy, szukając miejsca, gdzie mógłby po prostu usiąść w ciszy. Corbijn nawiązał do „Małego Księcia” i przeplótł kolorowe plenery czarno-białymi portretami zespołu – dziś to jeden z najbardziej rozpoznawalnych obrazów lat 90.",
+      "embed": {
+        "p": "yt",
+        "id": "aGSKrC7dGcY"
+      },
+      "img": "https://i.ytimg.com/vi/aGSKrC7dGcY/maxresdefault.jpg",
+      "src": "https://wikiwand.com/en/Enjoy_the_Silence",
+      "srcName": "Wikipedia"
+    },
+    {
+      "id": "2027-01-01-wm-03",
+      "date": "2027-01-01",
+      "type": "photo",
+      "title": "Paryż: szyld sklepu przy rue Saint-Louis-en-l'Île",
+      "by": "Eugène Atget, ok. 1900",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Eug%C3%A8ne_Atget,_Shop_Sign,_rue_Saint-Louis-en-l'%C3%8Ele_-_Getty_Museum.jpg/1280px-Eug%C3%A8ne_Atget,_Shop_Sign,_rue_Saint-Louis-en-l'%C3%8Ele_-_Getty_Museum.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Eug%C3%A8ne_Atget,_Shop_Sign,_rue_Saint-Louis-en-l'%C3%8Ele_-_Getty_Museum.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "id": "2027-01-01-ilustracja-2026-top-25",
+      "date": "2027-01-01",
+      "type": "article",
+      "lang": "en",
+      "title": "25 najchętniej czytanych tekstów o ilustracji w 2026",
+      "text": "Redakcja It's Nice That zebrała swoje najpopularniejsze artykuły o ilustracji z mijającego roku, od retrospektywy 30 lat grafik Pokémonów po archiwum koszulek zespołu Los Campesinos!. Są też miniaturowe kolaże Makitoy wielkości znaczka, ręcznie rysowany zin wysyłany pocztą przez Christine Tyler Hill i komiksy Louise Laborie o amerykańskiej codzienności.",
+      "img": "https://m.itsnicethat.com/original_images/meta_images-04.png?class=w1440",
+      "src": "https://www.itsnicethat.com/features/review-of-the-year-2026-top-25-illustration-141226",
+      "srcName": "It's Nice That"
+    },
+    {
+      "date": "2027-01-01",
+      "type": "news",
+      "id": "2027-01-01-iran-gotowy-do-wojny",
+      "lang": "pl",
+      "title": "Iran: jesteśmy gotowi na wojnę",
+      "text": "Po naradzie Trumpa z doradcami w Mar-a-Lago szef irańskiej dyplomacji Abbas Araghczi zapowiedział, że kraj jest gotowy na powrót do pełnej wojny, choć Waszyngton sygnalizuje, że uderzenia nie są przesądzone. Ministrowie Kataru, Turcji, Arabii Saudyjskiej, Egiptu i Pakistanu mają w niedzielę przylecieć do Teheranu.",
+      "src": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps",
+      "srcName": "Al Jazeera"
+    },
+    {
+      "id": "2027-01-01-wm-04",
+      "date": "2027-01-01",
+      "type": "photo",
+      "title": "Paryż: gałganiarz z wózkiem",
+      "by": "Eugène Atget, ok. 1899",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Eug%C3%A8ne_Atget,_Chiffonier_-_Getty_Museum.jpg/1280px-Eug%C3%A8ne_Atget,_Chiffonier_-_Getty_Museum.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Eug%C3%A8ne_Atget,_Chiffonier_-_Getty_Museum.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "id": "2027-01-01-gastro-obscura-top-10-potraw",
+      "date": "2027-01-01",
+      "type": "article",
+      "lang": "en",
+      "title": "Dziesięć najdziwniejszych potraw roku według Gastro Obscura",
+      "text": "Atlas Obscura podsumował, które wpisy kulinarne czytelnicy oglądali najczęściej w 2026 roku: od japońskich krakersów z osami i tempury z liści klonu po sardyński ser dojrzewający w żołądku koźlęcia. Na liście znalazły się też czeskie piwo podawane niemal w całości jako piana, melon Yubari chroniony papierowymi kapeluszami i kontrowersyjny francuski przysmak z ortolana.",
+      "img": "https://img.atlasobscura.com/PYgDPMTsxUzUvP5vRl4ymELBbtI-SlPO3GPtdtShLPg/rt:fit/w:1200/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL2Fzc2V0/cy82ZGFhMGY2N2I0/YjFkM2U1MDhfb3J0/b2xhbi5qcGc.jpg",
+      "src": "https://www.atlasobscura.com/articles/the-top-10-foods-of-2026",
+      "srcName": "Atlas Obscura"
+    },
+    {
+      "date": "2027-01-01",
+      "type": "news",
+      "id": "2027-01-01-starlink-grozby-kremla",
+      "lang": "pl",
+      "title": "WSJ: Kreml groził satelitom Starlink",
+      "text": "Według „Wall Street Journal” rosyjscy urzędnicy ostrzegli latem Muska, że jego satelity mogą stać się celem, jeśli Ukraina dalej będzie ich używać do ataków; później SpaceX ograniczył wojskową usługę Starshield. Pieskow zaprzecza, by Moskwa naciskała na miliardera.",
+      "src": "https://www.rp.pl/konflikty-zbrojne/art45698431-rosja-miala-zagrozic-elonowi-muskowi-zestrzeleniem-satelitow-starlink",
+      "srcName": "Rzeczpospolita"
+    },
+    {
+      "id": "2027-01-01-wm-05",
+      "date": "2027-01-01",
+      "type": "photo",
+      "title": "Idaho: na głównej ulicy miasteczka Cascade",
+      "by": "Russell Lee, 1941",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Russell_Lee,_On_main_street_of_Cascade,_Idaho,_1941.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Russell_Lee,_On_main_street_of_Cascade,_Idaho,_1941.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "id": "2027-01-01-kendrick-lamar-not-like-us",
+      "date": "2027-01-01",
+      "type": "video",
+      "kind": "Teledysk · nagroda",
+      "title": "Kendrick Lamar – „Not Like Us”",
+      "by": "reż. Dave Free i Kendrick Lamar",
+      "text": "Zwycięzca nagrody Grammy 2025 w kategorii Best Music Video – pokonał m.in. „360” Charli xcx i „Tailor Swif” A$AP Rocky'ego. Kendrick zamienia diss na Drake'a w uliczne święto Compton: crip walk na boisku do klasy, piñata w kształcie sowy i tłum gości od Mustarda po Thundercata.",
+      "embed": {
+        "p": "yt",
+        "id": "H58vbez_m4E"
+      },
+      "img": "https://admin.promonews.tv/sites/default/files/styles/bmvd_list/public/Kendrick%20Lamar%20Not%20Like%20Us%202_0.png?itok=zcrw774v",
+      "src": "https://www.promonews.tv/news/2025/02/03/2025-grammys-kendrick-lamars-not-us-wins-best-music-video/89914",
+      "srcName": "Promonews"
+    },
+    {
+      "id": "2027-01-01-dezeen-najlepsze-filmy-2026",
+      "date": "2027-01-01",
+      "type": "article",
+      "lang": "en",
+      "title": "Najlepsze filmy o architekturze i designie 2026",
+      "text": "Dezeen wybrał dziesięć swoich najciekawszych materiałów wideo roku, m.in. rozmowę z Es Devlin przed jej retrospektywą w londyńskim Design Museum i opowieść twórców tegorocznego Pawilonu Serpentine o wijącym się ceglanym murze. W zestawieniu jest też ziemna instalacja Delcy Morelos w Barbicanie oraz stadion w Bradze wykuty przez Souto de Mourę w dawnym kamieniołomie.",
+      "img": "https://static-2026.dezeen.com/uploads/2026/12/dezeen_top_videos_hero_2-1536x864.png",
+      "src": "https://www.dezeen.com/2026/12/31/top-architecture-design-videos-2026-review/",
+      "srcName": "Dezeen"
+    },
+    {
+      "date": "2027-01-01",
+      "type": "news",
+      "id": "2027-01-01-dymisja-bartoszewskiego",
+      "lang": "pl",
+      "title": "Bartoszewski odchodzi z MSZ",
+      "text": "Premier przyjął dymisję wiceszefa dyplomacji Władysława Teofila Bartoszewskiego po wyroku sądu apelacyjnego, który nakazał mu zwrot ponad 13 mln zł fundacji związanej ze zbiorami Ciechanowieckich. Polityk ma też zarzut przywłaszczenia pieniędzy, od którego się odwołuje.",
+      "src": "https://www.wprost.pl/12545535",
+      "srcName": "Wprost"
+    },
+    {
+      "id": "2027-01-01-wm-06",
+      "date": "2027-01-01",
+      "type": "photo",
+      "title": "Chicago: wrotki w sali Savoy Ballroom",
+      "by": "Russell Lee, 1941",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Roller_skating_at_the_Savoy_Ballroom_-_Chicago,_Illinois_-_1941.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Roller_skating_at_the_Savoy_Ballroom_-_Chicago,_Illinois_-_1941.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "id": "2027-01-01-serialowy-rok-2026",
+      "date": "2027-01-01",
+      "type": "article",
+      "lang": "pl",
+      "title": "Jaki był serialowy rok 2026 w Polsce",
+      "text": "Culture.pl podsumowuje rok nadmiaru seriali i walki o uwagę widzów, w którym najgorętsze dyskusje wywołały „Lalka” Pawła Maślony i „Piekło kobiet”, a powracający „Rancz” pobił rekordy oglądalności. Sukces w 62 krajach odniosły netfliksowe „Ołowiane dzieci”, a chwalony „Wśród nocnej ciszy” zebrał też krytykę za sposób pokazania prawdziwej zbrodni z 1976 roku.",
+      "img": "https://api.culture.pl/sites/default/files/styles/1200_630/public/2026-12/seriale-podsumowanie-2026-323.jpg?h=63b70813&itok=fyialVtA",
+      "src": "https://culture.pl/pl/artykul/czas-obfitosci-i-czekanie-na-przesilenie-jaki-byl-serialowy-rok-2026",
+      "srcName": "Culture.pl"
+    },
+    {
+      "date": "2027-01-01",
+      "type": "news",
+      "id": "2027-01-01-wig-rekord-2026",
+      "lang": "pl",
+      "title": "GPW kończy rok na rekordzie",
+      "text": "Szeroki indeks WIG zakończył 2026 rok najwyżej w historii, zyskując ponad 38 proc., i w dwa lata niemal podwoił wartość. Blue chipy z WIG20 zostały nieco poniżej listopadowego szczytu.",
+      "src": "https://comparic.pl/wig-najwyzej-w-historii-na-ostatniej-sesji-roku-w-dwa-lata-indeks-podwoil-wartosc/",
+      "srcName": "Comparic"
+    },
+    {
+      "id": "2027-01-01-wm-07",
+      "date": "2027-01-01",
+      "type": "photo",
+      "title": "Dallas: neony Elm Street nocą",
+      "by": "Arthur Rothstein, 1942",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Elm_St_at_night_Dallas_TX_1942.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Elm_St_at_night_Dallas_TX_1942.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "id": "2027-01-01-wigilia-redyk-barborka-unesco",
+      "date": "2027-01-01",
+      "type": "article",
+      "lang": "pl",
+      "title": "Wigilia, redyk i Barbórka na liście UNESCO",
+      "text": "Polskie zwyczaje wigilijne, pasterski redyk i górnicza Barbórka trafiły na listę niematerialnego dziedzictwa UNESCO, częściowo jako wspólne wnioski z innymi krajami. Tekst przypomina też wcześniejsze polskie wpisy, od krakowskich szopek i bartnictwa po kwietne dywany na Boże Ciało, sokolnictwo i poloneza.",
+      "img": "https://api.culture.pl/sites/default/files/styles/1200_630/public/2026-12/barborka3.jpg?h=63b70813&itok=yFGAQ6er",
+      "src": "https://culture.pl/pl/artykul/polska-gora-wigilia-redyk-i-barborka-na-liscie-unesco",
+      "srcName": "Culture.pl"
+    },
+    {
+      "id": "2027-01-01-adela-nasty-dirty-gross",
+      "date": "2027-01-01",
+      "type": "video",
+      "kind": "Teledysk",
+      "title": "Adéla – „Nasty Dirty Gross”",
+      "by": "reż. Chris Horan",
+      "text": "Słowacka gwiazdka pop na koniec roku wydaje wreszcie oficjalnie numer z produkcją Dylana Brady'ego (100 gecs) i Blake'a Slatkina, który fani wymusili na niej po koncertach. W klipie Horana Adéla z przyjaciółmi imprezuje w luksusowych hotelowych apartamentach, a wstęp z planszą przyznaje, że sama długo tej piosenki nie lubiła.",
+      "embed": {
+        "p": "yt",
+        "id": "pBAsgq4C7y0"
+      },
+      "img": "https://lede-admin.stereogum.com/wp-content/uploads/sites/64/2026/12/adela.jpeg",
+      "src": "https://stereogum.com/2682309/adela-launches-substack-shares-new-single-nasty-dirty-gross/music",
+      "srcName": "Stereogum"
+    },
+    {
+      "date": "2027-01-01",
+      "type": "news",
+      "id": "2027-01-01-czarnogora-blizej-ue",
+      "lang": "pl",
+      "title": "Czarnogóra najbliżej członkostwa w UE",
+      "text": "Bałkański kraj zamknął tymczasowo już 27 z 33 rozdziałów negocjacyjnych, a Bruksela ocenia go wyżej niż Albanię, Mołdawię i Ukrainę. Podgorica liczy na wejście do Unii w 2028 roku.",
+      "src": "https://rmf24.pl/fakty/swiat/news-600-tysieczny-kraj-najblizej-dolaczenia-do-ue-bruksela-podje,nIdn,1032233",
+      "srcName": "RMF24"
+    },
+    {
+      "id": "2027-01-01-wm-08",
+      "date": "2027-01-01",
+      "type": "photo",
+      "title": "Nowy Orlean: bezrobotni czekający przed biurem FERA",
+      "by": "Ben Shahn, 1935",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/6/62/FERA_New_Orleans_1935_Looking.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:FERA_New_Orleans_1935_Looking.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "date": "2027-01-01",
+      "type": "news",
+      "id": "2027-01-01-turcja-katastrofa-autokaru",
+      "lang": "pl",
+      "title": "Turcja: 23 ofiary katastrofy autokaru",
+      "text": "W prowincji Erzurum autokar jadący z Diyarbakiru do Tbilisi spadł z nasypu na oblodzonej drodze; zginęły co najmniej 23 osoby, a 25 zostało rannych. Przyczyny wypadku są badane.",
+      "src": "https://tvn24.pl/swiat/turcja-wypadek-autokaru-zginely-co-najmniej-23-osoby-st9411618",
+      "srcName": "TVN24"
+    },
+    {
+      "date": "2027-01-01",
+      "type": "news",
+      "id": "2027-01-01-swiat-wital-2027",
+      "lang": "pl",
+      "title": "Świat powitał 2027 pod czujnym okiem policji",
+      "text": "Sydney odpaliło rekordowy pokaz fajerwerków, pilnowany przez uzbrojonych policjantów po zeszłorocznym zamachu na Bondi, a Nowy Jork i Paryż zaostrzyły środki bezpieczeństwa m.in. z powodu wojny z Iranem. W Tokio deszcz i wiatr odwołały pokaz dronów.",
+      "src": "https://www.opb.org/article/2026/12/31/fireworks-light-up-sydney-and-auckland-as-the-world-welcomes-2027-with-heightened-security/",
+      "srcName": "AP / OPB"
+    },
+    {
+      "id": "2027-01-01-wm-09",
+      "date": "2027-01-01",
+      "type": "photo",
+      "title": "Alabama: wnętrze sklepu wielobranżowego w Moundville",
+      "by": "Walker Evans, 1936",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/f/f8/General_store_interior_Alabama_USA.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:General_store_interior_Alabama_USA.jpg",
+      "srcName": "Wikimedia Commons"
+    },
+    {
+      "id": "2027-01-01-wm-10",
+      "date": "2027-01-01",
+      "type": "photo",
+      "title": "Alabama: Charles i Floyd Burroughsowie, hrabstwo Hale",
+      "by": "Walker Evans, 1936",
+      "img": "https://upload.wikimedia.org/wikipedia/commons/6/66/Charles_Burroughs_and_Floyd_Burroughs,_Hale_County,_Alabama.jpg",
+      "src": "https://commons.wikimedia.org/wiki/File:Charles_Burroughs_and_Floyd_Burroughs,_Hale_County,_Alabama.jpg",
+      "srcName": "Wikimedia Commons"
+    },
     {
       "id": "2026-12-31-sza-low",
       "date": "2026-12-31",
